@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Mullvad VPN (2026): anonym aktiveringskod, $2.99/mån, Smart Split och daglig gratisnivå jämfört](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/sv/vs/mullvad-vpn/) | `comparison` | `2026-11-29` |
 | [Säkert Wi-Fi på SJ-tåg, Arlanda och caféer: varför QUIC och Hysteria2 håller anslutningen uppe i rörelse](./saekert-wifi-sj-taag-arlanda-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/saekert-wifi-sj-taag-arlanda-hysteria2/) | `crossborder` | `2026-11-27` |
 | [Gratis VPN för PC och Mac utan registrering: 90 minuter per dag utan e-post eller betalkort](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-11-25` |
 | [Integritet på Telia, Tele2, Telenor och Bahnhof: skydda din IP-adress mot datalagring och spårning (2026)](./integritet-svenska-operatoerer-dns-skydd.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/integritet-svenska-operatoerer-dns-skydd/) | `crossborder` | `2026-11-23` |

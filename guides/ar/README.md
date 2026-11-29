@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [حل مشكلة تقطيع الاتصال وفقدان الحزم (Packet Loss) على Omantel و Ooredoo عُمان عبر QUIC](./oman-omantel-packet-loss-quic-fix.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/oman-omantel-packet-loss-quic-fix/) | `crossborder` | `2026-11-29` |
 | [استقرار الاجتماعات السحابية والعمل عن بُعد في قطر على شبكات Ooredoo وVodafone ببروتوكول Hysteria2](./qatar-ooredoo-remote-work-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/qatar-ooredoo-remote-work-hysteria2/) | `crossborder` | `2026-11-27` |
 | [VPN مجاني للكمبيوتر والأندرويد بدون تسجيل أو بطاقة ائتمان: 90 دقيقة يومياً (2026)](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-11-25` |
 | [كيفية تشغيل VPN في السعودية دون تعطيل أبشر ونفاذ وتطبيقات البنوك (STC و Mobily و Zain)](./saudi-absher-nafath-smart-split-vpn.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/saudi-absher-nafath-smart-split-vpn/) | `crossborder` | `2026-11-23` |

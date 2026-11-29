@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Pinterest、Figma、Behance、Dribbble 打不开或协作卡顿？设计师高速分流设置](./designer-figma-pinterest-acceleration.md) | [Read on yivpn.net](https://yivpn.net/guides/designer-figma-pinterest-acceleration/) | `crossborder` | `2026-11-29` |
 | [Midjourney + Discord 国内稳定出图与高清原图秒加载完整指南（2026 设计师版）](./midjourney-discord-network-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/midjourney-discord-network-guide/) | `ai` | `2026-11-27` |
 | [云服务器与 Docker 拉不动 GitHub、Docker Hub、HuggingFace？一条命令不断 SSH 接入代理](./linux-server-docker-github-proxy.md) | [Read on yivpn.net](https://yivpn.net/guides/linux-server-docker-github-proxy/) | `dev` | `2026-11-25` |
 | [外贸人必备：Gmail、WhatsApp、LinkedIn 全天在线与国内办公直连分流方案](./foreign-trade-gmail-whatsapp-linkedin.md) | [Read on yivpn.net](https://yivpn.net/guides/foreign-trade-gmail-whatsapp-linkedin/) | `crossborder` | `2026-11-23` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Cómo configurar proxy y MCP local para Claude Code, Cursor y Codex en terminal e IDE](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/es/guides/ai-coding-tools-proxy/) | `dev` | `2026-11-29` |
 | [Wi-Fi pública segura en cafeterías, aeropuertos (Madrid-Barajas, CDMX, Bogotá) y hoteles: guía práctica](./wifi-publica-segura-aeropuertos-cafeterias.md) | [Read on yivpn.net](https://yivpn.net/es/guides/wifi-publica-segura-aeropuertos-cafeterias/) | `crossborder` | `2026-11-27` |
 | [Cómo usar VPN sin bloquear Bizum, Cl@ve, BBVA, Santander, Nequi ni Mercado Pago con Smart Split](./banca-online-bizum-mercadopago-smart-split-vpn.md) | [Read on yivpn.net](https://yivpn.net/es/guides/banca-online-bizum-mercadopago-smart-split-vpn/) | `crossborder` | `2026-11-25` |
 | [Bloqueos accidentales de IPs de Cloudflare en Movistar, O2 y Digi en España: diagnóstico y acceso seguro](./bloqueos-ip-cloudflare-movistar-digi-espana.md) | [Read on yivpn.net](https://yivpn.net/es/guides/bloqueos-ip-cloudflare-movistar-digi-espana/) | `crossborder` | `2026-11-23` |

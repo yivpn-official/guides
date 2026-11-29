@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [دسترسی پایدار برنامه‌نویسان به ChatGPT، Claude، Gemini، Docker Hub و GitHub بدون خطای تحریم IP](./stable-chatgpt-claude-github-access-developers.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/stable-chatgpt-claude-github-access-developers/) | `ai` | `2026-11-29` |
 | [VPN رایگان بدون ثبت‌نام و کارت بانکی برای کامپیوتر و اندروید: روزانه ۹۰ دقیقه با ریست خودکار (2026)](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-11-27` |
 | [نصب آفلاین VPN در ویندوز، مک و اندروید بدون نیاز به دانلود هسته خارجی: دریافت امن از GitHub Releases](./offline-installer-singbox-github-releases-sha256.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/offline-installer-singbox-github-releases-sha256/) | `dev` | `2026-11-25` |
 | [تنظیم تفکیک هوشمند ترافیک (Smart Split): اتصال مستقیم به شاپرک، همراه بانک‌ها، اسنپ و سایت‌های .ir](./smart-split-shaparak-hamrah-bank-ir-direct.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/smart-split-shaparak-hamrah-bank-ir-direct/) | `crossborder` | `2026-11-23` |
