@@ -2,12 +2,13 @@
 
 <p align="center">[简体中文](./README.zh-CN.md) · [English](./README.md) · [官网中文教程中心](https://yivpn.net/guides/) · [免费下载客户端](https://yivpn.net/download/?ref=github-guides) · [官方 Release](https://github.com/yivpn-official/yivpn)</p>
 
-本仓库收录 **[易VPN（YiVPN）](https://yivpn.net/)** 官方发布的 **20 语种、共 105 篇**网络工程与 AI 工具配置速查手册（最新同步日期：`2026-11-29`）。每篇文档均保留核心结论（TL;DR）、可复制排查命令与 FAQ，并直链回官网完整图文原文。
+本仓库收录 **[易VPN（YiVPN）](https://yivpn.net/)** 官方发布的 **20 语种、共 125 篇**网络工程与 AI 工具配置速查手册（最新同步日期：`2026-12-01`）。每篇文档均保留核心结论（TL;DR）、可复制排查命令与 FAQ，并直链回官网完整图文原文。
 
 ## 简体中文精选实战指南（AI / 开发者 / 跨境分流）
 
 | 指南标题（GitHub 速查版） | 官网完整原文 | 分类 | 更新日期 |
 | --- | --- | :---: | :---: |
+| [sing-box 1.14 智能分流规则实战：如何让国内网银与镜像直连、海外 AI 自动走代理](./guides/zh/singbox-smart-split-rules-tutorial.md) | [查看完整原文](https://yivpn.net/guides/singbox-smart-split-rules-tutorial/) | `dev` | `2026-12-01` |
 | [Pinterest、Figma、Behance、Dribbble 打不开或协作卡顿？设计师高速分流设置](./guides/zh/designer-figma-pinterest-acceleration.md) | [查看完整原文](https://yivpn.net/guides/designer-figma-pinterest-acceleration/) | `crossborder` | `2026-11-29` |
 | [Midjourney + Discord 国内稳定出图与高清原图秒加载完整指南（2026 设计师版）](./guides/zh/midjourney-discord-network-guide.md) | [查看完整原文](https://yivpn.net/guides/midjourney-discord-network-guide/) | `ai` | `2026-11-27` |
 | [云服务器与 Docker 拉不动 GitHub、Docker Hub、HuggingFace？一条命令不断 SSH 接入代理](./guides/zh/linux-server-docker-github-proxy.md) | [查看完整原文](https://yivpn.net/guides/linux-server-docker-github-proxy/) | `dev` | `2026-11-25` |
@@ -19,6 +20,7 @@
 
 ## 繁體中文精選指南（香港 / 台灣）
 
+- [Claude 帳號點解成日被封（Account Disabled）？香港與台灣用戶 7 個網路自查清單](./guides/zh-tw/claude-account-ban-checklist-hk-tw.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/claude-account-ban-checklist-hk-tw/)
 - [Global TUN 虛擬網卡 vs 系統代理：點解開咗 VPN 終端機、遊戲同語音仲係連唔上？](./guides/zh-tw/tun-vs-system-proxy.md) · [官網完整原文](https://yivpn.net/zh-tw/vs/tun-vs-system-proxy/)
 - [開 VPN 點樣唔影響 PayMe、轉數快 FPS、八達通同台灣網銀／LINE Pay？Smart Split 設定教學](./guides/zh-tw/hk-tw-banking-payme-linepay-smart-split.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/hk-tw-banking-payme-linepay-smart-split/)
 - [香港與台灣開發者必備：Cursor、Claude Code、Codex 終端機代理與本地 MCP 自動分流教學](./guides/zh-tw/ai-coding-tools-proxy.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/ai-coding-tools-proxy/)

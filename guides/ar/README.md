@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [تقليل البنق (Ping) واستقرار الألعاب السحابية على شبكات 5G في الكويت (Zain و STC و Ooredoo)](./kuwait-5g-gaming-ping-smart-route.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/kuwait-5g-gaming-ping-smart-route/) | `crossborder` | `2026-12-01` |
 | [حل مشكلة تقطيع الاتصال وفقدان الحزم (Packet Loss) على Omantel و Ooredoo عُمان عبر QUIC](./oman-omantel-packet-loss-quic-fix.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/oman-omantel-packet-loss-quic-fix/) | `crossborder` | `2026-11-29` |
 | [استقرار الاجتماعات السحابية والعمل عن بُعد في قطر على شبكات Ooredoo وVodafone ببروتوكول Hysteria2](./qatar-ooredoo-remote-work-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/qatar-ooredoo-remote-work-hysteria2/) | `crossborder` | `2026-11-27` |
 | [VPN مجاني للكمبيوتر والأندرويد بدون تسجيل أو بطاقة ائتمان: 90 دقيقة يومياً (2026)](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-11-25` |

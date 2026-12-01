@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Global TUN vs. systemproxy: hvorfor terminal, Docker og stemmesamtaler ignorerer vanlig VPN](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/no/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-01` |
 | [Sett opp proxy og lokal MCP for Claude Code, Cursor og Codex i terminalen (Windows, macOS og Linux)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/no/guides/ai-coding-tools-proxy/) | `dev` | `2026-11-29` |
 | [Stabilt VPN på Vy-tog, Oslo Lufthavn Gardermoen og på hytta (4G/5G): hvorfor Hysteria2 tåler pakketap](./stabilt-vpn-vy-tog-gardermoen-hytta-5g.md) | [Read on yivpn.net](https://yivpn.net/no/guides/stabilt-vpn-vy-tog-gardermoen-hytta-5g/) | `crossborder` | `2026-11-27` |
 | [Gratis VPN for PC og Mac uten registrering: 90 minutter daglig uten e-post eller bankkort](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/no/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-11-25` |

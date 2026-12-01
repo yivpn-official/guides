@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Global TUN vs Proxy do Sistema: por que jogos, chamadas de voz e terminal ignoram sua VPN comum?](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/pt/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-01` |
 | [Como configurar proxy e MCP local para Claude Code, Cursor e Codex no terminal (Windows, Mac e Linux)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/ai-coding-tools-proxy/) | `dev` | `2026-11-29` |
 | [VPN em Portugal (MEO, NOS, Vodafone PT): como proteger a privacidade sem bloquear o MB WAY nem o Portal das Finanças](./vpn-portugal-mbway-meo-nos-smart-split.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/vpn-portugal-mbway-meo-nos-smart-split/) | `crossborder` | `2026-11-27` |
 | [Internet lenta à noite na Claro, Vivo e Oi Fibra para sites internacionais? Como o Hysteria2 reduz perda de pacotes](./perda-de-pacotes-claro-vivo-fibra-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/perda-de-pacotes-claro-vivo-fibra-hysteria2/) | `crossborder` | `2026-11-25` |

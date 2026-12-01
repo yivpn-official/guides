@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Configurare proxy e server MCP locale per Claude Code, Cursor e Codex nel terminale (Guida Sviluppatori)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/it/guides/ai-coding-tools-proxy/) | `dev` | `2026-12-01` |
 | [Wi-Fi pubblico sicuro su Frecciarossa, Italo, aeroporti di Fiumicino/Malpensa e hotel: guida pratica](./wifi-pubblico-sicuro-frecciarossa-aeroporti-hotel.md) | [Read on yivpn.net](https://yivpn.net/it/guides/wifi-pubblico-sicuro-frecciarossa-aeroporti-hotel/) | `crossborder` | `2026-11-29` |
 | [VPN in Canton Ticino e Svizzera italiana (Lugano, Bellinzona): privacy anti-tracking IA e RSI in accesso diretto](./svizzera-italiana-ticino-privacy-smart-split.md) | [Read on yivpn.net](https://yivpn.net/it/guides/svizzera-italiana-ticino-privacy-smart-split/) | `crossborder` | `2026-11-27` |
 | [VPN gratis per PC e Mac senza registrazione: 90 minuti al giorno senza email o carta di credito (2026)](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/it/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-11-25` |

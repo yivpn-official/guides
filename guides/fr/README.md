@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [VPN au Québec et au Canada (Vidéotron, Bell, Fizz) : éviter le bridage FAI et protéger ses données Loi 25](./quebec-canada-bridage-fai-confidentialite.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/quebec-canada-bridage-fai-confidentialite/) | `crossborder` | `2026-12-01` |
 | [VPN en Suisse romande (Genève, Lausanne) : confidentialité, anti-tracking IA et RTS en accès direct](./suisse-romande-confidentialite-smart-split.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/suisse-romande-confidentialite-smart-split/) | `crossborder` | `2026-11-29` |
 | [Banques françaises (Crédit Agricole, BNP, BoursoBank) & Impots.gouv : garder l’accès direct via Smart Split](./banques-francaises-impots-smart-split-vpn.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/banques-francaises-impots-smart-split-vpn/) | `crossborder` | `2026-11-27` |
 | [VPN gratuit sur PC et Mac sans inscription : 90 minutes par jour sans carte bancaire (Test 2026)](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-11-25` |

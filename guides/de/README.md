@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Kostenloses VPN für Windows & macOS ohne Anmeldung: 90 Minuten täglich im Praxistest (2026)](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/de/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-12-01` |
 | [VPN für die Schweiz (Swisscom, Sunrise, Salt): Schutz vor KI-Tracking & stabiles Smart-Split-Streaming](./schweiz-datenschutz-streaming-smart-split.md) | [Read on yivpn.net](https://yivpn.net/de/guides/schweiz-datenschutz-streaming-smart-split/) | `crossborder` | `2026-11-29` |
 | [DSGVO-konformes VPN ohne Konto-Zwang: Warum ein anonymer Aktivierungscode sicherer als ein E-Mail-Login ist](./dsgvo-vpn-ohne-registrierung-aktivierungscode.md) | [Read on yivpn.net](https://yivpn.net/de/guides/dsgvo-vpn-ohne-registrierung-aktivierungscode/) | `crossborder` | `2026-11-27` |
 | [Online-Banking (Sparkasse, ING, DKB) & Fritz!Box-Heimnetz trotz VPN direkt nutzen: Smart-Split-Anleitung](./online-banking-fritzbox-smart-split-vpn.md) | [Read on yivpn.net](https://yivpn.net/de/guides/online-banking-fritzbox-smart-split-vpn/) | `crossborder` | `2026-11-25` |

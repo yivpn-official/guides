@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Claude 帳號點解成日被封（Account Disabled）？香港與台灣用戶 7 個網路自查清單](./claude-account-ban-checklist-hk-tw.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/claude-account-ban-checklist-hk-tw/) | `ai` | `2026-12-01` |
 | [Global TUN 虛擬網卡 vs 系統代理：點解開咗 VPN 終端機、遊戲同語音仲係連唔上？](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/vs/tun-vs-system-proxy/) | `comparison` | `2026-11-29` |
 | [開 VPN 點樣唔影響 PayMe、轉數快 FPS、八達通同台灣網銀／LINE Pay？Smart Split 設定教學](./hk-tw-banking-payme-linepay-smart-split.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/hk-tw-banking-payme-linepay-smart-split/) | `crossborder` | `2026-11-27` |
 | [香港與台灣開發者必備：Cursor、Claude Code、Codex 終端機代理與本地 MCP 自動分流教學](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/ai-coding-tools-proxy/) | `dev` | `2026-11-25` |

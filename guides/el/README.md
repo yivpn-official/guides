@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Ρύθμιση proxy και τοπικού MCP για Claude Code, Cursor και Codex στο τερματικό (Οδηγός Developers)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/el/guides/ai-coding-tools-proxy/) | `dev` | `2026-12-01` |
 | [Ασφαλές δημόσιο Wi-Fi σε αεροδρόμια (Αθήνα, Λάρνακα), πλοία, ξενοδοχεία και καφέ](./asfales-dimosio-wifi-aerodromia-ploia-xenodocheia.md) | [Read on yivpn.net](https://yivpn.net/el/guides/asfales-dimosio-wifi-aerodromia-ploia-xenodocheia/) | `crossborder` | `2026-11-29` |
 | [Αργό διεθνές ίντερνετ το βράδυ σε Cosmote, Nova και Vodafone; Πώς το Hysteria2 μειώνει το packet loss](./cosmote-nova-vodafone-packet-loss-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/el/guides/cosmote-nova-vodafone-packet-loss-hysteria2/) | `crossborder` | `2026-11-27` |
 | [Δωρεάν VPN για PC και Android χωρίς εγγραφή: 90 λεπτά κάθε μέρα χωρίς κάρτα ή email (Οδηγός 2026)](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/el/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-11-25` |

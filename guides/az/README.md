@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Proqramçılar üçün Claude Code, Cursor və Codex terminal proksi və yerli MCP tənzimləməsi](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/az/guides/ai-coding-tools-proxy/) | `dev` | `2026-12-01` |
 | [ChatGPT, Claude, Gemini və Cursor-u Azərbaycanda IP xətası olmadan stabil işlətmək qaydası](./chatgpt-claude-cursor-azerbaycan-qurasdirma.md) | [Read on yivpn.net](https://yivpn.net/az/guides/chatgpt-claude-cursor-azerbaycan-qurasdirma/) | `ai` | `2026-11-29` |
 | [Azercell, Bakcell və Nar 4G/5G şəbəkələrində aşağı ping və oyun/Discord səs sabitliyi: Global TUN bələdçisi](./azercell-bakcell-oyun-discord-global-tun.md) | [Read on yivpn.net](https://yivpn.net/az/guides/azercell-bakcell-oyun-discord-global-tun/) | `crossborder` | `2026-11-27` |
 | [Qeydiyyatsız və kartsız pulsuz VPN (PC və Android): hər gün yenilənən 90 dəqiqəlik limit (2026)](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/az/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-11-25` |
