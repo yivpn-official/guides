@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs. Mullvad VPN (2026): anonyme aktiveringskoder, $2.99/mnd og innebygd Smart Split sammenlignet](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/no/vs/mullvad-vpn/) | `comparison` | `2026-12-03` |
 | [Global TUN vs. systemproxy: hvorfor terminal, Docker og stemmesamtaler ignorerer vanlig VPN](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/no/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-01` |
 | [Sett opp proxy og lokal MCP for Claude Code, Cursor og Codex i terminalen (Windows, macOS og Linux)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/no/guides/ai-coding-tools-proxy/) | `dev` | `2026-11-29` |
 | [Stabilt VPN på Vy-tog, Oslo Lufthavn Gardermoen og på hytta (4G/5G): hvorfor Hysteria2 tåler pakketap](./stabilt-vpn-vy-tog-gardermoen-hytta-5g.md) | [Read on yivpn.net](https://yivpn.net/no/guides/stabilt-vpn-vy-tog-gardermoen-hytta-5g/) | `crossborder` | `2026-11-27` |

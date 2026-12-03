@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Proton VPN 무료 버전 비교 (2026): 매일 90분 저지연 도쿄 연결 vs 혼잡한 무료 서버](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/ko/vs/proton-vpn-free/) | `comparison` | `2026-12-03` |
 | [카페·KTX·인천공항·호텔 공용 와이파이 보안 가이드: 패킷 감청과 세션 탈취 방지법](./ktx-airport-cafe-public-wifi-security.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/ktx-airport-cafe-public-wifi-security/) | `crossborder` | `2026-12-01` |
 | [Global TUN 가상 네트워크 카드 vs 시스템 프록시: 게임·디스코드 음성·Docker가 일반 VPN을 무시하는 이유](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/ko/vs/tun-vs-system-proxy/) | `comparison` | `2026-11-29` |
 | [Claude Code·Cursor·Codex 터미널 프록시 및 로컬 MCP 자동 라우팅 설정 완벽 가이드](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/ai-coding-tools-proxy/) | `dev` | `2026-11-27` |

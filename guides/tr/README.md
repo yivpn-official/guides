@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [VPN siteleri açılmadığında güvenli kurulum: Resmi GitHub Releases üzerinden SHA-256 doğrulamalı indirme](./github-uzerinden-guvenli-vpn-indirme-rehberi.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/github-uzerinden-guvenli-vpn-indirme-rehberi/) | `dev` | `2026-12-03` |
 | [Wattpad ve uluslararası içerik platformlarına bağlantı sorunları: PC ve mobil için hızlı çözüm adımları](./wattpad-erisim-ve-baglanti-sorunu-cozumu.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/wattpad-erisim-ve-baglanti-sorunu-cozumu/) | `crossborder` | `2026-12-01` |
 | [VPN açıkken e-Devlet, mobil bankacılık (Garanti, İşCep, Ziraat) ve Trendyol’a doğrudan bağlanma: Smart Split](./edevlet-bankacilik-smart-split-ayarlari.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/edevlet-bankacilik-smart-split-ayarlari/) | `crossborder` | `2026-11-29` |
 | [Turkcell Superonline ve Türk Telekom fiberde VPN neden kopar? VLESS+REALITY ve Hysteria2 çözümü](./superonline-turk-telekom-vpn-kopma-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/superonline-turk-telekom-vpn-kopma-hysteria2/) | `crossborder` | `2026-11-27` |

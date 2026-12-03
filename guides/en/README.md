@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Proton VPN Free (2026): 90 Daily Low-Latency Minutes vs Unlimited Free Servers](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/en/vs/proton-vpn-free/) | `comparison` | `2026-12-03` |
 | [Fixing High Packet Loss on Gulf 5G & Fiber (Omantel, Zain KW, STC): Hysteria2 vs WireGuard](./oman-kuwait-5g-packet-loss-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/en/guides/oman-kuwait-5g-packet-loss-hysteria2/) | `crossborder` | `2026-12-01` |
 | [What Is an MCP VPN? Let Claude Code and AI Agents Manage Their Own Network](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/en/guides/mcp-vpn-ai-agents/) | `ai` | `2026-11-29` |
 | [Doha & Manama Remote Work VPN: Low-Jitter QUIC Setup on Ooredoo, Vodafone Qatar & Batelco](./qatar-bahrain-remote-work-quic-vpn.md) | [Read on yivpn.net](https://yivpn.net/en/guides/qatar-bahrain-remote-work-quic-vpn/) | `crossborder` | `2026-11-27` |

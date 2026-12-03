@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [跨境电商网络防关联指南：共享节点 vs 独享固定 IP 在 Amazon 与 TikTok Shop 中怎么选？](./cross-border-ecommerce-ip-isolation.md) | [Read on yivpn.net](https://yivpn.net/guides/cross-border-ecommerce-ip-isolation/) | `crossborder` | `2026-12-03` |
 | [sing-box 1.14 智能分流规则实战：如何让国内网银与镜像直连、海外 AI 自动走代理](./singbox-smart-split-rules-tutorial.md) | [Read on yivpn.net](https://yivpn.net/guides/singbox-smart-split-rules-tutorial/) | `dev` | `2026-12-01` |
 | [Pinterest、Figma、Behance、Dribbble 打不开或协作卡顿？设计师高速分流设置](./designer-figma-pinterest-acceleration.md) | [Read on yivpn.net](https://yivpn.net/guides/designer-figma-pinterest-acceleration/) | `crossborder` | `2026-11-29` |
 | [Midjourney + Discord 国内稳定出图与高清原图秒加载完整指南（2026 设计师版）](./midjourney-discord-network-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/midjourney-discord-network-guide/) | `ai` | `2026-11-27` |

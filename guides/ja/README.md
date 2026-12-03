@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [夜間帯のマンション光回線・モバイル5Gの「パケ詰まり」対策：Hysteria2とWireGuardの実測比較](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-03` |
 | [MCP VPNとは？AIエージェントが自律的にネットワーク経路とプロキシを制御する新しい仕組み](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-01` |
 | [Global TUNモードとシステムプロキシの違い：WSL2・Docker・CLIツールがVPNを通らない原因と解決策](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/ja/vs/tun-vs-system-proxy/) | `comparison` | `2026-11-29` |
 | [VPN接続中でもPayPay・マイナポータル・国内ネット銀行をそのまま使う「Smart Split」設定術](./paypay-mynaportal-banking-smart-split.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/paypay-mynaportal-banking-smart-split/) | `crossborder` | `2026-11-27` |

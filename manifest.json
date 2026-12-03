@@ -1,10 +1,24 @@
 {
   "brand": "YiVPN",
   "website": "https://yivpn.net",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "languageCount": 20,
-  "guideCount": 125,
+  "guideCount": 145,
   "guides": [
+    {
+      "lang": "zh",
+      "hreflang": "zh-Hans",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "cross-border-ecommerce-ip-isolation",
+      "h1": "跨境电商网络防关联指南：共享节点 vs 独享固定 IP 在 Amazon 与 TikTok Shop 中怎么选？",
+      "description": "跨境电商防关联必读：拆解 Amazon 与 TikTok Shop 指纹及 ASN/IP 风控机制，对比共享节点与独享静态住宅 IP，并用 YiVPN Smart Split 保持店小秘与网银直连。",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/guides/cross-border-ecommerce-ip-isolation/",
+      "githubPath": "guides/zh/cross-border-ecommerce-ip-isolation.md"
+    },
     {
       "lang": "zh",
       "hreflang": "zh-Hans",
@@ -135,6 +149,20 @@
       "lang": "zh-tw",
       "hreflang": "zh-Hant",
       "type": "guide",
+      "cluster": "crossborder",
+      "slug": "hinet-hkbn-peak-hour-packet-loss-hysteria2",
+      "h1": "中華電信 HiNet、香港寬頻 HKBN／網上行晚高峰連海外慢？Hysteria2 抗丟包實測",
+      "description": "實測中華電信 HiNet、台灣大哥大與香港寬頻 HKBN、網上行晚高峰連海外延遲與丟包，解析 Hysteria2 短憑證鏈抗丟包及 Smart Split 港台金融直連設定。",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/zh-tw/guides/hinet-hkbn-peak-hour-packet-loss-hysteria2/",
+      "githubPath": "guides/zh-tw/hinet-hkbn-peak-hour-packet-loss-hysteria2.md"
+    },
+    {
+      "lang": "zh-tw",
+      "hreflang": "zh-Hant",
+      "type": "guide",
       "cluster": "ai",
       "slug": "claude-account-ban-checklist-hk-tw",
       "h1": "Claude 帳號點解成日被封（Account Disabled）？香港與台灣用戶 7 個網路自查清單",
@@ -214,6 +242,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/zh-tw/guides/hong-kong-chatgpt-claude-gemini-guide/",
       "githubPath": "guides/zh-tw/hong-kong-chatgpt-claude-gemini-guide.md"
+    },
+    {
+      "lang": "en",
+      "hreflang": "en",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "proton-vpn-free",
+      "h1": "YiVPN vs Proton VPN Free (2026): 90 Daily Low-Latency Minutes vs Unlimited Free Servers",
+      "description": "Compare YiVPN vs Proton VPN Free in 2026: 90 daily no-signup minutes with Smart Split and Hysteria2 vs unlimited auto-assigned free servers.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "vs-proton-vpn-free",
+      "canonicalUrl": "https://yivpn.net/en/vs/proton-vpn-free/",
+      "githubPath": "guides/en/proton-vpn-free.md"
     },
     {
       "lang": "en",
@@ -331,6 +373,20 @@
       "lang": "ru",
       "hreflang": "ru",
       "type": "guide",
+      "cluster": "ai",
+      "slug": "ai-coding-tools-proxy",
+      "h1": "Настройка прокси и локального MCP для Cursor, Claude Code и Codex в терминале Windows, macOS и Linux",
+      "description": "Настройка прокси и локального MCP (127.0.0.1:38419) для Cursor, Claude Code и Codex с yivpn-agent-cli, Global TUN и Smart Split для РФ.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "ai-coding-tools-proxy",
+      "canonicalUrl": "https://yivpn.net/ru/guides/ai-coding-tools-proxy/",
+      "githubPath": "guides/ru/ai-coding-tools-proxy.md"
+    },
+    {
+      "lang": "ru",
+      "hreflang": "ru",
+      "type": "guide",
       "cluster": "comparison",
       "slug": "free-pc-vpn-no-signup",
       "h1": "Бесплатный VPN для ПК и Android без регистрации: 90 минут каждый день без привязки карты (2026)",
@@ -410,6 +466,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/ru/guides/pochemu-tormozit-4k-video-quic-hysteria2/",
       "githubPath": "guides/ru/pochemu-tormozit-4k-video-quic-hysteria2.md"
+    },
+    {
+      "lang": "ja",
+      "hreflang": "ja",
+      "type": "guide",
+      "cluster": "comparison",
+      "slug": "hysteria2-vs-wireguard-vs-reality",
+      "h1": "夜間帯のマンション光回線・モバイル5Gの「パケ詰まり」対策：Hysteria2とWireGuardの実測比較",
+      "description": "夜間帯のマンション光回線PPPoE混雑やドコモ・au 5Gのパケ詰まりを検証。0%〜15%のパケットロス環境でHysteria2・WireGuard・VLESS+REALITYを実測比較します。",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "hysteria2-vs-wireguard-vs-reality",
+      "canonicalUrl": "https://yivpn.net/ja/guides/hysteria2-vs-wireguard-vs-reality/",
+      "githubPath": "guides/ja/hysteria2-vs-wireguard-vs-reality.md"
     },
     {
       "lang": "ja",
@@ -498,6 +568,20 @@
     {
       "lang": "ko",
       "hreflang": "ko",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "proton-vpn-free",
+      "h1": "YiVPN vs Proton VPN 무료 버전 비교 (2026): 매일 90분 저지연 도쿄 연결 vs 혼잡한 무료 서버",
+      "description": "YiVPN 무료(매일 90분·도쿄 수동 선택·Smart Split)와 Proton VPN 무료(무제한·이메일 가입·랜덤 서버)를 KT·SKB·LG U+ 환경 기준으로 객관 비교합니다.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "vs-proton-vpn-free",
+      "canonicalUrl": "https://yivpn.net/ko/vs/proton-vpn-free/",
+      "githubPath": "guides/ko/proton-vpn-free.md"
+    },
+    {
+      "lang": "ko",
+      "hreflang": "ko",
       "type": "guide",
       "cluster": "crossborder",
       "slug": "ktx-airport-cafe-public-wifi-security",
@@ -578,6 +662,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/ko/guides/kt-skb-lgu-overseas-buffering-hysteria2/",
       "githubPath": "guides/ko/kt-skb-lgu-overseas-buffering-hysteria2.md"
+    },
+    {
+      "lang": "es",
+      "hreflang": "es",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "trabajo-remoto-latam-eeuu-estabilidad-hysteria2",
+      "h1": "Trabajo remoto desde México, Colombia y Argentina hacia EE. UU.: evitar microcortes en Telmex, Izzi y Claro",
+      "description": "Estabilidad en trabajo remoto hacia EE. UU. desde Telmex, Izzi y Claro: Hysteria2, VLESS+REALITY y Smart Split sin cortar Nequi ni SPEI.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/es/guides/trabajo-remoto-latam-eeuu-estabilidad-hysteria2/",
+      "githubPath": "guides/es/trabajo-remoto-latam-eeuu-estabilidad-hysteria2.md"
     },
     {
       "lang": "es",
@@ -668,6 +766,20 @@
       "hreflang": "fr",
       "type": "guide",
       "cluster": "crossborder",
+      "slug": "luxembourg-teletravail-luxtrust-smart-split",
+      "h1": "Télétravail et frontaliers au Luxembourg (POST, Tango, Orange LU) : VPN rapide sans bloquer LuxTrust",
+      "description": "Télétravail au Luxembourg (POST, Tango, Orange LU) : VPN rapide avec Smart Split pour garder LuxTrust, Guichet.lu, BCEE et BGL en direct.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "luxembourg-commuter-privacy-vpn",
+      "canonicalUrl": "https://yivpn.net/fr/guides/luxembourg-teletravail-luxtrust-smart-split/",
+      "githubPath": "guides/fr/luxembourg-teletravail-luxtrust-smart-split.md"
+    },
+    {
+      "lang": "fr",
+      "hreflang": "fr",
+      "type": "guide",
+      "cluster": "crossborder",
       "slug": "quebec-canada-bridage-fai-confidentialite",
       "h1": "VPN au Québec et au Canada (Vidéotron, Bell, Fizz) : éviter le bridage FAI et protéger ses données Loi 25",
       "description": "VPN au Québec et Canada (Vidéotron, Bell, Fizz) : Hysteria2 anti-bridage, confidentialité Loi 25 sans courriel et Smart Split Desjardins, Interac.",
@@ -746,6 +858,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/fr/guides/confidentialite-filtrage-dns-france-guide/",
       "githubPath": "guides/fr/confidentialite-filtrage-dns-france-guide.md"
+    },
+    {
+      "lang": "de",
+      "hreflang": "de",
+      "type": "guide",
+      "cluster": "ai",
+      "slug": "ai-coding-tools-proxy",
+      "h1": "Claude Code, Cursor & Codex hinter Proxy und Global TUN: Lokales MCP- & CLI-Setup für Entwickler",
+      "description": "Claude Code, Cursor & Codex unter Proxy, WSL2 und Telekom/Vodafone: yivpn-agent-cli (10808), Global TUN, lokaler MCP (38419) & Smart Split.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "ai-coding-tools-proxy",
+      "canonicalUrl": "https://yivpn.net/de/guides/ai-coding-tools-proxy/",
+      "githubPath": "guides/de/ai-coding-tools-proxy.md"
     },
     {
       "lang": "de",
@@ -834,6 +960,20 @@
     {
       "lang": "pt",
       "hreflang": "pt",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "wifi-publico-seguro-aeroportos-hoteis-cafes",
+      "h1": "Wi-Fi público seguro em aeroportos (Guarulhos, Congonhas, Lisboa), hotéis e cafés: guia contra roubo de sessão",
+      "description": "Guia de Wi-Fi público em Guarulhos, Congonhas e Lisboa: portal cativo, Hysteria2/VLESS+REALITY e Smart Split sem bloquear Pix ou MB WAY.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "public-wifi-security-guide",
+      "canonicalUrl": "https://yivpn.net/pt/guides/wifi-publico-seguro-aeroportos-hoteis-cafes/",
+      "githubPath": "guides/pt/wifi-publico-seguro-aeroportos-hoteis-cafes.md"
+    },
+    {
+      "lang": "pt",
+      "hreflang": "pt",
       "type": "vs",
       "cluster": "comparison",
       "slug": "tun-vs-system-proxy",
@@ -918,6 +1058,20 @@
     {
       "lang": "it",
       "hreflang": "it",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "tun-vs-system-proxy",
+      "h1": "Global TUN vs Proxy di sistema: perché terminale, Docker, WSL2 e giochi ignorano la VPN tradizionale",
+      "description": "Global TUN (Wintun/utun) vs Proxy di sistema per Docker, WSL2, git e gaming su TIM/Fastweb: sing-box 1.14.3 e Smart Split per SPID e PagoPA.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "tun-vs-system-proxy",
+      "canonicalUrl": "https://yivpn.net/it/vs/tun-vs-system-proxy/",
+      "githubPath": "guides/it/tun-vs-system-proxy.md"
+    },
+    {
+      "lang": "it",
+      "hreflang": "it",
       "type": "guide",
       "cluster": "dev",
       "slug": "ai-coding-tools-proxy",
@@ -998,6 +1152,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/it/guides/spid-cie-home-banking-smart-split-vpn/",
       "githubPath": "guides/it/spid-cie-home-banking-smart-split-vpn.md"
+    },
+    {
+      "lang": "tr",
+      "hreflang": "tr",
+      "type": "guide",
+      "cluster": "dev",
+      "slug": "github-uzerinden-guvenli-vpn-indirme-rehberi",
+      "h1": "VPN siteleri açılmadığında güvenli kurulum: Resmi GitHub Releases üzerinden SHA-256 doğrulamalı indirme",
+      "description": "GitHub Releases üzerinden SHA-256 doğrulamalı YiVPN v1.0.14 kurulumu, %100 çevrimdışı sing-box 1.14.3 çekirdeği ve e-Devlet Smart Split rehberi.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/tr/guides/github-uzerinden-guvenli-vpn-indirme-rehberi/",
+      "githubPath": "guides/tr/github-uzerinden-guvenli-vpn-indirme-rehberi.md"
     },
     {
       "lang": "tr",
@@ -1088,6 +1256,20 @@
       "hreflang": "ar",
       "type": "guide",
       "cluster": "crossborder",
+      "slug": "bahrain-benefitpay-hybrid-work-vpn",
+      "h1": "حماية الخصوصية والعمل الهجين في البحرين على Batelco وZain مع بقاء BenefitPay مباشراً",
+      "description": "دليل العمل الهجين في البحرين على Batelco وZain: تشفير الاجتماعات عبر Hysteria2 مع إبقاء BenefitPay وbahrain.bh وبنوك .bh على الاتصال المباشر.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/ar/guides/bahrain-benefitpay-hybrid-work-vpn/",
+      "githubPath": "guides/ar/bahrain-benefitpay-hybrid-work-vpn.md"
+    },
+    {
+      "lang": "ar",
+      "hreflang": "ar",
+      "type": "guide",
+      "cluster": "crossborder",
       "slug": "kuwait-5g-gaming-ping-smart-route",
       "h1": "تقليل البنق (Ping) واستقرار الألعاب السحابية على شبكات 5G في الكويت (Zain و STC و Ooredoo)",
       "description": "تقليل البنق وتثبيت الألعاب والديسكورد على شبكات 5G في الكويت (Zain وSTC وOoredoo) عبر Hysteria2 وإبقاء KNET وسهل بالمسار المباشر.",
@@ -1166,6 +1348,20 @@
       "hreflangGroup": "uae-pass-wifi-smart-split",
       "canonicalUrl": "https://yivpn.net/ar/guides/uae-dubai-wifi-uae-pass-smart-split/",
       "githubPath": "guides/ar/uae-dubai-wifi-uae-pass-smart-split.md"
+    },
+    {
+      "lang": "nl",
+      "hreflang": "nl",
+      "type": "guide",
+      "cluster": "ai",
+      "slug": "ai-coding-tools-proxy",
+      "h1": "Proxy en lokale MCP instellen voor Claude Code, Cursor en Codex (Terminal & IDE handleiding)",
+      "description": "Claude Code, Cursor & Codex achter proxy of Global TUN op Ziggo/KPN: yivpn-agent-cli (10808), lokale MCP (38419) & Smart Split voor iDEAL.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "ai-coding-tools-proxy",
+      "canonicalUrl": "https://yivpn.net/nl/guides/ai-coding-tools-proxy/",
+      "githubPath": "guides/nl/ai-coding-tools-proxy.md"
     },
     {
       "lang": "nl",
@@ -1250,6 +1446,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/nl/guides/ideal-digid-bankieren-smart-split-vpn/",
       "githubPath": "guides/nl/ideal-digid-bankieren-smart-split-vpn.md"
+    },
+    {
+      "lang": "sv",
+      "hreflang": "sv",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "tun-vs-system-proxy",
+      "h1": "Global TUN jämfört med systemproxy: varför Docker, WSL2 och CLI-verktyg ignorerar vanlig VPN",
+      "description": "Teknisk jämförelse: därför kringgår Docker, WSL2, git och Discord UDP en systemproxy, och hur Global TUN + Smart Split skyddar BankID och Swish.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "tun-vs-system-proxy",
+      "canonicalUrl": "https://yivpn.net/sv/vs/tun-vs-system-proxy/",
+      "githubPath": "guides/sv/tun-vs-system-proxy.md"
     },
     {
       "lang": "sv",
@@ -1340,6 +1550,20 @@
       "hreflang": "no",
       "type": "vs",
       "cluster": "comparison",
+      "slug": "mullvad-vpn",
+      "h1": "YiVPN vs. Mullvad VPN (2026): anonyme aktiveringskoder, $2.99/mnd og innebygd Smart Split sammenlignet",
+      "description": "Sammenligning YiVPN vs. Mullvad (2026): e-postfri kode, $2.99/mnd mot €5/mnd, 90 min/dag gratis, Smart Split for Vipps/BankID og MCP-API.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "vs-mullvad-vpn",
+      "canonicalUrl": "https://yivpn.net/no/vs/mullvad-vpn/",
+      "githubPath": "guides/no/mullvad-vpn.md"
+    },
+    {
+      "lang": "no",
+      "hreflang": "no",
+      "type": "vs",
+      "cluster": "comparison",
       "slug": "tun-vs-system-proxy",
       "h1": "Global TUN vs. systemproxy: hvorfor terminal, Docker og stemmesamtaler ignorerer vanlig VPN",
       "description": "Teknisk sammenligning: derfor svikter systemproxy i terminal, Docker og Discord, mens Global TUN og Smart Split holder Vipps og BankID direkte.",
@@ -1418,6 +1642,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/no/guides/vipps-bankid-altinn-smart-split-vpn/",
       "githubPath": "guides/no/vipps-bankid-altinn-smart-split-vpn.md"
+    },
+    {
+      "lang": "da",
+      "hreflang": "da",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "mullvad-vpn",
+      "h1": "YiVPN vs. Mullvad VPN (2026): anonym aktiveringskode, $2.99/md. og Smart Split sammenlignet",
+      "description": "Sammenligning af YiVPN og Mullvad VPN: kode uden e-mail, $2.99/md. mod €5/md., 90 min/dag gratis samt Smart Split til MitID, MobilePay og e-Boks.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "vs-mullvad-vpn",
+      "canonicalUrl": "https://yivpn.net/da/vs/mullvad-vpn/",
+      "githubPath": "guides/da/mullvad-vpn.md"
     },
     {
       "lang": "da",
@@ -1506,6 +1744,20 @@
     {
       "lang": "el",
       "hreflang": "el",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "tun-vs-system-proxy",
+      "h1": "Global TUN έναντι Proxy συστήματος: γιατί το Docker, τα παιχνίδια και οι κλήσεις φωνής αγνοούν το απλό VPN",
+      "description": "Σύγκριση Global TUN vs Proxy: γιατί Docker, WSL2, gaming και Discord αγνοούν το proxy, ενώ το Smart Split κρατά Gov.gr και τράπεζες απευθείας.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "tun-vs-system-proxy",
+      "canonicalUrl": "https://yivpn.net/el/vs/tun-vs-system-proxy/",
+      "githubPath": "guides/el/tun-vs-system-proxy.md"
+    },
+    {
+      "lang": "el",
+      "hreflang": "el",
       "type": "guide",
       "cluster": "dev",
       "slug": "ai-coding-tools-proxy",
@@ -1590,6 +1842,20 @@
     {
       "lang": "fa",
       "hreflang": "fa",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "tun-vs-system-proxy",
+      "h1": "تفاوت حالت Global TUN با پروکسی سیستم: چرا بازی‌ها، دیسکورد، Docker و ترمینال از VPN عادی عبور نمی‌کنند؟",
+      "description": "مقایسه فنی Global TUN با System Proxy: چرا Git، Docker و دیسکورد از پروکسی سیستم رد نمی‌شوند و Smart Split چطور شاپرک را مستقیم نگه می‌دارد؟",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "tun-vs-system-proxy",
+      "canonicalUrl": "https://yivpn.net/fa/vs/tun-vs-system-proxy/",
+      "githubPath": "guides/fa/tun-vs-system-proxy.md"
+    },
+    {
+      "lang": "fa",
+      "hreflang": "fa",
       "type": "guide",
       "cluster": "dev",
       "slug": "ai-coding-tools-proxy",
@@ -1670,6 +1936,20 @@
       "hreflangGroup": "hysteria2-vs-wireguard-vs-reality",
       "canonicalUrl": "https://yivpn.net/fa/guides/hysteria2-vs-wireguard-vs-reality/",
       "githubPath": "guides/fa/hysteria2-vs-wireguard-vs-reality.md"
+    },
+    {
+      "lang": "az",
+      "hreflang": "az",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "tun-vs-system-proxy",
+      "h1": "Global TUN və Sistem Proksisi fərqi: niyə oyunlar, Docker və terminal adi VPN-i görmür?",
+      "description": "Global TUN (Wintun/utun) və Sistem Proksisi fərqi: Docker, WSL2, terminal, Discord və oyunlar üçün YiVPN v1.0.14 və Smart Split bələdçisi.",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "hreflangGroup": "tun-vs-system-proxy",
+      "canonicalUrl": "https://yivpn.net/az/vs/tun-vs-system-proxy/",
+      "githubPath": "guides/az/tun-vs-system-proxy.md"
     },
     {
       "lang": "az",

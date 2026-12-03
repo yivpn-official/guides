@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Wi-Fi público seguro em aeroportos (Guarulhos, Congonhas, Lisboa), hotéis e cafés: guia contra roubo de sessão](./wifi-publico-seguro-aeroportos-hoteis-cafes.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/wifi-publico-seguro-aeroportos-hoteis-cafes/) | `crossborder` | `2026-12-03` |
 | [Global TUN vs Proxy do Sistema: por que jogos, chamadas de voz e terminal ignoram sua VPN comum?](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/pt/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-01` |
 | [Como configurar proxy e MCP local para Claude Code, Cursor e Codex no terminal (Windows, Mac e Linux)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/ai-coding-tools-proxy/) | `dev` | `2026-11-29` |
 | [VPN em Portugal (MEO, NOS, Vodafone PT): como proteger a privacidade sem bloquear o MB WAY nem o Portal das Finanças](./vpn-portugal-mbway-meo-nos-smart-split.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/vpn-portugal-mbway-meo-nos-smart-split/) | `crossborder` | `2026-11-27` |
