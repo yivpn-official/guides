@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Proton VPN 免費版對比（2026）：每日 90 分鐘低延遲節點 vs 免費擠塞伺服器](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/vs/proton-vpn-free/) | `comparison` | `2026-12-05` |
 | [中華電信 HiNet、香港寬頻 HKBN／網上行晚高峰連海外慢？Hysteria2 抗丟包實測](./hinet-hkbn-peak-hour-packet-loss-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/hinet-hkbn-peak-hour-packet-loss-hysteria2/) | `crossborder` | `2026-12-03` |
 | [Claude 帳號點解成日被封（Account Disabled）？香港與台灣用戶 7 個網路自查清單](./claude-account-ban-checklist-hk-tw.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/claude-account-ban-checklist-hk-tw/) | `ai` | `2026-12-01` |
 | [Global TUN 虛擬網卡 vs 系統代理：點解開咗 VPN 終端機、遊戲同語音仲係連唔上？](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/vs/tun-vs-system-proxy/) | `comparison` | `2026-11-29` |

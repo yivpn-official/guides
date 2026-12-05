@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [رفع مشکل Packet Loss و خطای MTU در اینترنت همراه اول، ایرانسل و مخابرات با تنظیمات QUIC](./fix-packet-loss-mtu-irancell-mci-quic.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/fix-packet-loss-mtu-irancell-mci-quic/) | `dev` | `2026-12-05` |
 | [تفاوت حالت Global TUN با پروکسی سیستم: چرا بازی‌ها، دیسکورد، Docker و ترمینال از VPN عادی عبور نمی‌کنند؟](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/fa/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-03` |
 | [تنظیم پروکسی ترمینال و سرور محلی MCP برای Cursor، Claude Code و Codex در ویندوز و لینوکس](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/ai-coding-tools-proxy/) | `dev` | `2026-12-01` |
 | [دسترسی پایدار برنامه‌نویسان به ChatGPT، Claude، Gemini، Docker Hub و GitHub بدون خطای تحریم IP](./stable-chatgpt-claude-github-access-developers.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/stable-chatgpt-claude-github-access-developers/) | `ai` | `2026-11-29` |

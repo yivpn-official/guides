@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Proton VPN 無料版を比較（2026）：毎日90分の低遅延通信と混雑する無料サーバーの違い](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/ja/vs/proton-vpn-free/) | `comparison` | `2026-12-05` |
 | [夜間帯のマンション光回線・モバイル5Gの「パケ詰まり」対策：Hysteria2とWireGuardの実測比較](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-03` |
 | [MCP VPNとは？AIエージェントが自律的にネットワーク経路とプロキシを制御する新しい仕組み](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-01` |
 | [Global TUNモードとシステムプロキシの違い：WSL2・Docker・CLIツールがVPNを通らない原因と解決策](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/ja/vs/tun-vs-system-proxy/) | `comparison` | `2026-11-29` |

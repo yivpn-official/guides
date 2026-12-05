@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Connexion 4G et fibre instable au Liban : pourquoi QUIC / Hysteria2 tient mieux que les VPN classiques](./liban-connexion-instable-quic-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/liban-connexion-instable-quic-hysteria2/) | `crossborder` | `2026-12-05` |
 | [Télétravail et frontaliers au Luxembourg (POST, Tango, Orange LU) : VPN rapide sans bloquer LuxTrust](./luxembourg-teletravail-luxtrust-smart-split.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/luxembourg-teletravail-luxtrust-smart-split/) | `crossborder` | `2026-12-03` |
 | [VPN au Québec et au Canada (Vidéotron, Bell, Fizz) : éviter le bridage FAI et protéger ses données Loi 25](./quebec-canada-bridage-fai-confidentialite.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/quebec-canada-bridage-fai-confidentialite/) | `crossborder` | `2026-12-01` |
 | [VPN en Suisse romande (Genève, Lausanne) : confidentialité, anti-tracking IA et RTS en accès direct](./suisse-romande-confidentialite-smart-split.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/suisse-romande-confidentialite-smart-split/) | `crossborder` | `2026-11-29` |

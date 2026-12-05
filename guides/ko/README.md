@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Hysteria2 vs WireGuard vs VLESS+REALITY: 패킷 손실이 심한 해외망·모바일 5G에서 가장 빠른 프로토콜은?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-05` |
 | [YiVPN vs Proton VPN 무료 버전 비교 (2026): 매일 90분 저지연 도쿄 연결 vs 혼잡한 무료 서버](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/ko/vs/proton-vpn-free/) | `comparison` | `2026-12-03` |
 | [카페·KTX·인천공항·호텔 공용 와이파이 보안 가이드: 패킷 감청과 세션 탈취 방지법](./ktx-airport-cafe-public-wifi-security.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/ktx-airport-cafe-public-wifi-security/) | `crossborder` | `2026-12-01` |
 | [Global TUN 가상 네트워크 카드 vs 시스템 프록시: 게임·디스코드 음성·Docker가 일반 VPN을 무시하는 이유](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/ko/vs/tun-vs-system-proxy/) | `comparison` | `2026-11-29` |

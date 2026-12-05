@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Global TUN или системный прокси: почему терминал, игры и Docker игнорируют обычный VPN](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/ru/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-05` |
 | [Настройка прокси и локального MCP для Cursor, Claude Code и Codex в терминале Windows, macOS и Linux](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/ai-coding-tools-proxy/) | `ai` | `2026-12-03` |
 | [Бесплатный VPN для ПК и Android без регистрации: 90 минут каждый день без привязки карты (2026)](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-12-01` |
 | [Умная маршрутизация Smart Split: как оставить Госуслуги, Сбербанк, Т-Банк, Ozon и Яндекс напрямую](./smart-split-gosuslugi-banki-napryamuyu.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/smart-split-gosuslugi-banki-napryamuyu/) | `crossborder` | `2026-11-29` |

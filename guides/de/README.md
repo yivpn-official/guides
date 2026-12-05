@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Sicher im DB-ICE-WLAN, am Flughafen Frankfurt & im Hotel: Öffentliches WLAN richtig verschlüsseln](./oeffentliches-wlan-ice-flughafen-sicherheit.md) | [Read on yivpn.net](https://yivpn.net/de/guides/oeffentliches-wlan-ice-flughafen-sicherheit/) | `crossborder` | `2026-12-05` |
 | [Claude Code, Cursor & Codex hinter Proxy und Global TUN: Lokales MCP- & CLI-Setup für Entwickler](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/de/guides/ai-coding-tools-proxy/) | `ai` | `2026-12-03` |
 | [Kostenloses VPN für Windows & macOS ohne Anmeldung: 90 Minuten täglich im Praxistest (2026)](./free-pc-vpn-no-signup.md) | [Read on yivpn.net](https://yivpn.net/de/guides/free-pc-vpn-no-signup/) | `comparison` | `2026-12-01` |
 | [VPN für die Schweiz (Swisscom, Sunrise, Salt): Schutz vor KI-Tracking & stabiles Smart-Split-Streaming](./schweiz-datenschutz-streaming-smart-split.md) | [Read on yivpn.net](https://yivpn.net/de/guides/schweiz-datenschutz-streaming-smart-split/) | `crossborder` | `2026-11-29` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [VPN en español para Estados Unidos (Xfinity, AT&T, T-Mobile): privacidad sin contratos caros desde $2.99/mes](./vpn-estados-unidos-espanol-privacidad-sin-contrato.md) | [Read on yivpn.net](https://yivpn.net/es/guides/vpn-estados-unidos-espanol-privacidad-sin-contrato/) | `crossborder` | `2026-12-05` |
 | [Trabajo remoto desde México, Colombia y Argentina hacia EE. UU.: evitar microcortes en Telmex, Izzi y Claro](./trabajo-remoto-latam-eeuu-estabilidad-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/es/guides/trabajo-remoto-latam-eeuu-estabilidad-hysteria2/) | `crossborder` | `2026-12-03` |
 | [Global TUN vs Proxy del sistema: por qué la terminal, Docker y los juegos ignoran tu VPN normal](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/es/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-01` |
 | [Cómo configurar proxy y MCP local para Claude Code, Cursor y Codex en terminal e IDE](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/es/guides/ai-coding-tools-proxy/) | `dev` | `2026-11-29` |

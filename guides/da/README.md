@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs. Proton VPN Free: 90 hurtige minutter hver dag eller overfyldte gratisservere?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/da/vs/proton-vpn-free/) | `comparison` | `2026-12-05` |
 | [YiVPN vs. Mullvad VPN (2026): anonym aktiveringskode, $2.99/md. og Smart Split sammenlignet](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/da/vs/mullvad-vpn/) | `comparison` | `2026-12-03` |
 | [Global TUN vs. systemproxy: hvorfor Docker, WSL2 og kommandolinjen ignorerer almindelig VPN](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/da/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-01` |
 | [Opsætning af proxy og lokal MCP til Claude Code, Cursor og Codex i terminalen (Udviklerguide)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/da/guides/ai-coding-tools-proxy/) | `dev` | `2026-11-29` |
