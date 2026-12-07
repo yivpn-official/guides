@@ -2,12 +2,13 @@
 
 <p align="center">[简体中文](./README.zh-CN.md) · [English](./README.md) · [官网中文教程中心](https://yivpn.net/guides/) · [免费下载客户端](https://yivpn.net/download/?ref=github-guides) · [官方 Release](https://github.com/yivpn-official/yivpn)</p>
 
-本仓库收录 **[易VPN（YiVPN）](https://yivpn.net/)** 官方发布的 **20 语种、共 165 篇**网络工程与 AI 工具配置速查手册（最新同步日期：`2026-12-05`）。每篇文档均保留核心结论（TL;DR）、可复制排查命令与 FAQ，并直链回官网完整图文原文。
+本仓库收录 **[易VPN（YiVPN）](https://yivpn.net/)** 官方发布的 **20 语种、共 185 篇**网络工程与 AI 工具配置速查手册（最新同步日期：`2026-12-07`）。每篇文档均保留核心结论（TL;DR）、可复制排查命令与 FAQ，并直链回官网完整图文原文。
 
 ## 简体中文精选实战指南（AI / 开发者 / 跨境分流）
 
 | 指南标题（GitHub 速查版） | 官网完整原文 | 分类 | 更新日期 |
 | --- | --- | :---: | :---: |
+| [2026 科学上网方案怎么选：传统订阅机场 vs 一键免配置 VPN 客户端深度对比](./guides/zh/airport-subscription-vs-one-click-vpn.md) | [查看完整原文](https://yivpn.net/vs/airport-subscription-vs-one-click-vpn/) | `comparison` | `2026-12-07` |
 | [晚高峰跨境丢包 30% 怎么救？Hysteria2（QUIC）与 VLESS+REALITY（TCP）双协议实测对比](./guides/zh/hysteria2-vs-wireguard-vs-reality.md) | [查看完整原文](https://yivpn.net/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-05` |
 | [跨境电商网络防关联指南：共享节点 vs 独享固定 IP 在 Amazon 与 TikTok Shop 中怎么选？](./guides/zh/cross-border-ecommerce-ip-isolation.md) | [查看完整原文](https://yivpn.net/guides/cross-border-ecommerce-ip-isolation/) | `crossborder` | `2026-12-03` |
 | [sing-box 1.14 智能分流规则实战：如何让国内网银与镜像直连、海外 AI 自动走代理](./guides/zh/singbox-smart-split-rules-tutorial.md) | [查看完整原文](https://yivpn.net/guides/singbox-smart-split-rules-tutorial/) | `dev` | `2026-12-01` |
@@ -22,6 +23,7 @@
 
 ## 繁體中文精選指南（香港 / 台灣）
 
+- [台灣與香港咖啡廳、高鐵、赤鱲角／桃園機場免費 Wi-Fi 安全加密實用指南](./guides/zh-tw/airport-cafe-public-wifi-security-hk-tw.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/airport-cafe-public-wifi-security-hk-tw/)
 - [YiVPN vs Proton VPN 免費版對比（2026）：每日 90 分鐘低延遲節點 vs 免費擠塞伺服器](./guides/zh-tw/proton-vpn-free.md) · [官網完整原文](https://yivpn.net/zh-tw/vs/proton-vpn-free/)
 - [中華電信 HiNet、香港寬頻 HKBN／網上行晚高峰連海外慢？Hysteria2 抗丟包實測](./guides/zh-tw/hinet-hkbn-peak-hour-packet-loss-hysteria2.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/hinet-hkbn-peak-hour-packet-loss-hysteria2/)
 - [Claude 帳號點解成日被封（Account Disabled）？香港與台灣用戶 7 個網路自查清單](./guides/zh-tw/claude-account-ban-checklist-hk-tw.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/claude-account-ban-checklist-hk-tw/)

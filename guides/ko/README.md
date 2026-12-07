@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [MCP VPN이란 무엇인가? AI 에이전트가 스스로 네트워크 라우팅을 제어하는 새로운 방식](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-07` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: 패킷 손실이 심한 해외망·모바일 5G에서 가장 빠른 프로토콜은?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-05` |
 | [YiVPN vs Proton VPN 무료 버전 비교 (2026): 매일 90분 저지연 도쿄 연결 vs 혼잡한 무료 서버](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/ko/vs/proton-vpn-free/) | `comparison` | `2026-12-03` |
 | [카페·KTX·인천공항·호텔 공용 와이파이 보안 가이드: 패킷 감청과 세션 탈취 방지법](./ktx-airport-cafe-public-wifi-security.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/ktx-airport-cafe-public-wifi-security/) | `crossborder` | `2026-12-01` |

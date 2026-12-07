@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [2026 科学上网方案怎么选：传统订阅机场 vs 一键免配置 VPN 客户端深度对比](./airport-subscription-vs-one-click-vpn.md) | [Read on yivpn.net](https://yivpn.net/vs/airport-subscription-vs-one-click-vpn/) | `comparison` | `2026-12-07` |
 | [晚高峰跨境丢包 30% 怎么救？Hysteria2（QUIC）与 VLESS+REALITY（TCP）双协议实测对比](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-05` |
 | [跨境电商网络防关联指南：共享节点 vs 独享固定 IP 在 Amazon 与 TikTok Shop 中怎么选？](./cross-border-ecommerce-ip-isolation.md) | [Read on yivpn.net](https://yivpn.net/guides/cross-border-ecommerce-ip-isolation/) | `crossborder` | `2026-12-03` |
 | [sing-box 1.14 智能分流规则实战：如何让国内网银与镜像直连、海外 AI 自动走代理](./singbox-smart-split-rules-tutorial.md) | [Read on yivpn.net](https://yivpn.net/guides/singbox-smart-split-rules-tutorial/) | `dev` | `2026-12-01` |

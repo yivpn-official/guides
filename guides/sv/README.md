@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs. Proton VPN Free (2026): 90 snabba minuter varje dag eller överbelastade gratisservrar?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/sv/vs/proton-vpn-free/) | `comparison` | `2026-12-07` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: vilket protokoll fungerar bäst på svajigt 5G och i sommarstugan?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-05` |
 | [Global TUN jämfört med systemproxy: varför Docker, WSL2 och CLI-verktyg ignorerar vanlig VPN](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/sv/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-03` |
 | [Proxy och lokal MCP för Claude Code, Cursor och Codex: nätverksguide för svenska utvecklare](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/ai-coding-tools-proxy/) | `dev` | `2026-12-01` |

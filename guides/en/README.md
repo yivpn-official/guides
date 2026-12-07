@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Stop Bell, Rogers & Telus Peak-Hour Throttling in Canada: Encrypted Streaming & PIPEDA Privacy](./canada-isp-throttling-privacy-vpn.md) | [Read on yivpn.net](https://yivpn.net/en/guides/canada-isp-throttling-privacy-vpn/) | `crossborder` | `2026-12-07` |
 | [VPN Guide for Expats in Riyadh & Jeddah: Keeping Absher, Nafath & STC Pay Direct](./saudi-expat-smart-split-banking-guide.md) | [Read on yivpn.net](https://yivpn.net/en/guides/saudi-expat-smart-split-banking-guide/) | `crossborder` | `2026-12-05` |
 | [YiVPN vs Proton VPN Free (2026): 90 Daily Low-Latency Minutes vs Unlimited Free Servers](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/en/vs/proton-vpn-free/) | `comparison` | `2026-12-03` |
 | [Fixing High Packet Loss on Gulf 5G & Fiber (Omantel, Zain KW, STC): Hysteria2 vs WireGuard](./oman-kuwait-5g-packet-loss-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/en/guides/oman-kuwait-5g-packet-loss-hysteria2/) | `crossborder` | `2026-12-01` |

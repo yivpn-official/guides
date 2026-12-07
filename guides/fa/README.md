@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [اتصال پروکسی روی سرور لینوکس و Docker با یک دستور بدون قطع شدن SSH (yivpn-agent-cli)](./linux-docker-proxy-without-dropping-ssh.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/linux-docker-proxy-without-dropping-ssh/) | `dev` | `2026-12-07` |
 | [رفع مشکل Packet Loss و خطای MTU در اینترنت همراه اول، ایرانسل و مخابرات با تنظیمات QUIC](./fix-packet-loss-mtu-irancell-mci-quic.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/fix-packet-loss-mtu-irancell-mci-quic/) | `dev` | `2026-12-05` |
 | [تفاوت حالت Global TUN با پروکسی سیستم: چرا بازی‌ها، دیسکورد، Docker و ترمینال از VPN عادی عبور نمی‌کنند؟](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/fa/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-03` |
 | [تنظیم پروکسی ترمینال و سرور محلی MCP برای Cursor، Claude Code و Codex در ویندوز و لینوکس](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/ai-coding-tools-proxy/) | `dev` | `2026-12-01` |

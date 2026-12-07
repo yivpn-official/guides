@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Hysteria2 vs. WireGuard vs. VLESS+REALITY: hvilken protokoll er raskest på mobilnett og hotell-Wi-Fi?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/no/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-07` |
 | [YiVPN vs. Proton VPN Free: 90 raske minutter hver dag eller overbelastede gratisservere?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/no/vs/proton-vpn-free/) | `comparison` | `2026-12-05` |
 | [YiVPN vs. Mullvad VPN (2026): anonyme aktiveringskoder, $2.99/mnd og innebygd Smart Split sammenlignet](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/no/vs/mullvad-vpn/) | `comparison` | `2026-12-03` |
 | [Global TUN vs. systemproxy: hvorfor terminal, Docker og stemmesamtaler ignorerer vanlig VPN](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/no/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-01` |

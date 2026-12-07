@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [إعداد ChatGPT و Claude و Cursor للمطورين والشركات في الخليج بدون حظر IP مع خادم MCP محلي](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/ai-coding-tools-proxy/) | `ai` | `2026-12-07` |
 | [أفضل بروتوكول VPN للإنترنت غير المستقر والـ 4G المتذبذب في لبنان (Ogero و Alfa و Touch)](./lebanon-unstable-internet-hysteria2-guide.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/lebanon-unstable-internet-hysteria2-guide/) | `crossborder` | `2026-12-05` |
 | [حماية الخصوصية والعمل الهجين في البحرين على Batelco وZain مع بقاء BenefitPay مباشراً](./bahrain-benefitpay-hybrid-work-vpn.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/bahrain-benefitpay-hybrid-work-vpn/) | `crossborder` | `2026-12-03` |
 | [تقليل البنق (Ping) واستقرار الألعاب السحابية على شبكات 5G في الكويت (Zain و STC و Ooredoo)](./kuwait-5g-gaming-ping-smart-route.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/kuwait-5g-gaming-ping-smart-route/) | `crossborder` | `2026-12-01` |

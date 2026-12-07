@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Hysteria2 vs WireGuard vs VLESS+REALITY: Paket itkisi və mobil şəbəkədə hansı protokol daha sürətlidir?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/az/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-07` |
 | [Heydər Əliyev Hava Limanı, Bakı kafeləri və otellərdə açıq Wi-Fi təhlükəsizliyi təlimatı](./aciq-wifi-tehlukesizliyi-hava-limani-kafe.md) | [Read on yivpn.net](https://yivpn.net/az/guides/aciq-wifi-tehlukesizliyi-hava-limani-kafe/) | `crossborder` | `2026-12-05` |
 | [Global TUN və Sistem Proksisi fərqi: niyə oyunlar, Docker və terminal adi VPN-i görmür?](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/az/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-03` |
 | [Proqramçılar üçün Claude Code, Cursor və Codex terminal proksi və yerli MCP tənzimləməsi](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/az/guides/ai-coding-tools-proxy/) | `dev` | `2026-12-01` |

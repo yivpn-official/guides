@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Proton VPN Free (2026): 90 minutos rápidos todos os dias ou servidores gratuitos congestionados?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/pt/vs/proton-vpn-free/) | `comparison` | `2026-12-07` |
 | [VPN acessível sem assinatura anual forçada ($2.99/mês) vs VPNs tradicionais caras: guia do código de ativação](./vpn-acessivel-sem-conta-codigo-ativacao.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/vpn-acessivel-sem-conta-codigo-ativacao/) | `comparison` | `2026-12-05` |
 | [Wi-Fi público seguro em aeroportos (Guarulhos, Congonhas, Lisboa), hotéis e cafés: guia contra roubo de sessão](./wifi-publico-seguro-aeroportos-hoteis-cafes.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/wifi-publico-seguro-aeroportos-hoteis-cafes/) | `crossborder` | `2026-12-03` |
 | [Global TUN vs Proxy do Sistema: por que jogos, chamadas de voz e terminal ignoram sua VPN comum?](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/pt/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-01` |
