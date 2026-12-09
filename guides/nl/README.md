@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs. Proton VPN Free (2026): dagelijks 90 snelle minuten of overvolle gratis NL-servers?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/nl/vs/proton-vpn-free/) | `comparison` | `2026-12-09` |
 | [YiVPN vs. Mullvad VPN (2026): anonieme codes, $2,99 per maand en Smart Split vergeleken](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/nl/vs/mullvad-vpn/) | `comparison` | `2026-12-07` |
 | [Global TUN versus systeemproxy: waarom Docker, WSL2 en games een standaard VPN negeren](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/nl/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-05` |
 | [Proxy en lokale MCP instellen voor Claude Code, Cursor en Codex (Terminal & IDE handleiding)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/nl/guides/ai-coding-tools-proxy/) | `ai` | `2026-12-03` |

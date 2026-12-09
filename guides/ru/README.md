@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Прокси для Linux-сервера и Docker одной командой без обрыва SSH: обзор yivpn-agent-cli](./linux-server-docker-proksi-bez-obryva-ssh.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/linux-server-docker-proksi-bez-obryva-ssh/) | `dev` | `2026-12-09` |
 | [Автономная установка YiVPN с GitHub Releases и проверка SHA-256 при медленной загрузке сайтов](./skachat-vpn-github-releases-proverka-sha256.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/skachat-vpn-github-releases-proverka-sha256/) | `dev` | `2026-12-07` |
 | [Global TUN или системный прокси: почему терминал, игры и Docker игнорируют обычный VPN](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/ru/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-05` |
 | [Настройка прокси и локального MCP для Cursor, Claude Code и Codex в терминале Windows, macOS и Linux](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/ai-coding-tools-proxy/) | `ai` | `2026-12-03` |

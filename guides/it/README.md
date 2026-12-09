@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Mullvad VPN (2026): codice di attivazione anonimo, piano da $2.99/mese e Smart Split a confronto](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/it/vs/mullvad-vpn/) | `comparison` | `2026-12-09` |
 | [YiVPN vs Proton VPN Free (2026): 90 minuti veloci ogni giorno o server gratuiti congestionati?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/it/vs/proton-vpn-free/) | `comparison` | `2026-12-07` |
 | [Rallentamenti serali su FTTH e FWA in Italia: Hysteria2 vs WireGuard vs VLESS+REALITY con packet loss](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/it/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-05` |
 | [Global TUN vs Proxy di sistema: perché terminale, Docker, WSL2 e giochi ignorano la VPN tradizionale](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/it/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-03` |

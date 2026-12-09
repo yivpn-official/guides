@@ -1,10 +1,24 @@
 {
   "brand": "YiVPN",
   "website": "https://yivpn.net",
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "languageCount": 20,
-  "guideCount": 185,
+  "guideCount": 205,
   "guides": [
+    {
+      "lang": "zh",
+      "hreflang": "zh-Hans",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "ios-shadowrocket-stash-setup-guide",
+      "h1": "iPhone / iPad 网络配置完整教程：外区 Apple ID 注册与 Shadowrocket / Stash / Karing 导入",
+      "description": "详解 iPhone/iPad 免绑外币卡注册美区或港区 Apple ID、Shadowrocket/Stash/Karing 导入 Hysteria2 与 VLESS+REALITY 及微信支付宝直连配置。",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/guides/ios-shadowrocket-stash-setup-guide/",
+      "githubPath": "guides/zh/ios-shadowrocket-stash-setup-guide.md"
+    },
     {
       "lang": "zh",
       "hreflang": "zh-Hans",
@@ -177,6 +191,20 @@
       "lang": "zh-tw",
       "hreflang": "zh-Hant",
       "type": "guide",
+      "cluster": "comparison",
+      "slug": "hysteria2-vs-wireguard-vs-reality",
+      "h1": "Hysteria2 vs WireGuard vs VLESS+REALITY：海纜擠塞與流動 5G 環境下邊種協定最穩？",
+      "description": "針對中華電信 HiNet、香港寬頻 HKBN、網上行與 5G 流動網路海纜擠塞，實測 0%、5%、15% 丟包下 Hysteria2、WireGuard 與 VLESS+REALITY 的真實表現。",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "hysteria2-vs-wireguard-vs-reality",
+      "canonicalUrl": "https://yivpn.net/zh-tw/guides/hysteria2-vs-wireguard-vs-reality/",
+      "githubPath": "guides/zh-tw/hysteria2-vs-wireguard-vs-reality.md"
+    },
+    {
+      "lang": "zh-tw",
+      "hreflang": "zh-Hant",
+      "type": "guide",
       "cluster": "crossborder",
       "slug": "airport-cafe-public-wifi-security-hk-tw",
       "h1": "台灣與香港咖啡廳、高鐵、赤鱲角／桃園機場免費 Wi-Fi 安全加密實用指南",
@@ -298,6 +326,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/zh-tw/guides/hong-kong-chatgpt-claude-gemini-guide/",
       "githubPath": "guides/zh-tw/hong-kong-chatgpt-claude-gemini-guide.md"
+    },
+    {
+      "lang": "en",
+      "hreflang": "en",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "maldives-cyprus-resort-wifi-nomad-vpn",
+      "h1": "Digital Nomad VPN for Maldives Resorts & Cyprus Co-Working Wi-Fi: Captive Portals, Hysteria2 & Smart Split",
+      "description": "Digital nomad VPN guide for Maldives resorts and Cyprus co-working Wi-Fi: captive portals, Hysteria2, VLESS+REALITY, and Smart Split.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "cyprus-remote-work-vpn",
+      "canonicalUrl": "https://yivpn.net/en/guides/maldives-cyprus-resort-wifi-nomad-vpn/",
+      "githubPath": "guides/en/maldives-cyprus-resort-wifi-nomad-vpn.md"
     },
     {
       "lang": "en",
@@ -458,6 +500,20 @@
       "hreflang": "ru",
       "type": "guide",
       "cluster": "dev",
+      "slug": "linux-server-docker-proksi-bez-obryva-ssh",
+      "h1": "Прокси для Linux-сервера и Docker одной командой без обрыва SSH: обзор yivpn-agent-cli",
+      "description": "Как настроить прокси для Docker и Linux-сервера через yivpn-agent-cli на 127.0.0.1:10808 без обрыва входящего SSH и с бесплатным $0-триалом.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/ru/guides/linux-server-docker-proksi-bez-obryva-ssh/",
+      "githubPath": "guides/ru/linux-server-docker-proksi-bez-obryva-ssh.md"
+    },
+    {
+      "lang": "ru",
+      "hreflang": "ru",
+      "type": "guide",
+      "cluster": "dev",
       "slug": "skachat-vpn-github-releases-proverka-sha256",
       "h1": "Автономная установка YiVPN с GitHub Releases и проверка SHA-256 при медленной загрузке сайтов",
       "description": "Скачайте YiVPN v1.0.14 с GitHub Releases и проверьте SHA-256: офлайн-ядро sing-box 1.14.3, Smart Split для РФ, 90 мин/день бесплатно.",
@@ -578,6 +634,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/ru/guides/pochemu-tormozit-4k-video-quic-hysteria2/",
       "githubPath": "guides/ru/pochemu-tormozit-4k-video-quic-hysteria2.md"
+    },
+    {
+      "lang": "ja",
+      "hreflang": "ja",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "kaigai-shuccho-ryoko-vpn-junbi-guide",
+      "h1": "海外出張・旅行（中国・中東・東南アジア）の前に準備すべきVPN設定とオフラインインストーラー",
+      "description": "中国・中東・東南アジアへの海外出張前に必須のVPN準備を解説。SHA-256検証済みオフライン内蔵sing-box版YiVPNの導入、プロトコル切替、国内決済直結、空港Wi-Fi認証手順を紹介します。",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/ja/guides/kaigai-shuccho-ryoko-vpn-junbi-guide/",
+      "githubPath": "guides/ja/kaigai-shuccho-ryoko-vpn-junbi-guide.md"
     },
     {
       "lang": "ja",
@@ -708,6 +778,20 @@
     {
       "lang": "ko",
       "hreflang": "ko",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "mullvad-vpn",
+      "h1": "YiVPN vs Mullvad VPN (2026): 이메일 없는 활성화 코드, 월 $2.99 요금제, Smart Split 심층 비교",
+      "description": "이메일 없는 익명 코드 기반 YiVPN과 Mullvad VPN 비교. 월 $2.99·매일 90분 무료, Smart Split 한국 직결, Hysteria2·로컬 MCP 차이를 정리합니다.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "vs-mullvad-vpn",
+      "canonicalUrl": "https://yivpn.net/ko/vs/mullvad-vpn/",
+      "githubPath": "guides/ko/mullvad-vpn.md"
+    },
+    {
+      "lang": "ko",
+      "hreflang": "ko",
       "type": "guide",
       "cluster": "ai",
       "slug": "mcp-vpn-ai-agents",
@@ -830,6 +914,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/ko/guides/kt-skb-lgu-overseas-buffering-hysteria2/",
       "githubPath": "guides/ko/kt-skb-lgu-overseas-buffering-hysteria2.md"
+    },
+    {
+      "lang": "es",
+      "hreflang": "es",
+      "type": "guide",
+      "cluster": "comparison",
+      "slug": "hysteria2-vs-wireguard-vs-reality",
+      "h1": "Hysteria2 vs WireGuard vs VLESS+REALITY: qué protocolo rinde mejor con pérdida de paquetes y 5G inestable",
+      "description": "Comparativa técnica de Hysteria2, WireGuard y VLESS+REALITY en 5G con pérdida de paquetes y Wi-Fi restringido en España, LATAM y EE. UU.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "hysteria2-vs-wireguard-vs-reality",
+      "canonicalUrl": "https://yivpn.net/es/guides/hysteria2-vs-wireguard-vs-reality/",
+      "githubPath": "guides/es/hysteria2-vs-wireguard-vs-reality.md"
     },
     {
       "lang": "es",
@@ -961,6 +1059,20 @@
       "lang": "fr",
       "hreflang": "fr",
       "type": "guide",
+      "cluster": "ai",
+      "slug": "ai-coding-tools-proxy",
+      "h1": "Configurer un proxy pour Claude Code, Cursor et Codex (Terminal, IDE et serveur MCP local)",
+      "description": "Configurer Claude Code, Cursor et Codex avec YiVPN : Mode A (yivpn-agent-cli 10808), Mode B Global TUN + MCP local (38419) et Smart Split .fr.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "ai-coding-tools-proxy",
+      "canonicalUrl": "https://yivpn.net/fr/guides/ai-coding-tools-proxy/",
+      "githubPath": "guides/fr/ai-coding-tools-proxy.md"
+    },
+    {
+      "lang": "fr",
+      "hreflang": "fr",
+      "type": "guide",
       "cluster": "crossborder",
       "slug": "wifi-public-tgv-aeroport-securite",
       "h1": "Wi-Fi public TGV INOUI, aéroports CDG/Orly et hôtels : sécuriser ses sessions professionnelles en 1 clic",
@@ -1082,6 +1194,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/fr/guides/confidentialite-filtrage-dns-france-guide/",
       "githubPath": "guides/fr/confidentialite-filtrage-dns-france-guide.md"
+    },
+    {
+      "lang": "de",
+      "hreflang": "de",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "luxemburg-grenzgaenger-homeoffice-vpn",
+      "h1": "Grenzgänger & Homeoffice in Luxemburg (POST, Tango, Orange LU): Schnelles VPN ohne Bank-Sperren",
+      "description": "Grenzgänger & Homeoffice in Luxemburg über POST, Tango & Orange LU: YiVPN v1.0.14 mit Global TUN und Smart Split hält LuxTrust & Banken direkt.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "luxembourg-commuter-privacy-vpn",
+      "canonicalUrl": "https://yivpn.net/de/guides/luxemburg-grenzgaenger-homeoffice-vpn/",
+      "githubPath": "guides/de/luxemburg-grenzgaenger-homeoffice-vpn.md"
     },
     {
       "lang": "de",
@@ -1208,6 +1334,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/de/guides/telekom-vodafone-peering-paketverlust-hysteria2/",
       "githubPath": "guides/de/telekom-vodafone-peering-paketverlust-hysteria2.md"
+    },
+    {
+      "lang": "pt",
+      "hreflang": "pt",
+      "type": "guide",
+      "cluster": "comparison",
+      "slug": "hysteria2-vs-wireguard-vs-reality",
+      "h1": "Hysteria2 vs WireGuard vs VLESS+REALITY: qual protocolo funciona melhor em 4G/5G instável e Wi-Fi de hotel?",
+      "description": "Comparativo técnico entre Hysteria2, WireGuard e VLESS+REALITY em 4G/5G com perda de pacotes e Wi-Fi de hotel no Brasil e em Portugal.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "hysteria2-vs-wireguard-vs-reality",
+      "canonicalUrl": "https://yivpn.net/pt/guides/hysteria2-vs-wireguard-vs-reality/",
+      "githubPath": "guides/pt/hysteria2-vs-wireguard-vs-reality.md"
     },
     {
       "lang": "pt",
@@ -1340,6 +1480,20 @@
       "hreflang": "it",
       "type": "vs",
       "cluster": "comparison",
+      "slug": "mullvad-vpn",
+      "h1": "YiVPN vs Mullvad VPN (2026): codice di attivazione anonimo, piano da $2.99/mese e Smart Split a confronto",
+      "description": "YiVPN vs Mullvad VPN (2026): codice anonimo senza email, $2.99/mese, 90 min gratis al giorno, Smart Split per SPID/CIE e Hysteria2 su TIM/Eolo.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "vs-mullvad-vpn",
+      "canonicalUrl": "https://yivpn.net/it/vs/mullvad-vpn/",
+      "githubPath": "guides/it/mullvad-vpn.md"
+    },
+    {
+      "lang": "it",
+      "hreflang": "it",
+      "type": "vs",
+      "cluster": "comparison",
       "slug": "proton-vpn-free",
       "h1": "YiVPN vs Proton VPN Free (2026): 90 minuti veloci ogni giorno o server gratuiti congestionati?",
       "description": "YiVPN vs Proton VPN Free nel 2026: 90 minuti/giorno senza email con scelta nodo, Smart Split per SPID/CIE e Hysteria2 contro server auto-assegnati.",
@@ -1460,6 +1614,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/it/guides/spid-cie-home-banking-smart-split-vpn/",
       "githubPath": "guides/it/spid-cie-home-banking-smart-split-vpn.md"
+    },
+    {
+      "lang": "tr",
+      "hreflang": "tr",
+      "type": "guide",
+      "cluster": "comparison",
+      "slug": "hysteria2-vs-wireguard-vs-reality",
+      "h1": "Hysteria2 vs WireGuard vs VLESS+REALITY: Paket Kaybı ve Hız Kısıtlamasında Hangi Protokol Daha İyi?",
+      "description": "Hysteria2, WireGuard ve VLESS+REALITY karşılaştırması: %0-%15 paket kaybında, Turkcell Superonline ve Türk Telekom hız kısıtlamasında en iyi seçim.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "hysteria2-vs-wireguard-vs-reality",
+      "canonicalUrl": "https://yivpn.net/tr/guides/hysteria2-vs-wireguard-vs-reality/",
+      "githubPath": "guides/tr/hysteria2-vs-wireguard-vs-reality.md"
     },
     {
       "lang": "tr",
@@ -1586,6 +1754,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/tr/guides/discord-baglanti-ve-sesli-sohbet-sorunu/",
       "githubPath": "guides/tr/discord-baglanti-ve-sesli-sohbet-sorunu.md"
+    },
+    {
+      "lang": "ar",
+      "hreflang": "ar",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "tun-vs-system-proxy",
+      "h1": "الفرق بين وضع Global TUN ووكيل النظام: لماذا لا تعمل تطبيقات الصوت وسطر الأوامر مع الـ VPN العادي؟",
+      "description": "مقارنة تقنية بين وضع Global TUN ووكيل النظام HTTP/SOCKS5: لماذا تفشل مكالمات الصوت وDocker وWSL2 وأدوات CLI وكيف يعالجها YiVPN v1.0.14؟",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "tun-vs-system-proxy",
+      "canonicalUrl": "https://yivpn.net/ar/vs/tun-vs-system-proxy/",
+      "githubPath": "guides/ar/tun-vs-system-proxy.md"
     },
     {
       "lang": "ar",
@@ -1718,6 +1900,20 @@
       "hreflang": "nl",
       "type": "vs",
       "cluster": "comparison",
+      "slug": "proton-vpn-free",
+      "h1": "YiVPN vs. Proton VPN Free (2026): dagelijks 90 snelle minuten of overvolle gratis NL-servers?",
+      "description": "YiVPN vs. Proton VPN Free (2026): 90 gratis minuten per dag zonder account, keuze uit regio's, Hysteria2 op Ziggo/KPN en Smart Split voor iDEAL.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "vs-proton-vpn-free",
+      "canonicalUrl": "https://yivpn.net/nl/vs/proton-vpn-free/",
+      "githubPath": "guides/nl/proton-vpn-free.md"
+    },
+    {
+      "lang": "nl",
+      "hreflang": "nl",
+      "type": "vs",
+      "cluster": "comparison",
       "slug": "mullvad-vpn",
       "h1": "YiVPN vs. Mullvad VPN (2026): anonieme codes, $2,99 per maand en Smart Split vergeleken",
       "description": "YiVPN vs. Mullvad VPN in 2026: anonieme codes zonder e-mail, $2.99/mnd vs €5/mnd, 90 min/dag gratis, Smart Split voor iDEAL/itsme & Hysteria2.",
@@ -1838,6 +2034,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/nl/guides/ideal-digid-bankieren-smart-split-vpn/",
       "githubPath": "guides/nl/ideal-digid-bankieren-smart-split-vpn.md"
+    },
+    {
+      "lang": "sv",
+      "hreflang": "sv",
+      "type": "guide",
+      "cluster": "dev",
+      "slug": "hemmanaetverk-nas-skrivare-med-vpn",
+      "h1": "Hemmanätverk med VPN påslaget: nå lokal NAS, Apple TV och nätverksskrivare utan avbrott",
+      "description": "Nå lokal Synology/QNAP NAS, Apple TV och skrivare med VPN på. YiVPN Smart Split undantar RFC1918, .local mDNS, BankID och Swish på Telia.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/sv/guides/hemmanaetverk-nas-skrivare-med-vpn/",
+      "githubPath": "guides/sv/hemmanaetverk-nas-skrivare-med-vpn.md"
     },
     {
       "lang": "sv",
@@ -1969,6 +2179,20 @@
       "lang": "no",
       "hreflang": "no",
       "type": "guide",
+      "cluster": "crossborder",
+      "slug": "hjemmekontor-reise-sikker-ssh-vpn",
+      "h1": "Hjemmekontor, offshore-rotasjon og utenlandsreise: sikker tilgang til skyservere, SSH og AI-verktøy",
+      "description": "Stabil SSH, RDP og AI-verktøy på hjemmekontor og offshore-rotasjon. YiVPN kombinerer Hysteria2, VLESS+REALITY og Smart Split for BankID/Vipps.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/no/guides/hjemmekontor-reise-sikker-ssh-vpn/",
+      "githubPath": "guides/no/hjemmekontor-reise-sikker-ssh-vpn.md"
+    },
+    {
+      "lang": "no",
+      "hreflang": "no",
+      "type": "guide",
       "cluster": "comparison",
       "slug": "hysteria2-vs-wireguard-vs-reality",
       "h1": "Hysteria2 vs. WireGuard vs. VLESS+REALITY: hvilken protokoll er raskest på mobilnett og hotell-Wi-Fi?",
@@ -2090,6 +2314,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/no/guides/vipps-bankid-altinn-smart-split-vpn/",
       "githubPath": "guides/no/vipps-bankid-altinn-smart-split-vpn.md"
+    },
+    {
+      "lang": "da",
+      "hreflang": "da",
+      "type": "guide",
+      "cluster": "dev",
+      "slug": "hjemmenetvaerk-nas-sonos-printer-med-vpn",
+      "h1": "Hjemmenetværk med VPN tændt: bevar lokal adgang til NAS, Sonos og netværksprintere",
+      "description": "Bevar adgang til Synology/QNAP NAS, Sonos og netværksprintere med VPN tændt. Smart Split sender RFC1918, .local, MitID og MobilePay direkte.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/da/guides/hjemmenetvaerk-nas-sonos-printer-med-vpn/",
+      "githubPath": "guides/da/hjemmenetvaerk-nas-sonos-printer-med-vpn.md"
     },
     {
       "lang": "da",
@@ -2221,6 +2459,20 @@
       "lang": "el",
       "hreflang": "el",
       "type": "guide",
+      "cluster": "crossborder",
+      "slug": "lemesos-tech-fintech-stathero-vpn-5-syskeves",
+      "h1": "Σταθερό δίκτυο για Tech & FinTech ομάδες στη Λεμεσό: προστασία συνεδρίας SSH/WebSocket και 3 συσκευές",
+      "description": "Σταθερό VPN για Tech & FinTech ομάδες σε Λεμεσό/Λευκωσία: SSH/WebSocket χωρίς διακοπές με Hysteria2, VLESS+REALITY, MCP και 3 συσκευές.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/el/guides/lemesos-tech-fintech-stathero-vpn-5-syskeves/",
+      "githubPath": "guides/el/lemesos-tech-fintech-stathero-vpn-5-syskeves.md"
+    },
+    {
+      "lang": "el",
+      "hreflang": "el",
+      "type": "guide",
       "cluster": "comparison",
       "slug": "hysteria2-vs-wireguard-vs-reality",
       "h1": "Hysteria2 vs WireGuard vs VLESS+REALITY: ποιο πρωτόκολλο αποδίδει καλύτερα σε 5G και νησιωτικά δίκτυα;",
@@ -2342,6 +2594,20 @@
       "hreflangGroup": "cyprus-remote-work-vpn",
       "canonicalUrl": "https://yivpn.net/el/guides/kypros-vpn-cyta-cablenet-remote-work/",
       "githubPath": "guides/el/kypros-vpn-cyta-cablenet-remote-work.md"
+    },
+    {
+      "lang": "fa",
+      "hreflang": "fa",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "proton-vpn-free",
+      "h1": "مقایسه YiVPN با Proton VPN Free (2026): روزانه ۹۰ دقیقه متصل و سریع در برابر سرورهای شلوغ",
+      "description": "مقایسه فنی YiVPN و Proton VPN Free در ۲۰۲۶: ۹۰ دقیقه روزانه بدون ثبت‌نام با Smart Split و Hysteria2 در برابر سرورهای رایگان تصادفی و شلوغ.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "vs-proton-vpn-free",
+      "canonicalUrl": "https://yivpn.net/fa/vs/proton-vpn-free/",
+      "githubPath": "guides/fa/proton-vpn-free.md"
     },
     {
       "lang": "fa",
@@ -2468,6 +2734,20 @@
       "hreflangGroup": "hysteria2-vs-wireguard-vs-reality",
       "canonicalUrl": "https://yivpn.net/fa/guides/hysteria2-vs-wireguard-vs-reality/",
       "githubPath": "guides/fa/hysteria2-vs-wireguard-vs-reality.md"
+    },
+    {
+      "lang": "az",
+      "hreflang": "az",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "proton-vpn-free",
+      "h1": "YiVPN vs Proton VPN Free (2026): gündəlik 90 dəqiqə sürətli giriş, yoxsa yüklənmiş pulsuz serverlər?",
+      "description": "Azərbaycanda YiVPN və Proton VPN Free müqayisəsi: qeydiyyatsız gündəlik 90 dəqiqə limit, Hysteria2 sürəti və ABB/Birbank/myGov split tuneli.",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "hreflangGroup": "vs-proton-vpn-free",
+      "canonicalUrl": "https://yivpn.net/az/vs/proton-vpn-free/",
+      "githubPath": "guides/az/proton-vpn-free.md"
     },
     {
       "lang": "az",

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Hjemmenetværk med VPN tændt: bevar lokal adgang til NAS, Sonos og netværksprintere](./hjemmenetvaerk-nas-sonos-printer-med-vpn.md) | [Read on yivpn.net](https://yivpn.net/da/guides/hjemmenetvaerk-nas-sonos-printer-med-vpn/) | `dev` | `2026-12-09` |
 | [Hysteria2 vs. WireGuard vs. VLESS+REALITY: hvilken protokol er mest stabil på 5G og hotel-Wi-Fi?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/da/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-07` |
 | [YiVPN vs. Proton VPN Free: 90 hurtige minutter hver dag eller overfyldte gratisservere?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/da/vs/proton-vpn-free/) | `comparison` | `2026-12-05` |
 | [YiVPN vs. Mullvad VPN (2026): anonym aktiveringskode, $2.99/md. og Smart Split sammenlignet](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/da/vs/mullvad-vpn/) | `comparison` | `2026-12-03` |

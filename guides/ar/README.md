@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [الفرق بين وضع Global TUN ووكيل النظام: لماذا لا تعمل تطبيقات الصوت وسطر الأوامر مع الـ VPN العادي؟](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/ar/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-09` |
 | [إعداد ChatGPT و Claude و Cursor للمطورين والشركات في الخليج بدون حظر IP مع خادم MCP محلي](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/ai-coding-tools-proxy/) | `ai` | `2026-12-07` |
 | [أفضل بروتوكول VPN للإنترنت غير المستقر والـ 4G المتذبذب في لبنان (Ogero و Alfa و Touch)](./lebanon-unstable-internet-hysteria2-guide.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/lebanon-unstable-internet-hysteria2-guide/) | `crossborder` | `2026-12-05` |
 | [حماية الخصوصية والعمل الهجين في البحرين على Batelco وZain مع بقاء BenefitPay مباشراً](./bahrain-benefitpay-hybrid-work-vpn.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/bahrain-benefitpay-hybrid-work-vpn/) | `crossborder` | `2026-12-03` |

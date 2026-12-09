@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Grenzgänger & Homeoffice in Luxemburg (POST, Tango, Orange LU): Schnelles VPN ohne Bank-Sperren](./luxemburg-grenzgaenger-homeoffice-vpn.md) | [Read on yivpn.net](https://yivpn.net/de/guides/luxemburg-grenzgaenger-homeoffice-vpn/) | `crossborder` | `2026-12-09` |
 | [Global TUN vs. System-Proxy erklärt: Warum Docker, WSL2 und CLI-Tools normales VPN ignorieren](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/de/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-07` |
 | [Sicher im DB-ICE-WLAN, am Flughafen Frankfurt & im Hotel: Öffentliches WLAN richtig verschlüsseln](./oeffentliches-wlan-ice-flughafen-sicherheit.md) | [Read on yivpn.net](https://yivpn.net/de/guides/oeffentliches-wlan-ice-flughafen-sicherheit/) | `crossborder` | `2026-12-05` |
 | [Claude Code, Cursor & Codex hinter Proxy und Global TUN: Lokales MCP- & CLI-Setup für Entwickler](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/de/guides/ai-coding-tools-proxy/) | `ai` | `2026-12-03` |

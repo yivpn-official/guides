@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Hysteria2 vs WireGuard vs VLESS+REALITY：海纜擠塞與流動 5G 環境下邊種協定最穩？](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-09` |
 | [台灣與香港咖啡廳、高鐵、赤鱲角／桃園機場免費 Wi-Fi 安全加密實用指南](./airport-cafe-public-wifi-security-hk-tw.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/airport-cafe-public-wifi-security-hk-tw/) | `crossborder` | `2026-12-07` |
 | [YiVPN vs Proton VPN 免費版對比（2026）：每日 90 分鐘低延遲節點 vs 免費擠塞伺服器](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/vs/proton-vpn-free/) | `comparison` | `2026-12-05` |
 | [中華電信 HiNet、香港寬頻 HKBN／網上行晚高峰連海外慢？Hysteria2 抗丟包實測](./hinet-hkbn-peak-hour-packet-loss-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/hinet-hkbn-peak-hour-packet-loss-hysteria2/) | `crossborder` | `2026-12-03` |

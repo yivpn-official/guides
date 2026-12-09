@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Hysteria2 vs WireGuard vs VLESS+REALITY: Paket Kaybı ve Hız Kısıtlamasında Hangi Protokol Daha İyi?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-09` |
 | [Global TUN ve Sistem Proxy farkı: Oyunlar, Discord sesi ve terminal neden normal VPN'i görmez?](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/tr/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-07` |
 | [Cursor, Claude Code ve Codex için Terminal Proxy ve Yerel MCP Kurulumu (Geliştirici Rehberi)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/ai-coding-tools-proxy/) | `dev` | `2026-12-05` |
 | [VPN siteleri açılmadığında güvenli kurulum: Resmi GitHub Releases üzerinden SHA-256 doğrulamalı indirme](./github-uzerinden-guvenli-vpn-indirme-rehberi.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/github-uzerinden-guvenli-vpn-indirme-rehberi/) | `dev` | `2026-12-03` |

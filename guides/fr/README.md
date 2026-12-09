@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Configurer un proxy pour Claude Code, Cursor et Codex (Terminal, IDE et serveur MCP local)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/ai-coding-tools-proxy/) | `ai` | `2026-12-09` |
 | [Wi-Fi public TGV INOUI, aéroports CDG/Orly et hôtels : sécuriser ses sessions professionnelles en 1 clic](./wifi-public-tgv-aeroport-securite.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/wifi-public-tgv-aeroport-securite/) | `crossborder` | `2026-12-07` |
 | [Connexion 4G et fibre instable au Liban : pourquoi QUIC / Hysteria2 tient mieux que les VPN classiques](./liban-connexion-instable-quic-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/liban-connexion-instable-quic-hysteria2/) | `crossborder` | `2026-12-05` |
 | [Télétravail et frontaliers au Luxembourg (POST, Tango, Orange LU) : VPN rapide sans bloquer LuxTrust](./luxembourg-teletravail-luxtrust-smart-split.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/luxembourg-teletravail-luxtrust-smart-split/) | `crossborder` | `2026-12-03` |

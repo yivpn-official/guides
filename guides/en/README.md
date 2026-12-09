@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Digital Nomad VPN for Maldives Resorts & Cyprus Co-Working Wi-Fi: Captive Portals, Hysteria2 & Smart Split](./maldives-cyprus-resort-wifi-nomad-vpn.md) | [Read on yivpn.net](https://yivpn.net/en/guides/maldives-cyprus-resort-wifi-nomad-vpn/) | `crossborder` | `2026-12-09` |
 | [Stop Bell, Rogers & Telus Peak-Hour Throttling in Canada: Encrypted Streaming & PIPEDA Privacy](./canada-isp-throttling-privacy-vpn.md) | [Read on yivpn.net](https://yivpn.net/en/guides/canada-isp-throttling-privacy-vpn/) | `crossborder` | `2026-12-07` |
 | [VPN Guide for Expats in Riyadh & Jeddah: Keeping Absher, Nafath & STC Pay Direct](./saudi-expat-smart-split-banking-guide.md) | [Read on yivpn.net](https://yivpn.net/en/guides/saudi-expat-smart-split-banking-guide/) | `crossborder` | `2026-12-05` |
 | [YiVPN vs Proton VPN Free (2026): 90 Daily Low-Latency Minutes vs Unlimited Free Servers](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/en/vs/proton-vpn-free/) | `comparison` | `2026-12-03` |
