@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Hysteria2 vs. WireGuard vs. VLESS+REALITY: welk protocol presteert het best op 5G en hotel-wifi?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/nl/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-11` |
 | [YiVPN vs. Proton VPN Free (2026): dagelijks 90 snelle minuten of overvolle gratis NL-servers?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/nl/vs/proton-vpn-free/) | `comparison` | `2026-12-09` |
 | [YiVPN vs. Mullvad VPN (2026): anonieme codes, $2,99 per maand en Smart Split vergeleken](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/nl/vs/mullvad-vpn/) | `comparison` | `2026-12-07` |
 | [Global TUN versus systeemproxy: waarom Docker, WSL2 en games een standaard VPN negeren](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/nl/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-05` |

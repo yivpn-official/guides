@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Vad är en MCP-VPN? Låt AI-agenter hantera sin egen nätverkstrafik säkert och automatiskt](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-11` |
 | [Hemmanätverk med VPN påslaget: nå lokal NAS, Apple TV och nätverksskrivare utan avbrott](./hemmanaetverk-nas-skrivare-med-vpn.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/hemmanaetverk-nas-skrivare-med-vpn/) | `dev` | `2026-12-09` |
 | [YiVPN vs. Proton VPN Free (2026): 90 snabba minuter varje dag eller överbelastade gratisservrar?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/sv/vs/proton-vpn-free/) | `comparison` | `2026-12-07` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: vilket protokoll fungerar bäst på svajigt 5G och i sommarstugan?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-05` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Mullvad VPN (2026): código de activación sin correo, precio desde $2.99/mes y Smart Split](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/es/vs/mullvad-vpn/) | `comparison` | `2026-12-11` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: qué protocolo rinde mejor con pérdida de paquetes y 5G inestable](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/es/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-09` |
 | [YiVPN vs Proton VPN Gratis (2026): ¿90 minutos rápidos cada día o servidores gratuitos saturados?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/es/vs/proton-vpn-free/) | `comparison` | `2026-12-07` |
 | [VPN en español para Estados Unidos (Xfinity, AT&T, T-Mobile): privacidad sin contratos caros desde $2.99/mes](./vpn-estados-unidos-espanol-privacidad-sin-contrato.md) | [Read on yivpn.net](https://yivpn.net/es/guides/vpn-estados-unidos-espanol-privacidad-sin-contrato/) | `crossborder` | `2026-12-05` |

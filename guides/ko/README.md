@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [해외 출장·여행(중국·베트남·중동) 전 필수 VPN 세팅 및 공식 GitHub 오프라인 설치 파일 준비법](./overseas-business-trip-vpn-offline-setup.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/overseas-business-trip-vpn-offline-setup/) | `crossborder` | `2026-12-11` |
 | [YiVPN vs Mullvad VPN (2026): 이메일 없는 활성화 코드, 월 $2.99 요금제, Smart Split 심층 비교](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/ko/vs/mullvad-vpn/) | `comparison` | `2026-12-09` |
 | [MCP VPN이란 무엇인가? AI 에이전트가 스스로 네트워크 라우팅을 제어하는 새로운 방식](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-07` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: 패킷 손실이 심한 해외망·모바일 5G에서 가장 빠른 프로토콜은?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-05` |

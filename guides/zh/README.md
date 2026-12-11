@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [易VPN 2026 年 11 月电信/联通/移动三网跨境延迟与稳定性实测月报](./china-three-isp-latency-report-2026-11.md) | [Read on yivpn.net](https://yivpn.net/blog/china-three-isp-latency-report-2026-11/) | `crossborder` | `2026-12-11` |
 | [iPhone / iPad 网络配置完整教程：外区 Apple ID 注册与 Shadowrocket / Stash / Karing 导入](./ios-shadowrocket-stash-setup-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/ios-shadowrocket-stash-setup-guide/) | `crossborder` | `2026-12-09` |
 | [2026 科学上网方案怎么选：传统订阅机场 vs 一键免配置 VPN 客户端深度对比](./airport-subscription-vs-one-click-vpn.md) | [Read on yivpn.net](https://yivpn.net/vs/airport-subscription-vs-one-click-vpn/) | `comparison` | `2026-12-07` |
 | [晚高峰跨境丢包 30% 怎么救？Hysteria2（QUIC）与 VLESS+REALITY（TCP）双协议实测对比](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-05` |

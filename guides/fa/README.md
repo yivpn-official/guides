@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [آموزش قوانین مسیریابی در sing-box 1.14: جلوگیری از نشت DNS و تفکیک دامنه‌های داخلی و خارجی](./singbox-routing-rules-dns-leak-prevention.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/singbox-routing-rules-dns-leak-prevention/) | `dev` | `2026-12-11` |
 | [مقایسه YiVPN با Proton VPN Free (2026): روزانه ۹۰ دقیقه متصل و سریع در برابر سرورهای شلوغ](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/fa/vs/proton-vpn-free/) | `comparison` | `2026-12-09` |
 | [اتصال پروکسی روی سرور لینوکس و Docker با یک دستور بدون قطع شدن SSH (yivpn-agent-cli)](./linux-docker-proxy-without-dropping-ssh.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/linux-docker-proxy-without-dropping-ssh/) | `dev` | `2026-12-07` |
 | [رفع مشکل Packet Loss و خطای MTU در اینترنت همراه اول، ایرانسل و مخابرات با تنظیمات QUIC](./fix-packet-loss-mtu-irancell-mci-quic.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/fix-packet-loss-mtu-irancell-mci-quic/) | `dev` | `2026-12-05` |

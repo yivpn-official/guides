@@ -2,12 +2,13 @@
 
 <p align="center">[简体中文](./README.zh-CN.md) · [English](./README.md) · [官网中文教程中心](https://yivpn.net/guides/) · [免费下载客户端](https://yivpn.net/download/?ref=github-guides) · [官方 Release](https://github.com/yivpn-official/yivpn)</p>
 
-本仓库收录 **[易VPN（YiVPN）](https://yivpn.net/)** 官方发布的 **20 语种、共 205 篇**网络工程与 AI 工具配置速查手册（最新同步日期：`2026-12-09`）。每篇文档均保留核心结论（TL;DR）、可复制排查命令与 FAQ，并直链回官网完整图文原文。
+本仓库收录 **[易VPN（YiVPN）](https://yivpn.net/)** 官方发布的 **20 语种、共 225 篇**网络工程与 AI 工具配置速查手册（最新同步日期：`2026-12-11`）。每篇文档均保留核心结论（TL;DR）、可复制排查命令与 FAQ，并直链回官网完整图文原文。
 
 ## 简体中文精选实战指南（AI / 开发者 / 跨境分流）
 
 | 指南标题（GitHub 速查版） | 官网完整原文 | 分类 | 更新日期 |
 | --- | --- | :---: | :---: |
+| [易VPN 2026 年 11 月电信/联通/移动三网跨境延迟与稳定性实测月报](./guides/zh/china-three-isp-latency-report-2026-11.md) | [查看完整原文](https://yivpn.net/blog/china-three-isp-latency-report-2026-11/) | `crossborder` | `2026-12-11` |
 | [iPhone / iPad 网络配置完整教程：外区 Apple ID 注册与 Shadowrocket / Stash / Karing 导入](./guides/zh/ios-shadowrocket-stash-setup-guide.md) | [查看完整原文](https://yivpn.net/guides/ios-shadowrocket-stash-setup-guide/) | `crossborder` | `2026-12-09` |
 | [2026 科学上网方案怎么选：传统订阅机场 vs 一键免配置 VPN 客户端深度对比](./guides/zh/airport-subscription-vs-one-click-vpn.md) | [查看完整原文](https://yivpn.net/vs/airport-subscription-vs-one-click-vpn/) | `comparison` | `2026-12-07` |
 | [晚高峰跨境丢包 30% 怎么救？Hysteria2（QUIC）与 VLESS+REALITY（TCP）双协议实测对比](./guides/zh/hysteria2-vs-wireguard-vs-reality.md) | [查看完整原文](https://yivpn.net/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-05` |
@@ -24,6 +25,7 @@
 
 ## 繁體中文精選指南（香港 / 台灣）
 
+- [雲端伺服器與 Docker 拉唔郁 GitHub／HuggingFace？一行指令唔斷 SSH 接入代理（yivpn-agent-cli）](./guides/zh-tw/linux-docker-github-proxy-agent-cli.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/linux-docker-github-proxy-agent-cli/)
 - [Hysteria2 vs WireGuard vs VLESS+REALITY：海纜擠塞與流動 5G 環境下邊種協定最穩？](./guides/zh-tw/hysteria2-vs-wireguard-vs-reality.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/hysteria2-vs-wireguard-vs-reality/)
 - [台灣與香港咖啡廳、高鐵、赤鱲角／桃園機場免費 Wi-Fi 安全加密實用指南](./guides/zh-tw/airport-cafe-public-wifi-security-hk-tw.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/airport-cafe-public-wifi-security-hk-tw/)
 - [YiVPN vs Proton VPN 免費版對比（2026）：每日 90 分鐘低延遲節點 vs 免費擠塞伺服器](./guides/zh-tw/proton-vpn-free.md) · [官網完整原文](https://yivpn.net/zh-tw/vs/proton-vpn-free/)

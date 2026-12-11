@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [E-poçtsuz 16 simvollu aktivasiya kodu ilə giriş: $2.99/ay və eyni vaxtda 3 cihaz dəstəyi](./aktivasiya-kodu-ile-qeydiyyatsiz-vpn-5-cihaz.md) | [Read on yivpn.net](https://yivpn.net/az/guides/aktivasiya-kodu-ile-qeydiyyatsiz-vpn-5-cihaz/) | `crossborder` | `2026-12-11` |
 | [YiVPN vs Proton VPN Free (2026): gündəlik 90 dəqiqə sürətli giriş, yoxsa yüklənmiş pulsuz serverlər?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/az/vs/proton-vpn-free/) | `comparison` | `2026-12-09` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: Paket itkisi və mobil şəbəkədə hansı protokol daha sürətlidir?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/az/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-07` |
 | [Heydər Əliyev Hava Limanı, Bakı kafeləri və otellərdə açıq Wi-Fi təhlükəsizliyi təlimatı](./aciq-wifi-tehlukesizliyi-hava-limani-kafe.md) | [Read on yivpn.net](https://yivpn.net/az/guides/aciq-wifi-tehlukesizliyi-hava-limani-kafe/) | `crossborder` | `2026-12-05` |

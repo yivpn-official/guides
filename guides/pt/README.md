@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Trabalho remoto para empresas dos EUA e Europa: conexão estável para GitHub, Slack, AWS e ferramentas de IA](./trabalho-remoto-exterior-conexao-estavel-ia.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/trabalho-remoto-exterior-conexao-estavel-ia/) | `crossborder` | `2026-12-11` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: qual protocolo funciona melhor em 4G/5G instável e Wi-Fi de hotel?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-09` |
 | [YiVPN vs Proton VPN Free (2026): 90 minutos rápidos todos os dias ou servidores gratuitos congestionados?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/pt/vs/proton-vpn-free/) | `comparison` | `2026-12-07` |
 | [VPN acessível sem assinatura anual forçada ($2.99/mês) vs VPNs tradicionais caras: guia do código de ativação](./vpn-acessivel-sem-conta-codigo-ativacao.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/vpn-acessivel-sem-conta-codigo-ativacao/) | `comparison` | `2026-12-05` |

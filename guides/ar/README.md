@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [أمان شبكات الواي فاي العامة في مطارات دبي والدوحة والرياض والفنادق: دليل الحماية العملية](./gulf-airports-hotels-public-wifi-security.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/gulf-airports-hotels-public-wifi-security/) | `crossborder` | `2026-12-11` |
 | [الفرق بين وضع Global TUN ووكيل النظام: لماذا لا تعمل تطبيقات الصوت وسطر الأوامر مع الـ VPN العادي؟](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/ar/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-09` |
 | [إعداد ChatGPT و Claude و Cursor للمطورين والشركات في الخليج بدون حظر IP مع خادم MCP محلي](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/ai-coding-tools-proxy/) | `ai` | `2026-12-07` |
 | [أفضل بروتوكول VPN للإنترنت غير المستقر والـ 4G المتذبذب في لبنان (Ogero و Alfa و Touch)](./lebanon-unstable-internet-hysteria2-guide.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/lebanon-unstable-internet-hysteria2-guide/) | `crossborder` | `2026-12-05` |

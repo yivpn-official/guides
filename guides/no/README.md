@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Hva er en MCP-VPN? Slik styrer AI-agenter sin egen nettverksruting automatisk](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/no/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-11` |
 | [Hjemmekontor, offshore-rotasjon og utenlandsreise: sikker tilgang til skyservere, SSH og AI-verktøy](./hjemmekontor-reise-sikker-ssh-vpn.md) | [Read on yivpn.net](https://yivpn.net/no/guides/hjemmekontor-reise-sikker-ssh-vpn/) | `crossborder` | `2026-12-09` |
 | [Hysteria2 vs. WireGuard vs. VLESS+REALITY: hvilken protokoll er raskest på mobilnett og hotell-Wi-Fi?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/no/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-07` |
 | [YiVPN vs. Proton VPN Free: 90 raske minutter hver dag eller overbelastede gratisservere?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/no/vs/proton-vpn-free/) | `comparison` | `2026-12-05` |

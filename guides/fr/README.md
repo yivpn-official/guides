@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Global TUN vs Proxy système : pourquoi le terminal, Docker et les appels vocaux ignorent votre VPN](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/fr/vs/tun-vs-system-proxy/) | `dev` | `2026-12-11` |
 | [Configurer un proxy pour Claude Code, Cursor et Codex (Terminal, IDE et serveur MCP local)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/ai-coding-tools-proxy/) | `ai` | `2026-12-09` |
 | [Wi-Fi public TGV INOUI, aéroports CDG/Orly et hôtels : sécuriser ses sessions professionnelles en 1 clic](./wifi-public-tgv-aeroport-securite.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/wifi-public-tgv-aeroport-securite/) | `crossborder` | `2026-12-07` |
 | [Connexion 4G et fibre instable au Liban : pourquoi QUIC / Hysteria2 tient mieux que les VPN classiques](./liban-connexion-instable-quic-hysteria2.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/liban-connexion-instable-quic-hysteria2/) | `crossborder` | `2026-12-05` |

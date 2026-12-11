@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Linuxサーバー・Docker環境でSSHを切断せずに1コマンドでプロキシを通す方法（yivpn-agent-cli）](./linux-docker-ssh-proxy-yivpn-agent-cli.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/linux-docker-ssh-proxy-yivpn-agent-cli/) | `dev` | `2026-12-11` |
 | [海外出張・旅行（中国・中東・東南アジア）の前に準備すべきVPN設定とオフラインインストーラー](./kaigai-shuccho-ryoko-vpn-junbi-guide.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/kaigai-shuccho-ryoko-vpn-junbi-guide/) | `crossborder` | `2026-12-09` |
 | [YiVPN vs Mullvad VPN（2026）：メアド不要のアクティベーションコード・月額$2.99・Smart Splitを比較](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/ja/vs/mullvad-vpn/) | `comparison` | `2026-12-07` |
 | [YiVPN vs Proton VPN 無料版を比較（2026）：毎日90分の低遅延通信と混雑する無料サーバーの違い](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/ja/vs/proton-vpn-free/) | `comparison` | `2026-12-05` |
