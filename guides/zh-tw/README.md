@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Mullvad VPN（2026）：免電郵專屬激活碼、$2.99 月費門檻與智能分流深度比較](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/vs/mullvad-vpn/) | `comparison` | `2026-12-13` |
 | [雲端伺服器與 Docker 拉唔郁 GitHub／HuggingFace？一行指令唔斷 SSH 接入代理（yivpn-agent-cli）](./linux-docker-github-proxy-agent-cli.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/linux-docker-github-proxy-agent-cli/) | `dev` | `2026-12-11` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY：海纜擠塞與流動 5G 環境下邊種協定最穩？](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-09` |
 | [台灣與香港咖啡廳、高鐵、赤鱲角／桃園機場免費 Wi-Fi 安全加密實用指南](./airport-cafe-public-wifi-security-hk-tw.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/airport-cafe-public-wifi-security-hk-tw/) | `crossborder` | `2026-12-07` |

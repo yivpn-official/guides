@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [メールアドレス登録なしの16桁アクティベーションコード認証とは？個人情報漏洩リスクを最小化して3台で使う方法](./no-email-activation-code-privacy-5-devices.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/no-email-activation-code-privacy-5-devices/) | `crossborder` | `2026-12-13` |
 | [Linuxサーバー・Docker環境でSSHを切断せずに1コマンドでプロキシを通す方法（yivpn-agent-cli）](./linux-docker-ssh-proxy-yivpn-agent-cli.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/linux-docker-ssh-proxy-yivpn-agent-cli/) | `dev` | `2026-12-11` |
 | [海外出張・旅行（中国・中東・東南アジア）の前に準備すべきVPN設定とオフラインインストーラー](./kaigai-shuccho-ryoko-vpn-junbi-guide.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/kaigai-shuccho-ryoko-vpn-junbi-guide/) | `crossborder` | `2026-12-09` |
 | [YiVPN vs Mullvad VPN（2026）：メアド不要のアクティベーションコード・月額$2.99・Smart Splitを比較](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/ja/vs/mullvad-vpn/) | `comparison` | `2026-12-07` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [GDPR og nul aktivitetslogs uden brugerkonto: sådan fungerer en 16-tegns aktiveringskode på 3 enheder](./gdpr-nul-logs-aktiveringskode-5-enheder.md) | [Read on yivpn.net](https://yivpn.net/da/guides/gdpr-nul-logs-aktiveringskode-5-enheder/) | `crossborder` | `2026-12-13` |
 | [Hvad er en MCP-VPN? Lad dine AI-agenter styre deres egen netværksrouting sikkert](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/da/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-11` |
 | [Hjemmenetværk med VPN tændt: bevar lokal adgang til NAS, Sonos og netværksprintere](./hjemmenetvaerk-nas-sonos-printer-med-vpn.md) | [Read on yivpn.net](https://yivpn.net/da/guides/hjemmenetvaerk-nas-sonos-printer-med-vpn/) | `dev` | `2026-12-09` |
 | [Hysteria2 vs. WireGuard vs. VLESS+REALITY: hvilken protokol er mest stabil på 5G og hotel-Wi-Fi?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/da/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-07` |

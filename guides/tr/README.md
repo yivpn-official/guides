@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Kafe, üniversite (eduroam), havalimanı ve otel Wi-Fi ağlarında veri güvenliği: KVKK ve şifreleme rehberi](./halka-acik-wifi-guvenligi-rehberi.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/halka-acik-wifi-guvenligi-rehberi/) | `crossborder` | `2026-12-13` |
 | [YiVPN vs Proton VPN Free (2026): Günlük 90 dk hızlı erişim mi, yoğun ücretsiz sunucular mı?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/tr/vs/proton-vpn-free/) | `comparison` | `2026-12-11` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: Paket Kaybı ve Hız Kısıtlamasında Hangi Protokol Daha İyi?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-09` |
 | [Global TUN ve Sistem Proxy farkı: Oyunlar, Discord sesi ve terminal neden normal VPN'i görmez?](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/tr/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-07` |

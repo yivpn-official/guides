@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Τι είναι το MCP VPN; Πώς οι AI Agents διαχειρίζονται αυτόματα τη δική τους δικτυακή δρομολόγηση](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/el/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-13` |
 | [YiVPN vs Mullvad VPN (2026): ανώνυμος κωδικός ενεργοποίησης, $2.99/μήνα και έξυπνος διαχωρισμός κίνησης](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/el/vs/mullvad-vpn/) | `comparison` | `2026-12-11` |
 | [Σταθερό δίκτυο για Tech & FinTech ομάδες στη Λεμεσό: προστασία συνεδρίας SSH/WebSocket και 3 συσκευές](./lemesos-tech-fintech-stathero-vpn-5-syskeves.md) | [Read on yivpn.net](https://yivpn.net/el/guides/lemesos-tech-fintech-stathero-vpn-5-syskeves/) | `crossborder` | `2026-12-09` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: ποιο πρωτόκολλο αποδίδει καλύτερα σε 5G και νησιωτικά δίκτυα;](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/el/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-07` |

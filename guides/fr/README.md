@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Proton VPN Gratuit (2026) : 90 minutes rapides chaque jour ou serveurs gratuits saturés ?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/fr/vs/proton-vpn-free/) | `comparison` | `2026-12-13` |
 | [Global TUN vs Proxy système : pourquoi le terminal, Docker et les appels vocaux ignorent votre VPN](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/fr/vs/tun-vs-system-proxy/) | `dev` | `2026-12-11` |
 | [Configurer un proxy pour Claude Code, Cursor et Codex (Terminal, IDE et serveur MCP local)](./ai-coding-tools-proxy.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/ai-coding-tools-proxy/) | `ai` | `2026-12-09` |
 | [Wi-Fi public TGV INOUI, aéroports CDG/Orly et hôtels : sécuriser ses sessions professionnelles en 1 clic](./wifi-public-tgv-aeroport-securite.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/wifi-public-tgv-aeroport-securite/) | `crossborder` | `2026-12-07` |
