@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Настройка sing-box 1.14.3: современные правила route и dns для прямого обхода .ru и защиты от утечек](./nastroika-singbox-pravila-marshrutizacii-ru.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/nastroika-singbox-pravila-marshrutizacii-ru/) | `dev` | `2026-12-15` |
 | [YiVPN против Proton VPN Free (2026): 90 быстрых минут каждый день или перегруженные бесплатные узлы?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/ru/vs/proton-vpn-free/) | `comparison` | `2026-12-13` |
 | [Ежедневный бесплатный лимит 90 минут и вход по коду активации: как пользоваться без зарубежной карты](./vhod-po-kodu-aktivacii-i-besplatnyi-tarif.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/vhod-po-kodu-aktivacii-i-besplatnyi-tarif/) | `crossborder` | `2026-12-11` |
 | [Прокси для Linux-сервера и Docker одной командой без обрыва SSH: обзор yivpn-agent-cli](./linux-server-docker-proksi-bez-obryva-ssh.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/linux-server-docker-proksi-bez-obryva-ssh/) | `dev` | `2026-12-09` |

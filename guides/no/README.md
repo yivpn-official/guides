@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [GDPR og personvern uten brukerkonto: slik beskytter en 16-tegns aktiveringskode opptil 3 enheter](./gdpr-uten-konto-aktiveringskode-5-enheter.md) | [Read on yivpn.net](https://yivpn.net/no/guides/gdpr-uten-konto-aktiveringskode-5-enheter/) | `crossborder` | `2026-12-15` |
 | [Behold tilgang til lokal NAS, Chromecast og nettverksskriver mens Global TUN er aktivert](./lokal-nas-skriver-tilgang-med-global-tun.md) | [Read on yivpn.net](https://yivpn.net/no/guides/lokal-nas-skriver-tilgang-med-global-tun/) | `dev` | `2026-12-13` |
 | [Hva er en MCP-VPN? Slik styrer AI-agenter sin egen nettverksruting automatisk](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/no/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-11` |
 | [Hjemmekontor, offshore-rotasjon og utenlandsreise: sikker tilgang til skyservere, SSH og AI-verktøy](./hjemmekontor-reise-sikker-ssh-vpn.md) | [Read on yivpn.net](https://yivpn.net/no/guides/hjemmekontor-reise-sikker-ssh-vpn/) | `crossborder` | `2026-12-09` |

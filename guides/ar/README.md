@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [مقارنة تقنية: Hysteria2 مقابل WireGuard مقابل VLESS+REALITY على ألياف و5G الخليج](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-15` |
 | [مقارنة YiVPN مع Proton VPN المجاني (2026): 90 دقيقة سريعة يومياً أم خوادم مجانية مزدحمة؟](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/ar/vs/proton-vpn-free/) | `comparison` | `2026-12-13` |
 | [أمان شبكات الواي فاي العامة في مطارات دبي والدوحة والرياض والفنادق: دليل الحماية العملية](./gulf-airports-hotels-public-wifi-security.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/gulf-airports-hotels-public-wifi-security/) | `crossborder` | `2026-12-11` |
 | [الفرق بين وضع Global TUN ووكيل النظام: لماذا لا تعمل تطبيقات الصوت وسطر الأوامر مع الـ VPN العادي؟](./tun-vs-system-proxy.md) | [Read on yivpn.net](https://yivpn.net/ar/vs/tun-vs-system-proxy/) | `comparison` | `2026-12-09` |

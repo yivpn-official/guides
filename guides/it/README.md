@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Smart Working e Global TUN: come non perdere NAS, stampante LAN e mDNS .local](./rete-locale-nas-stampante-con-global-tun.md) | [Read on yivpn.net](https://yivpn.net/it/guides/rete-locale-nas-stampante-con-global-tun/) | `dev` | `2026-12-15` |
 | [GDPR e architettura Zero-Logs senza account: proteggere fino a 3 dispositivi senza lasciare l'email](./gdpr-zero-logs-senza-account-5-dispositivi.md) | [Read on yivpn.net](https://yivpn.net/it/guides/gdpr-zero-logs-senza-account-5-dispositivi/) | `crossborder` | `2026-12-13` |
 | [Cos’è una MCP VPN? Come gli agenti IA gestiscono in autonomia il proprio routing di rete](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/it/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-11` |
 | [YiVPN vs Mullvad VPN (2026): codice di attivazione anonimo, piano da $2.99/mese e Smart Split a confronto](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/it/vs/mullvad-vpn/) | `comparison` | `2026-12-09` |

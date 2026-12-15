@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [이메일·휴대폰 인증 없는 16자리 활성화 코드 로그인과 최대 3대 기기 프라이버시 가이드](./no-email-activation-code-5-devices-privacy.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/no-email-activation-code-5-devices-privacy/) | `crossborder` | `2026-12-15` |
 | [리눅스 서버 및 Docker 컨테이너에서 SSH 끊김 없이 명령어 한 줄로 프록시 연결하기 (yivpn-agent-cli)](./linux-docker-ssh-proxy-agent-cli-ko.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/linux-docker-ssh-proxy-agent-cli-ko/) | `dev` | `2026-12-13` |
 | [해외 출장·여행(중국·베트남·중동) 전 필수 VPN 세팅 및 공식 GitHub 오프라인 설치 파일 준비법](./overseas-business-trip-vpn-offline-setup.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/overseas-business-trip-vpn-offline-setup/) | `crossborder` | `2026-12-11` |
 | [YiVPN vs Mullvad VPN (2026): 이메일 없는 활성화 코드, 월 $2.99 요금제, Smart Split 심층 비교](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/ko/vs/mullvad-vpn/) | `comparison` | `2026-12-09` |

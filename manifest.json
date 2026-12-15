@@ -1,10 +1,24 @@
 {
   "brand": "YiVPN",
   "website": "https://yivpn.net",
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "languageCount": 20,
-  "guideCount": 245,
+  "guideCount": 265,
   "guides": [
+    {
+      "lang": "zh",
+      "hreflang": "zh-Hans",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "winter-break-overseas-study-return-china-vpn-guide",
+      "h1": "寒假与元旦留学生返乡/出境双场景指南：学术不断连、微信与 12306 直连",
+      "description": "寒假元旦留学生返乡必看：YiVPN 智能分流保微信、12306 与网银直连，稳连 Canvas、Google Scholar、arXiv 与 Overleaf，含 3 设备并发与 SHA-256 核验。",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/guides/winter-break-overseas-study-return-china-vpn-guide/",
+      "githubPath": "guides/zh/winter-break-overseas-study-return-china-vpn-guide.md"
+    },
     {
       "lang": "zh",
       "hreflang": "zh-Hans",
@@ -218,6 +232,20 @@
     {
       "lang": "zh-tw",
       "hreflang": "zh-Hant",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "ecommerce-remote-work-ip-hygiene-guide",
+      "h1": "港台跨境電商與遠端工作 IP 衛生指南：Shopify、Amazon 與廣告帳戶穩態管理",
+      "description": "港台跨境電商與遠端工作 IP 衛生實戰：Shopify、Amazon、Meta 廣告固定節點與住宅 IP 策略，Smart Split 保 PayMe、FPS、LINE Pay 直連。",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/zh-tw/guides/ecommerce-remote-work-ip-hygiene-guide/",
+      "githubPath": "guides/zh-tw/ecommerce-remote-work-ip-hygiene-guide.md"
+    },
+    {
+      "lang": "zh-tw",
+      "hreflang": "zh-Hant",
       "type": "vs",
       "cluster": "comparison",
       "slug": "mullvad-vpn",
@@ -382,6 +410,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/zh-tw/guides/hong-kong-chatgpt-claude-gemini-guide/",
       "githubPath": "guides/zh-tw/hong-kong-chatgpt-claude-gemini-guide.md"
+    },
+    {
+      "lang": "en",
+      "hreflang": "en",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "mullvad-vpn",
+      "h1": "YiVPN vs Mullvad VPN (2026): Honest Comparison for Privacy, Speed & AI Workflows",
+      "description": "Compare YiVPN v1.0.14 vs Mullvad VPN in 2026: €5/mo vs $2.99/mo, 90 free daily min, 3 vs 5 devices, Hysteria2/REALITY, Smart Split, and AI MCP.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": "vs-mullvad-vpn",
+      "canonicalUrl": "https://yivpn.net/en/vs/mullvad-vpn/",
+      "githubPath": "guides/en/mullvad-vpn.md"
     },
     {
       "lang": "en",
@@ -582,6 +624,20 @@
     {
       "lang": "ru",
       "hreflang": "ru",
+      "type": "guide",
+      "cluster": "dev",
+      "slug": "nastroika-singbox-pravila-marshrutizacii-ru",
+      "h1": "Настройка sing-box 1.14.3: современные правила route и dns для прямого обхода .ru и защиты от утечек",
+      "description": "Настройка sing-box 1.14.3: правила route и dns вместо legacy outbound DNS, прямой обход .ru, Госуслуг, Сбербанка и Яндекса в YiVPN.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/ru/guides/nastroika-singbox-pravila-marshrutizacii-ru/",
+      "githubPath": "guides/ru/nastroika-singbox-pravila-marshrutizacii-ru.md"
+    },
+    {
+      "lang": "ru",
+      "hreflang": "ru",
       "type": "vs",
       "cluster": "comparison",
       "slug": "proton-vpn-free",
@@ -746,6 +802,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/ru/guides/pochemu-tormozit-4k-video-quic-hysteria2/",
       "githubPath": "guides/ru/pochemu-tormozit-4k-video-quic-hysteria2.md"
+    },
+    {
+      "lang": "ja",
+      "hreflang": "ja",
+      "type": "guide",
+      "cluster": "dev",
+      "slug": "local-lan-nas-printer-access-global-tun",
+      "h1": "テレワークで Global TUN 有効時も社内 LAN・Synology NAS・プリンターへ直結する設定ガイド",
+      "description": "在宅勤務で Global TUN 有効時も社内 LAN、Synology NAS、AirPrint プリンターへ直結する設定手順。RFC1918・mDNS 分離と PayPay 直結の検証コマンドを解説。",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/ja/guides/local-lan-nas-printer-access-global-tun/",
+      "githubPath": "guides/ja/local-lan-nas-printer-access-global-tun.md"
     },
     {
       "lang": "ja",
@@ -919,6 +989,20 @@
       "lang": "ko",
       "hreflang": "ko",
       "type": "guide",
+      "cluster": "crossborder",
+      "slug": "no-email-activation-code-5-devices-privacy",
+      "h1": "이메일·휴대폰 인증 없는 16자리 활성화 코드 로그인과 최대 3대 기기 프라이버시 가이드",
+      "description": "이메일·휴대폰 본인인증 없이 16자리 활성화 코드로 로그인해 개인정보를 보호하고 PC·모바일 최대 3대 동시 접속과 Naver·Toss 직결 분류를 활용하는 실전 가이드.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/ko/guides/no-email-activation-code-5-devices-privacy/",
+      "githubPath": "guides/ko/no-email-activation-code-5-devices-privacy.md"
+    },
+    {
+      "lang": "ko",
+      "hreflang": "ko",
+      "type": "guide",
       "cluster": "dev",
       "slug": "linux-docker-ssh-proxy-agent-cli-ko",
       "h1": "리눅스 서버 및 Docker 컨테이너에서 SSH 끊김 없이 명령어 한 줄로 프록시 연결하기 (yivpn-agent-cli)",
@@ -1082,6 +1166,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/ko/guides/kt-skb-lgu-overseas-buffering-hysteria2/",
       "githubPath": "guides/ko/kt-skb-lgu-overseas-buffering-hysteria2.md"
+    },
+    {
+      "lang": "es",
+      "hreflang": "es",
+      "type": "guide",
+      "cluster": "dev",
+      "slug": "proxy-linux-docker-sin-cortar-ssh-agent-cli",
+      "h1": "Proxy para servidores Linux y contenedores Docker en un solo comando sin cortar SSH con yivpn-agent-cli",
+      "description": "Proxy en Linux y Docker sin cortar SSH con yivpn-agent-cli v2.2.1: 127.0.0.1:10808, ed25519-v1, MCP 127.0.0.1:38419 y Smart Split.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/es/guides/proxy-linux-docker-sin-cortar-ssh-agent-cli/",
+      "githubPath": "guides/es/proxy-linux-docker-sin-cortar-ssh-agent-cli.md"
     },
     {
       "lang": "es",
@@ -1254,6 +1352,20 @@
     {
       "lang": "fr",
       "hreflang": "fr",
+      "type": "guide",
+      "cluster": "comparison",
+      "slug": "hysteria2-vs-wireguard-vs-reality",
+      "h1": "Hysteria2 vs WireGuard vs VLESS+REALITY : quel protocole choisir sur réseau instable ?",
+      "description": "Comparatif technique Hysteria2 vs WireGuard vs VLESS+REALITY sur Orange, Free, SFR et Vidéotron (0%/5%/15% perte), sing-box 1.14.3 et Smart Split.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": "hysteria2-vs-wireguard-vs-reality",
+      "canonicalUrl": "https://yivpn.net/fr/guides/hysteria2-vs-wireguard-vs-reality/",
+      "githubPath": "guides/fr/hysteria2-vs-wireguard-vs-reality.md"
+    },
+    {
+      "lang": "fr",
+      "hreflang": "fr",
       "type": "vs",
       "cluster": "comparison",
       "slug": "proton-vpn-free",
@@ -1418,6 +1530,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/fr/guides/confidentialite-filtrage-dns-france-guide/",
       "githubPath": "guides/fr/confidentialite-filtrage-dns-france-guide.md"
+    },
+    {
+      "lang": "de",
+      "hreflang": "de",
+      "type": "vs",
+      "cluster": "comparison",
+      "slug": "proton-vpn-free",
+      "h1": "YiVPN vs. Proton VPN Free (2026): Was lohnt sich in Deutschland & der Schweiz?",
+      "description": "Objektiver Vergleich YiVPN v1.0.14 vs. Proton VPN Free: 90 Min/Tag ohne Konto, freie Knotenwahl, Smart Split für Sparkasse & TWINT, ab $2.99/Monat.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": "vs-proton-vpn-free",
+      "canonicalUrl": "https://yivpn.net/de/vs/proton-vpn-free/",
+      "githubPath": "guides/de/proton-vpn-free.md"
     },
     {
       "lang": "de",
@@ -1590,6 +1716,20 @@
     {
       "lang": "pt",
       "hreflang": "pt",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "lgpd-rgpd-vpn-zero-logs-arquitetura",
+      "h1": "LGPD (Brasil) e RGPD (Portugal): como funciona na prática uma VPN Zero-Logs sem cadastro de e-mail",
+      "description": "LGPD e RGPD em VPN Zero-Logs: código anônimo YIVP-XXXX-XXXX-XXXX para 3 dispositivos, núcleo sing-box 1.14.3 e transparência na cota.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/pt/guides/lgpd-rgpd-vpn-zero-logs-arquitetura/",
+      "githubPath": "guides/pt/lgpd-rgpd-vpn-zero-logs-arquitetura.md"
+    },
+    {
+      "lang": "pt",
+      "hreflang": "pt",
       "type": "vs",
       "cluster": "comparison",
       "slug": "mullvad-vpn",
@@ -1754,6 +1894,20 @@
       "hreflangGroup": "free-pc-vpn-no-signup",
       "canonicalUrl": "https://yivpn.net/pt/guides/free-pc-vpn-no-signup/",
       "githubPath": "guides/pt/free-pc-vpn-no-signup.md"
+    },
+    {
+      "lang": "it",
+      "hreflang": "it",
+      "type": "guide",
+      "cluster": "dev",
+      "slug": "rete-locale-nas-stampante-con-global-tun",
+      "h1": "Smart Working e Global TUN: come non perdere NAS, stampante LAN e mDNS .local",
+      "description": "Accedi a NAS Synology/QNAP, stampanti LAN e domotica .local con Global TUN attivo su TIM o Fastweb, mantenendo SPID, CIE e PagoPA in bypass diretto.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/it/guides/rete-locale-nas-stampante-con-global-tun/",
+      "githubPath": "guides/it/rete-locale-nas-stampante-con-global-tun.md"
     },
     {
       "lang": "it",
@@ -1928,6 +2082,20 @@
       "hreflang": "tr",
       "type": "guide",
       "cluster": "crossborder",
+      "slug": "aktivasyon-kodu-ile-kayitsiz-vpn-kullanimi",
+      "h1": "16 Haneli Aktivasyon Kodu ile Kayıtsız VPN Kullanımı: 3 Cihaz, Smart Split ve Güvenlik",
+      "description": "E-posta olmadan 16 haneli aktivasyon kodu ile kayıt olmadan VPN: $2.99/ay, 3 cihaz, günlük 90 dk ücretsiz süre ve e-Devlet için Smart Split.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/tr/guides/aktivasyon-kodu-ile-kayitsiz-vpn-kullanimi/",
+      "githubPath": "guides/tr/aktivasyon-kodu-ile-kayitsiz-vpn-kullanimi.md"
+    },
+    {
+      "lang": "tr",
+      "hreflang": "tr",
+      "type": "guide",
+      "cluster": "crossborder",
       "slug": "halka-acik-wifi-guvenligi-rehberi",
       "h1": "Kafe, üniversite (eduroam), havalimanı ve otel Wi-Fi ağlarında veri güvenliği: KVKK ve şifreleme rehberi",
       "description": "İstanbul Havalimanı, Sabiha Gökçen, eduroam, kafe ve otel Wi-Fi ağlarında KVKK uyumlu şifreleme, captive portal ve Smart Split rehberi.",
@@ -2090,6 +2258,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/tr/guides/discord-baglanti-ve-sesli-sohbet-sorunu/",
       "githubPath": "guides/tr/discord-baglanti-ve-sesli-sohbet-sorunu.md"
+    },
+    {
+      "lang": "ar",
+      "hreflang": "ar",
+      "type": "guide",
+      "cluster": "comparison",
+      "slug": "hysteria2-vs-wireguard-vs-reality",
+      "h1": "مقارنة تقنية: Hysteria2 مقابل WireGuard مقابل VLESS+REALITY على ألياف و5G الخليج",
+      "description": "مقارنة تقنية بين Hysteria2 وWireGuard وVLESS+REALITY على ألياف و5G الخليج، مع ISRG Root X2 وTCP/443 Vision وSmart Split لتطبيقات أبشر وUAE Pass.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": "hysteria2-vs-wireguard-vs-reality",
+      "canonicalUrl": "https://yivpn.net/ar/guides/hysteria2-vs-wireguard-vs-reality/",
+      "githubPath": "guides/ar/hysteria2-vs-wireguard-vs-reality.md"
     },
     {
       "lang": "ar",
@@ -2258,6 +2440,20 @@
       "hreflangGroup": "uae-pass-wifi-smart-split",
       "canonicalUrl": "https://yivpn.net/ar/guides/uae-dubai-wifi-uae-pass-smart-split/",
       "githubPath": "guides/ar/uae-dubai-wifi-uae-pass-smart-split.md"
+    },
+    {
+      "lang": "nl",
+      "hreflang": "nl",
+      "type": "guide",
+      "cluster": "ai",
+      "slug": "mcp-vpn-ai-agents",
+      "h1": "Wat is een MCP VPN? Zo beheren AI-agents zelf hun netwerkverkeer",
+      "description": "Leer hoe AI-agents via de lokale MCP-brug (127.0.0.1:38419) en yivpn-agent-cli v2.2.1 veilig routeren, terwijl iDEAL, DigiD en itsme direct blijven.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": "mcp-vpn-ai-agents",
+      "canonicalUrl": "https://yivpn.net/nl/guides/mcp-vpn-ai-agents/",
+      "githubPath": "guides/nl/mcp-vpn-ai-agents.md"
     },
     {
       "lang": "nl",
@@ -2432,6 +2628,20 @@
       "hreflang": "sv",
       "type": "guide",
       "cluster": "crossborder",
+      "slug": "distansarbete-utlandsresa-saeker-vpn",
+      "h1": "Distansarbete på utlandsresa och vintersemester: säker VPN för GitHub, molntjänster och AI-verktyg",
+      "description": "Distansarbeta säkert på utlandsresan med YiVPN v1.0.14: Hysteria2, VLESS+REALITY, Captive Portal och Smart Split för BankID samt Swish.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/sv/guides/distansarbete-utlandsresa-saeker-vpn/",
+      "githubPath": "guides/sv/distansarbete-utlandsresa-saeker-vpn.md"
+    },
+    {
+      "lang": "sv",
+      "hreflang": "sv",
+      "type": "guide",
+      "cluster": "crossborder",
       "slug": "gdpr-noll-loggar-aktiveringskod-vpn",
       "h1": "GDPR och noll aktivitetsloggar utan konto: varför en 16-teckens aktiveringskod slår e-postinloggning",
       "description": "Slipp e-postkonto i VPN: så fungerar en 16-teckens aktiveringskod med GDPR-dataminimering, sing-box 1.14.3 och Smart Split för BankID.",
@@ -2594,6 +2804,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/sv/guides/bankid-swish-skatteverket-smart-split-vpn/",
       "githubPath": "guides/sv/bankid-swish-skatteverket-smart-split-vpn.md"
+    },
+    {
+      "lang": "no",
+      "hreflang": "no",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "gdpr-uten-konto-aktiveringskode-5-enheter",
+      "h1": "GDPR og personvern uten brukerkonto: slik beskytter en 16-tegns aktiveringskode opptil 3 enheter",
+      "description": "GDPR-personvern uten e-postkonto: aktiver opptil 3 enheter samtidig med 16-tegns kode, offline sing-box 1.14.3 og Smart Split for Vipps og BankID.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/no/guides/gdpr-uten-konto-aktiveringskode-5-enheter/",
+      "githubPath": "guides/no/gdpr-uten-konto-aktiveringskode-5-enheter.md"
     },
     {
       "lang": "no",
@@ -2768,6 +2992,20 @@
       "hreflang": "da",
       "type": "guide",
       "cluster": "crossborder",
+      "slug": "fjernarbejde-udlandet-sikker-vpn-ai",
+      "h1": "Fjernarbejde på forretningsrejse og ferie i udlandet: sikker krypteret adgang til GitHub, cloud-SSH og AI-værktøjer",
+      "description": "Arbejd sikkert fra udlandet med YiVPN v1.0.14: Hysteria2, VLESS+REALITY på TCP/443, AI-adgang og Smart Split til MitID, MobilePay og e-Boks.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/da/guides/fjernarbejde-udlandet-sikker-vpn-ai/",
+      "githubPath": "guides/da/fjernarbejde-udlandet-sikker-vpn-ai.md"
+    },
+    {
+      "lang": "da",
+      "hreflang": "da",
+      "type": "guide",
+      "cluster": "crossborder",
       "slug": "gdpr-nul-logs-aktiveringskode-5-enheder",
       "h1": "GDPR og nul aktivitetslogs uden brugerkonto: sådan fungerer en 16-tegns aktiveringskode på 3 enheder",
       "description": "Undgå e-mail-konti i VPN: en 16-tegns aktiveringskode med nul aktivitetslogs, GDPR-minimering, Smart Split til MitID og 3 enheder.",
@@ -2930,6 +3168,20 @@
       "hreflangGroup": null,
       "canonicalUrl": "https://yivpn.net/da/guides/mitid-mobilepay-eboks-smart-split-vpn/",
       "githubPath": "guides/da/mitid-mobilepay-eboks-smart-split-vpn.md"
+    },
+    {
+      "lang": "el",
+      "hreflang": "el",
+      "type": "guide",
+      "cluster": "crossborder",
+      "slug": "gdpr-zero-logs-choris-email-prostasia",
+      "h1": "GDPR και πολιτική μηδενικών καταγραφών (Zero-Logs) χωρίς email ή τηλέφωνο: πώς λειτουργεί ο κωδικός 16 χαρακτήρων",
+      "description": "Zero-Logs GDPR χωρίς email: προστατέψτε έως 3 συσκευές με κωδικό 16 χαρακτήρων, sing-box 1.14.3 και Smart Split για Gov.gr και e-Banking.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/el/guides/gdpr-zero-logs-choris-email-prostasia/",
+      "githubPath": "guides/el/gdpr-zero-logs-choris-email-prostasia.md"
     },
     {
       "lang": "el",
@@ -3103,6 +3355,20 @@
       "lang": "fa",
       "hreflang": "fa",
       "type": "guide",
+      "cluster": "ai",
+      "slug": "mcp-vpn-ai-agents",
+      "h1": "معرفی جامع MCP VPN در YiVPN: پل دسکتاپ، yivpn-agent-cli v2.2.1 و مسیریابی ایمن",
+      "description": "راهنمای MCP VPN در YiVPN v1.0.14 برای ایجنت‌های هوش مصنوعی: پل 127.0.0.1:38419، ابزار yivpn-agent-cli v2.2.1، احراز ed25519-v1 و Smart Split.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": "mcp-vpn-ai-agents",
+      "canonicalUrl": "https://yivpn.net/fa/guides/mcp-vpn-ai-agents/",
+      "githubPath": "guides/fa/mcp-vpn-ai-agents.md"
+    },
+    {
+      "lang": "fa",
+      "hreflang": "fa",
+      "type": "guide",
       "cluster": "crossborder",
       "slug": "activation-code-login-5-devices-no-email",
       "h1": "ورود با کد فعال‌سازی ۱۶ کاراکتری بدون نیاز به ایمیل: استفاده هم‌زمان روی ۳ دستگاه و اشتراک‌گذاری آسان",
@@ -3266,6 +3532,20 @@
       "hreflangGroup": "hysteria2-vs-wireguard-vs-reality",
       "canonicalUrl": "https://yivpn.net/fa/guides/hysteria2-vs-wireguard-vs-reality/",
       "githubPath": "guides/fa/hysteria2-vs-wireguard-vs-reality.md"
+    },
+    {
+      "lang": "az",
+      "hreflang": "az",
+      "type": "guide",
+      "cluster": "dev",
+      "slug": "linux-docker-ssh-kesilmeden-proksi-agent-cli",
+      "h1": "Linux server və Docker konteynerlərində SSH kəsilmədən tək əmrlə proksi qoşulması",
+      "description": "Linux və Docker-də SSH kəsilmədən yivpn-agent-cli v2.2.1 ilə 127.0.0.1:10808 proksi, ed25519-v1 sınağı və ABB/Birbank/myGov Smart Split.",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "hreflangGroup": null,
+      "canonicalUrl": "https://yivpn.net/az/guides/linux-docker-ssh-kesilmeden-proksi-agent-cli/",
+      "githubPath": "guides/az/linux-docker-ssh-kesilmeden-proksi-agent-cli.md"
     },
     {
       "lang": "az",

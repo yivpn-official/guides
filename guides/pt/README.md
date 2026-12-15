@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [LGPD (Brasil) e RGPD (Portugal): como funciona na prática uma VPN Zero-Logs sem cadastro de e-mail](./lgpd-rgpd-vpn-zero-logs-arquitetura.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/lgpd-rgpd-vpn-zero-logs-arquitetura/) | `crossborder` | `2026-12-15` |
 | [YiVPN vs Mullvad VPN (2026): privacidade sem e-mail, plano mensal de $2.99 e divisão inteligente](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/pt/vs/mullvad-vpn/) | `comparison` | `2026-12-13` |
 | [Trabalho remoto para empresas dos EUA e Europa: conexão estável para GitHub, Slack, AWS e ferramentas de IA](./trabalho-remoto-exterior-conexao-estavel-ia.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/trabalho-remoto-exterior-conexao-estavel-ia/) | `crossborder` | `2026-12-11` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: qual protocolo funciona melhor em 4G/5G instável e Wi-Fi de hotel?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-09` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [16 Haneli Aktivasyon Kodu ile Kayıtsız VPN Kullanımı: 3 Cihaz, Smart Split ve Güvenlik](./aktivasyon-kodu-ile-kayitsiz-vpn-kullanimi.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/aktivasyon-kodu-ile-kayitsiz-vpn-kullanimi/) | `crossborder` | `2026-12-15` |
 | [Kafe, üniversite (eduroam), havalimanı ve otel Wi-Fi ağlarında veri güvenliği: KVKK ve şifreleme rehberi](./halka-acik-wifi-guvenligi-rehberi.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/halka-acik-wifi-guvenligi-rehberi/) | `crossborder` | `2026-12-13` |
 | [YiVPN vs Proton VPN Free (2026): Günlük 90 dk hızlı erişim mi, yoğun ücretsiz sunucular mı?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/tr/vs/proton-vpn-free/) | `comparison` | `2026-12-11` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: Paket Kaybı ve Hız Kısıtlamasında Hangi Protokol Daha İyi?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-09` |

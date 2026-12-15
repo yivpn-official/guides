@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs. Proton VPN Free (2026): Was lohnt sich in Deutschland & der Schweiz?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/de/vs/proton-vpn-free/) | `comparison` | `2026-12-15` |
 | [Hysteria2 vs. WireGuard vs. VLESS+REALITY: Welches Protokoll gewinnt bei Mobilfunk und Hotel-WLAN?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/de/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-13` |
 | [YiVPN vs. Mullvad VPN im Vergleich (2026): Account-Codes, 2,99 $-Tarif, Smart Split & Gratis-Kontingent](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/de/vs/mullvad-vpn/) | `comparison` | `2026-12-11` |
 | [Grenzgänger & Homeoffice in Luxemburg (POST, Tango, Orange LU): Schnelles VPN ohne Bank-Sperren](./luxemburg-grenzgaenger-homeoffice-vpn.md) | [Read on yivpn.net](https://yivpn.net/de/guides/luxemburg-grenzgaenger-homeoffice-vpn/) | `crossborder` | `2026-12-09` |
