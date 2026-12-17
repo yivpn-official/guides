@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Usare ChatGPT, Claude e strumenti IA in Smart Working evitando blocchi IP condivisi e leak DNS/WebRTC](./strumenti-ia-smart-working-prevenire-leak-dns.md) | [Read on yivpn.net](https://yivpn.net/it/guides/strumenti-ia-smart-working-prevenire-leak-dns/) | `ai` | `2026-12-17` |
 | [Smart Working e Global TUN: come non perdere NAS, stampante LAN e mDNS .local](./rete-locale-nas-stampante-con-global-tun.md) | [Read on yivpn.net](https://yivpn.net/it/guides/rete-locale-nas-stampante-con-global-tun/) | `dev` | `2026-12-15` |
 | [GDPR e architettura Zero-Logs senza account: proteggere fino a 3 dispositivi senza lasciare l'email](./gdpr-zero-logs-senza-account-5-dispositivi.md) | [Read on yivpn.net](https://yivpn.net/it/guides/gdpr-zero-logs-senza-account-5-dispositivi/) | `crossborder` | `2026-12-13` |
 | [Cos’è una MCP VPN? Come gli agenti IA gestiscono in autonomia il proprio routing di rete](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/it/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-11` |

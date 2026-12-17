@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [什麼是 MCP VPN？讓 AI Agent 自動管理桌面與無頭伺服器網路路由](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-17` |
 | [港台跨境電商與遠端工作 IP 衛生指南：Shopify、Amazon 與廣告帳戶穩態管理](./ecommerce-remote-work-ip-hygiene-guide.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/ecommerce-remote-work-ip-hygiene-guide/) | `crossborder` | `2026-12-15` |
 | [YiVPN vs Mullvad VPN（2026）：免電郵專屬激活碼、$2.99 月費門檻與智能分流深度比較](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/vs/mullvad-vpn/) | `comparison` | `2026-12-13` |
 | [雲端伺服器與 Docker 拉唔郁 GitHub／HuggingFace？一行指令唔斷 SSH 接入代理（yivpn-agent-cli）](./linux-docker-github-proxy-agent-cli.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/linux-docker-github-proxy-agent-cli/) | `dev` | `2026-12-11` |

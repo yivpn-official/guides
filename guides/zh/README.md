@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [跨年 AI 编程与多账号协作网络指南：标准 YiPro vs 独享住宅 IP 怎么选](./new-year-ai-coding-shared-vs-residential-ip-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/new-year-ai-coding-shared-vs-residential-ip-guide/) | `ai` | `2026-12-17` |
 | [寒假与元旦留学生返乡/出境双场景指南：学术不断连、微信与 12306 直连](./winter-break-overseas-study-return-china-vpn-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/winter-break-overseas-study-return-china-vpn-guide/) | `crossborder` | `2026-12-15` |
 | [高校科研党必备：Google Scholar、arXiv、Overleaf 与校园网/知网共存分流指南](./google-scholar-arxiv-campus-smart-split.md) | [Read on yivpn.net](https://yivpn.net/guides/google-scholar-arxiv-campus-smart-split/) | `crossborder` | `2026-12-13` |
 | [易VPN 2026 年 11 月电信/联通/移动三网跨境延迟与稳定性实测月报](./china-three-isp-latency-report-2026-11.md) | [Read on yivpn.net](https://yivpn.net/blog/china-three-isp-latency-report-2026-11/) | `crossborder` | `2026-12-11` |

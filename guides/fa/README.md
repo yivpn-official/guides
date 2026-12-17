@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [کاهش پینگ و رفع مشکل وصل نشدن صدای Discord (RTC Connecting) روی اینترنت موبایل و فیبر با Global TUN](./discord-voice-gaming-ping-global-tun-fix.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/discord-voice-gaming-ping-global-tun-fix/) | `crossborder` | `2026-12-17` |
 | [معرفی جامع MCP VPN در YiVPN: پل دسکتاپ، yivpn-agent-cli v2.2.1 و مسیریابی ایمن](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-15` |
 | [ورود با کد فعال‌سازی ۱۶ کاراکتری بدون نیاز به ایمیل: استفاده هم‌زمان روی ۳ دستگاه و اشتراک‌گذاری آسان](./activation-code-login-5-devices-no-email.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/activation-code-login-5-devices-no-email/) | `crossborder` | `2026-12-13` |
 | [آموزش قوانین مسیریابی در sing-box 1.14: جلوگیری از نشت DNS و تفکیک دامنه‌های داخلی و خارجی](./singbox-routing-rules-dns-leak-prevention.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/singbox-routing-rules-dns-leak-prevention/) | `dev` | `2026-12-11` |

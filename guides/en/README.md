@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe (2026): 90 Daily Free Minutes vs 10 GB Monthly Cap, Build-a-Plan & AI CLI](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/en/vs/windscribe-vpn/) | `comparison` | `2026-12-17` |
 | [YiVPN vs Mullvad VPN (2026): Honest Comparison for Privacy, Speed & AI Workflows](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/en/vs/mullvad-vpn/) | `comparison` | `2026-12-15` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY: Benchmark on Comcast, AT&T & Hotel Wi-Fi](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/en/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-13` |
 | [Public Wi-Fi & Broadband Privacy in Ireland (Eir, Virgin Media IE, Vodafone): Zero-Log VPN Setup](./ireland-broadband-public-wifi-privacy.md) | [Read on yivpn.net](https://yivpn.net/en/guides/ireland-broadband-public-wifi-privacy/) | `crossborder` | `2026-12-11` |

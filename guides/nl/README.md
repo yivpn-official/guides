@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Bescherming tegen AI-datascraping, CGNAT-tracking en DNS/WebRTC-lekken bij Nederlandse providers](./dns-lek-cgnat-privacy-bescherming-nederland.md) | [Read on yivpn.net](https://yivpn.net/nl/guides/dns-lek-cgnat-privacy-bescherming-nederland/) | `crossborder` | `2026-12-17` |
 | [Wat is een MCP VPN? Zo beheren AI-agents zelf hun netwerkverkeer](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/nl/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-15` |
 | [Thuisnetwerk (Synology NAS, Sonos, netwerkprinters) bereikbaar houden met Global TUN VPN actief](./thuisnetwerk-nas-printer-bereikbaar-met-vpn.md) | [Read on yivpn.net](https://yivpn.net/nl/guides/thuisnetwerk-nas-printer-bereikbaar-met-vpn/) | `dev` | `2026-12-13` |
 | [Hysteria2 vs. WireGuard vs. VLESS+REALITY: welk protocol presteert het best op 5G en hotel-wifi?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/nl/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-11` |

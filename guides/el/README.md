@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Διατήρηση πρόσβασης σε τοπικό NAS, Smart TV και εκτυπωτή LAN ενώ είναι ενεργό το Global TUN VPN](./topiko-diktyo-nas-ektypotis-me-global-tun.md) | [Read on yivpn.net](https://yivpn.net/el/guides/topiko-diktyo-nas-ektypotis-me-global-tun/) | `dev` | `2026-12-17` |
 | [GDPR και πολιτική μηδενικών καταγραφών (Zero-Logs) χωρίς email ή τηλέφωνο: πώς λειτουργεί ο κωδικός 16 χαρακτήρων](./gdpr-zero-logs-choris-email-prostasia.md) | [Read on yivpn.net](https://yivpn.net/el/guides/gdpr-zero-logs-choris-email-prostasia/) | `crossborder` | `2026-12-15` |
 | [Τι είναι το MCP VPN; Πώς οι AI Agents διαχειρίζονται αυτόματα τη δική τους δικτυακή δρομολόγηση](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/el/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-13` |
 | [YiVPN vs Mullvad VPN (2026): ανώνυμος κωδικός ενεργοποίησης, $2.99/μήνα και έξυπνος διαχωρισμός κίνησης](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/el/vs/mullvad-vpn/) | `comparison` | `2026-12-11` |

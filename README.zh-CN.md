@@ -2,12 +2,13 @@
 
 <p align="center">[简体中文](./README.zh-CN.md) · [English](./README.md) · [官网中文教程中心](https://yivpn.net/guides/) · [免费下载客户端](https://yivpn.net/download/?ref=github-guides) · [官方 Release](https://github.com/yivpn-official/yivpn)</p>
 
-本仓库收录 **[易VPN（YiVPN）](https://yivpn.net/)** 官方发布的 **20 语种、共 265 篇**网络工程与 AI 工具配置速查手册（最新同步日期：`2026-12-15`）。每篇文档均保留核心结论（TL;DR）、可复制排查命令与 FAQ，并直链回官网完整图文原文。
+本仓库收录 **[易VPN（YiVPN）](https://yivpn.net/)** 官方发布的 **20 语种、共 285 篇**网络工程与 AI 工具配置速查手册（最新同步日期：`2026-12-17`）。每篇文档均保留核心结论（TL;DR）、可复制排查命令与 FAQ，并直链回官网完整图文原文。
 
 ## 简体中文精选实战指南（AI / 开发者 / 跨境分流）
 
 | 指南标题（GitHub 速查版） | 官网完整原文 | 分类 | 更新日期 |
 | --- | --- | :---: | :---: |
+| [跨年 AI 编程与多账号协作网络指南：标准 YiPro vs 独享住宅 IP 怎么选](./guides/zh/new-year-ai-coding-shared-vs-residential-ip-guide.md) | [查看完整原文](https://yivpn.net/guides/new-year-ai-coding-shared-vs-residential-ip-guide/) | `ai` | `2026-12-17` |
 | [寒假与元旦留学生返乡/出境双场景指南：学术不断连、微信与 12306 直连](./guides/zh/winter-break-overseas-study-return-china-vpn-guide.md) | [查看完整原文](https://yivpn.net/guides/winter-break-overseas-study-return-china-vpn-guide/) | `crossborder` | `2026-12-15` |
 | [高校科研党必备：Google Scholar、arXiv、Overleaf 与校园网/知网共存分流指南](./guides/zh/google-scholar-arxiv-campus-smart-split.md) | [查看完整原文](https://yivpn.net/guides/google-scholar-arxiv-campus-smart-split/) | `crossborder` | `2026-12-13` |
 | [易VPN 2026 年 11 月电信/联通/移动三网跨境延迟与稳定性实测月报](./guides/zh/china-three-isp-latency-report-2026-11.md) | [查看完整原文](https://yivpn.net/blog/china-three-isp-latency-report-2026-11/) | `crossborder` | `2026-12-11` |
@@ -27,6 +28,7 @@
 
 ## 繁體中文精選指南（香港 / 台灣）
 
+- [什麼是 MCP VPN？讓 AI Agent 自動管理桌面與無頭伺服器網路路由](./guides/zh-tw/mcp-vpn-ai-agents.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/mcp-vpn-ai-agents/)
 - [港台跨境電商與遠端工作 IP 衛生指南：Shopify、Amazon 與廣告帳戶穩態管理](./guides/zh-tw/ecommerce-remote-work-ip-hygiene-guide.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/ecommerce-remote-work-ip-hygiene-guide/)
 - [YiVPN vs Mullvad VPN（2026）：免電郵專屬激活碼、$2.99 月費門檻與智能分流深度比較](./guides/zh-tw/mullvad-vpn.md) · [官網完整原文](https://yivpn.net/zh-tw/vs/mullvad-vpn/)
 - [雲端伺服器與 Docker 拉唔郁 GitHub／HuggingFace？一行指令唔斷 SSH 接入代理（yivpn-agent-cli）](./guides/zh-tw/linux-docker-github-proxy-agent-cli.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/linux-docker-github-proxy-agent-cli/)

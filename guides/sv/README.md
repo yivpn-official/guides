@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Skydda dig mot AI-profilering, CGNAT-spårning och DNS/WebRTC-läckor i webbläsaren](./skydd-mot-dns-webrtc-laeckor-ai-spaarning.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/skydd-mot-dns-webrtc-laeckor-ai-spaarning/) | `crossborder` | `2026-12-17` |
 | [Distansarbete på utlandsresa och vintersemester: säker VPN för GitHub, molntjänster och AI-verktyg](./distansarbete-utlandsresa-saeker-vpn.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/distansarbete-utlandsresa-saeker-vpn/) | `crossborder` | `2026-12-15` |
 | [GDPR och noll aktivitetsloggar utan konto: varför en 16-teckens aktiveringskod slår e-postinloggning](./gdpr-noll-loggar-aktiveringskod-vpn.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/gdpr-noll-loggar-aktiveringskod-vpn/) | `crossborder` | `2026-12-13` |
 | [Vad är en MCP-VPN? Låt AI-agenter hantera sin egen nätverkstrafik säkert och automatiskt](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-11` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Rəsmi GitHub Releases üzərindən təhlükəsiz yükləmə və SHA-256 bütövlük yoxlaması (Windows, Mac, Android)](./github-releases-yukleme-sha256-yoxlama.md) | [Read on yivpn.net](https://yivpn.net/az/guides/github-releases-yukleme-sha256-yoxlama/) | `dev` | `2026-12-17` |
 | [Linux server və Docker konteynerlərində SSH kəsilmədən tək əmrlə proksi qoşulması](./linux-docker-ssh-kesilmeden-proksi-agent-cli.md) | [Read on yivpn.net](https://yivpn.net/az/guides/linux-docker-ssh-kesilmeden-proksi-agent-cli/) | `dev` | `2026-12-15` |
 | [MCP VPN nədir? Süni intellekt agentlərinin öz şəbəkə marşrutunu avtomatik idarə etməsi](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/az/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-13` |
 | [E-poçtsuz 16 simvollu aktivasiya kodu ilə giriş: $2.99/ay və eyni vaxtda 3 cihaz dəstəyi](./aktivasiya-kodu-ile-qeydiyyatsiz-vpn-5-cihaz.md) | [Read on yivpn.net](https://yivpn.net/az/guides/aktivasiya-kodu-ile-qeydiyyatsiz-vpn-5-cihaz/) | `crossborder` | `2026-12-11` |
