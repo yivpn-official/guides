@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Windows MSI 설치 시 SmartScreen 파란 경고창 확인법 및 SHA-256 해시 무결성 검증 가이드](./windows-smartscreen-sha256-verify-ko.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/windows-smartscreen-sha256-verify-ko/) | `dev` | `2026-12-19` |
 | [Global TUN 사용 중 사내 인트라넷·가정용 NAS(Synology)·네트워크 프린터 연결이 안 될 때 우회 설정법](./lan-nas-printer-bypass-global-tun-ko.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/lan-nas-printer-bypass-global-tun-ko/) | `dev` | `2026-12-17` |
 | [이메일·휴대폰 인증 없는 16자리 활성화 코드 로그인과 최대 3대 기기 프라이버시 가이드](./no-email-activation-code-5-devices-privacy.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/no-email-activation-code-5-devices-privacy/) | `crossborder` | `2026-12-15` |
 | [리눅스 서버 및 Docker 컨테이너에서 SSH 끊김 없이 명령어 한 줄로 프록시 연결하기 (yivpn-agent-cli)](./linux-docker-ssh-proxy-agent-cli-ko.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/linux-docker-ssh-proxy-agent-cli-ko/) | `dev` | `2026-12-13` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Sådan tjekker du SHA-256-kontrolsummer på Windows og macOS via officielle GitHub Releases](./tjek-sha256-github-releases-vejledning.md) | [Read on yivpn.net](https://yivpn.net/da/guides/tjek-sha256-github-releases-vejledning/) | `dev` | `2026-12-19` |
 | [Beskyt dig mod DNS-lækager, WebRTC-eksponering og AI-datascraping i danske netværk](./beskyttelse-mod-dns-webrtc-laekager-danmark.md) | [Read on yivpn.net](https://yivpn.net/da/guides/beskyttelse-mod-dns-webrtc-laekager-danmark/) | `crossborder` | `2026-12-17` |
 | [Fjernarbejde på forretningsrejse og ferie i udlandet: sikker krypteret adgang til GitHub, cloud-SSH og AI-værktøjer](./fjernarbejde-udlandet-sikker-vpn-ai.md) | [Read on yivpn.net](https://yivpn.net/da/guides/fjernarbejde-udlandet-sikker-vpn-ai/) | `crossborder` | `2026-12-15` |
 | [GDPR og nul aktivitetslogs uden brugerkonto: sådan fungerer en 16-tegns aktiveringskode på 3 enheder](./gdpr-nul-logs-aktiveringskode-5-enheder.md) | [Read on yivpn.net](https://yivpn.net/da/guides/gdpr-nul-logs-aktiveringskode-5-enheder/) | `crossborder` | `2026-12-13` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Slik verifiserer du SHA-256-sjekksummer og laster ned trygt fra offisielle GitHub Releases](./verifiser-sha256-github-releases-nedlasting.md) | [Read on yivpn.net](https://yivpn.net/no/guides/verifiser-sha256-github-releases-nedlasting/) | `dev` | `2026-12-19` |
 | [Slik sjekker og stopper du DNS- og WebRTC-lekkasjer i Chrome, Edge, Brave og Firefox](./stopp-dns-og-webrtc-lekkasjer-nettleser.md) | [Read on yivpn.net](https://yivpn.net/no/guides/stopp-dns-og-webrtc-lekkasjer-nettleser/) | `crossborder` | `2026-12-17` |
 | [GDPR og personvern uten brukerkonto: slik beskytter en 16-tegns aktiveringskode opptil 3 enheter](./gdpr-uten-konto-aktiveringskode-5-enheter.md) | [Read on yivpn.net](https://yivpn.net/no/guides/gdpr-uten-konto-aktiveringskode-5-enheter/) | `crossborder` | `2026-12-15` |
 | [Behold tilgang til lokal NAS, Chromecast og nettverksskriver mens Global TUN er aktivert](./lokal-nas-skriver-tilgang-med-global-tun.md) | [Read on yivpn.net](https://yivpn.net/no/guides/lokal-nas-skriver-tilgang-med-global-tun/) | `dev` | `2026-12-13` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Windows SmartScreenの青い警告画面が出たときの安全な確認手順：SHA-256ハッシュと公式GitHub検証](./windows-smartscreen-sha256-github-verify.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/windows-smartscreen-sha256-github-verify/) | `dev` | `2026-12-19` |
 | [ブラウザのDNSリーク・WebRTCリークを確認して防ぐ方法：テレワーク環境のプライバシー診断](./dns-webrtc-leak-check-telework-privacy.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/dns-webrtc-leak-check-telework-privacy/) | `crossborder` | `2026-12-17` |
 | [テレワークで Global TUN 有効時も社内 LAN・Synology NAS・プリンターへ直結する設定ガイド](./local-lan-nas-printer-access-global-tun.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/local-lan-nas-printer-access-global-tun/) | `dev` | `2026-12-15` |
 | [メールアドレス登録なしの16桁アクティベーションコード認証とは？個人情報漏洩リスクを最小化して3台で使う方法](./no-email-activation-code-privacy-5-devices.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/no-email-activation-code-privacy-5-devices/) | `crossborder` | `2026-12-13` |

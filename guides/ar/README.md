@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [ما هو MCP VPN؟ كيف تمنح وكلاء الذكاء الاصطناعي وصولاً شبكياً آمناً ومعزولاً](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-19` |
 | [كود التفعيل بدون بريد إلكتروني أو رقم هاتف: كيف تحمي خصوصيتك على 3 أجهزة متزامنة في الخليج؟](./no-email-account-code-multi-device-privacy.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/no-email-account-code-multi-device-privacy/) | `crossborder` | `2026-12-17` |
 | [مقارنة تقنية: Hysteria2 مقابل WireGuard مقابل VLESS+REALITY على ألياف و5G الخليج](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-15` |
 | [مقارنة YiVPN مع Proton VPN المجاني (2026): 90 دقيقة سريعة يومياً أم خوادم مجانية مزدحمة؟](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/ar/vs/proton-vpn-free/) | `comparison` | `2026-12-13` |

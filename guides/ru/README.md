@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Безопасность публичного Wi-Fi в аэропортах, отелях и коворкингах: Стамбул, Дубай, Ереван, Алматы](./bezopasnost-publichnogo-wifi-aeroport-otel.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/bezopasnost-publichnogo-wifi-aeroport-otel/) | `crossborder` | `2026-12-19` |
 | [Что такое MCP VPN и безголовый API: автоматическая сеть для ИИ-агентов без ручной настройки](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-17` |
 | [Настройка sing-box 1.14.3: современные правила route и dns для прямого обхода .ru и защиты от утечек](./nastroika-singbox-pravila-marshrutizacii-ru.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/nastroika-singbox-pravila-marshrutizacii-ru/) | `dev` | `2026-12-15` |
 | [YiVPN против Proton VPN Free (2026): 90 быстрых минут каждый день или перегруженные бесплатные узлы?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/ru/vs/proton-vpn-free/) | `comparison` | `2026-12-13` |

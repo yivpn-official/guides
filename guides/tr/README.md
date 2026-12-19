@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [MCP VPN nedir? Yapay zeka ajanlarının kendi ağ trafiğini otomatik ve güvenli yönetmesi](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-19` |
 | [ChatGPT, Claude ve Midjourney kullanırken IP kaynaklı erişim ve doğrulama hatalarını önleme rehberi](./chatgpt-claude-ip-hatasi-cozum-rehberi.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/chatgpt-claude-ip-hatasi-cozum-rehberi/) | `ai` | `2026-12-17` |
 | [16 Haneli Aktivasyon Kodu ile Kayıtsız VPN Kullanımı: 3 Cihaz, Smart Split ve Güvenlik](./aktivasyon-kodu-ile-kayitsiz-vpn-kullanimi.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/aktivasyon-kodu-ile-kayitsiz-vpn-kullanimi/) | `crossborder` | `2026-12-15` |
 | [Kafe, üniversite (eduroam), havalimanı ve otel Wi-Fi ağlarında veri güvenliği: KVKK ve şifreleme rehberi](./halka-acik-wifi-guvenligi-rehberi.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/halka-acik-wifi-guvenligi-rehberi/) | `crossborder` | `2026-12-13` |

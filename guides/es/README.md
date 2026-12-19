@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Cómo verificar descargas con SHA-256 en Windows y Android desde el repositorio oficial en GitHub](./verificar-sha256-descarga-oficial-github.md) | [Read on yivpn.net](https://yivpn.net/es/guides/verificar-sha256-descarga-oficial-github/) | `dev` | `2026-12-19` |
 | [RGPD y cero registros: cómo usar VPN sin cuenta ni correo electrónico en hasta 3 dispositivos simultáneos](./rgpd-cero-registros-sin-cuenta-5-dispositivos.md) | [Read on yivpn.net](https://yivpn.net/es/guides/rgpd-cero-registros-sin-cuenta-5-dispositivos/) | `crossborder` | `2026-12-17` |
 | [Proxy para servidores Linux y contenedores Docker en un solo comando sin cortar SSH con yivpn-agent-cli](./proxy-linux-docker-sin-cortar-ssh-agent-cli.md) | [Read on yivpn.net](https://yivpn.net/es/guides/proxy-linux-docker-sin-cortar-ssh-agent-cli/) | `dev` | `2026-12-15` |
 | [¿Qué es una MCP VPN? Permite que tus agentes de IA gestionen su propia red de forma segura](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/es/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-13` |

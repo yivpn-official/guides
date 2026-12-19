@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Windows SmartScreen bei MSI-Installern prüfen: SHA-256-Hashes & offizielle GitHub-Releases kontrollieren](./windows-msi-sha256-github-release-pruefen.md) | [Read on yivpn.net](https://yivpn.net/de/guides/windows-msi-sha256-github-release-pruefen/) | `dev` | `2026-12-19` |
 | [Was ist ein MCP-VPN? Wie KI-Agenten unter Linux, Windows & macOS ihr eigenes Routing steuern](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/de/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-17` |
 | [YiVPN vs. Proton VPN Free (2026): Was lohnt sich in Deutschland & der Schweiz?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/de/vs/proton-vpn-free/) | `comparison` | `2026-12-15` |
 | [Hysteria2 vs. WireGuard vs. VLESS+REALITY: Welches Protokoll gewinnt bei Mobilfunk und Hotel-WLAN?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/de/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-13` |

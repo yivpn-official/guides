@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Come verificare i file di installazione MSI e APK tramite hash SHA-256 e GitHub Releases ufficiali](./verifica-sha256-github-releases-guida.md) | [Read on yivpn.net](https://yivpn.net/it/guides/verifica-sha256-github-releases-guida/) | `dev` | `2026-12-19` |
 | [Usare ChatGPT, Claude e strumenti IA in Smart Working evitando blocchi IP condivisi e leak DNS/WebRTC](./strumenti-ia-smart-working-prevenire-leak-dns.md) | [Read on yivpn.net](https://yivpn.net/it/guides/strumenti-ia-smart-working-prevenire-leak-dns/) | `ai` | `2026-12-17` |
 | [Smart Working e Global TUN: come non perdere NAS, stampante LAN e mDNS .local](./rete-locale-nas-stampante-con-global-tun.md) | [Read on yivpn.net](https://yivpn.net/it/guides/rete-locale-nas-stampante-con-global-tun/) | `dev` | `2026-12-15` |
 | [GDPR e architettura Zero-Logs senza account: proteggere fino a 3 dispositivi senza lasciare l'email](./gdpr-zero-logs-senza-account-5-dispositivi.md) | [Read on yivpn.net](https://yivpn.net/it/guides/gdpr-zero-logs-senza-account-5-dispositivi/) | `crossborder` | `2026-12-13` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Qu'est-ce qu'un VPN MCP ? Permettre à vos agents IA de piloter leur propre routage réseau](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-19` |
 | [YiVPN vs Mullvad VPN (2026) : code d’activation anonyme, tarif à 2,99 $/mois et routage intelligent](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/fr/vs/mullvad-vpn/) | `comparison` | `2026-12-17` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY : quel protocole choisir sur réseau instable ?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-15` |
 | [YiVPN vs Proton VPN Gratuit (2026) : 90 minutes rapides chaque jour ou serveurs gratuits saturés ?](./proton-vpn-free.md) | [Read on yivpn.net](https://yivpn.net/fr/vs/proton-vpn-free/) | `comparison` | `2026-12-13` |
