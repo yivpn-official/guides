@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [WireGuard e Tailscale Exit Node self-hosted vs YiVPN (2026): costi VPS, blocchi UDP in hotel e Smart Split per SPID, CIE, PagoPA e TWINT](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/it/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-23` |
 | [Come verificare i file di installazione MSI e APK tramite hash SHA-256 e GitHub Releases ufficiali](./verifica-sha256-github-releases-guida.md) | [Read on yivpn.net](https://yivpn.net/it/guides/verifica-sha256-github-releases-guida/) | `dev` | `2026-12-19` |
 | [Usare ChatGPT, Claude e strumenti IA in Smart Working evitando blocchi IP condivisi e leak DNS/WebRTC](./strumenti-ia-smart-working-prevenire-leak-dns.md) | [Read on yivpn.net](https://yivpn.net/it/guides/strumenti-ia-smart-working-prevenire-leak-dns/) | `ai` | `2026-12-17` |
 | [Smart Working e Global TUN: come non perdere NAS, stampante LAN e mDNS .local](./rete-locale-nas-stampante-con-global-tun.md) | [Read on yivpn.net](https://yivpn.net/it/guides/rete-locale-nas-stampante-con-global-tun/) | `dev` | `2026-12-15` |

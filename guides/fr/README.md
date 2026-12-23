@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe en 2026 : 90 minutes gratuites par jour vs 10 Go/mois, $2.99 vs Build-a-Plan et Smart Split francophone](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/fr/vs/windscribe-vpn/) | `comparison` | `2026-12-23` |
 | [Qu'est-ce qu'un VPN MCP ? Permettre à vos agents IA de piloter leur propre routage réseau](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-19` |
 | [YiVPN vs Mullvad VPN (2026) : code d’activation anonyme, tarif à 2,99 $/mois et routage intelligent](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/fr/vs/mullvad-vpn/) | `comparison` | `2026-12-17` |
 | [Hysteria2 vs WireGuard vs VLESS+REALITY : quel protocole choisir sur réseau instable ?](./hysteria2-vs-wireguard-vs-reality.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/hysteria2-vs-wireguard-vs-reality/) | `comparison` | `2026-12-15` |

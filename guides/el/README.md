@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe (2026): 90 λεπτά/ημέρα χωρίς email, Hysteria2 και Smart Split για Gov.gr και Taxisnet](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/el/vs/windscribe-vpn/) | `comparison` | `2026-12-23` |
 | [Επαλήθευση αρχείων εγκατάστασης με SHA-256 και ασφαλής λήψη από το επίσημο GitHub Releases](./epalithefsi-sha256-github-releases-odigos.md) | [Read on yivpn.net](https://yivpn.net/el/guides/epalithefsi-sha256-github-releases-odigos/) | `dev` | `2026-12-19` |
 | [Διατήρηση πρόσβασης σε τοπικό NAS, Smart TV και εκτυπωτή LAN ενώ είναι ενεργό το Global TUN VPN](./topiko-diktyo-nas-ektypotis-me-global-tun.md) | [Read on yivpn.net](https://yivpn.net/el/guides/topiko-diktyo-nas-ektypotis-me-global-tun/) | `dev` | `2026-12-17` |
 | [GDPR και πολιτική μηδενικών καταγραφών (Zero-Logs) χωρίς email ή τηλέφωνο: πώς λειτουργεί ο κωδικός 16 χαρακτήρων](./gdpr-zero-logs-choris-email-prostasia.md) | [Read on yivpn.net](https://yivpn.net/el/guides/gdpr-zero-logs-choris-email-prostasia/) | `crossborder` | `2026-12-15` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Свой WireGuard и Tailscale Exit Node на VPS против YiVPN (2026): DPI, цена и Smart Split](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/ru/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-23` |
 | [Безопасность публичного Wi-Fi в аэропортах, отелях и коворкингах: Стамбул, Дубай, Ереван, Алматы](./bezopasnost-publichnogo-wifi-aeroport-otel.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/bezopasnost-publichnogo-wifi-aeroport-otel/) | `crossborder` | `2026-12-19` |
 | [Что такое MCP VPN и безголовый API: автоматическая сеть для ИИ-агентов без ручной настройки](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-17` |
 | [Настройка sing-box 1.14.3: современные правила route и dns для прямого обхода .ru и защиты от утечек](./nastroika-singbox-pravila-marshrutizacii-ru.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/nastroika-singbox-pravila-marshrutizacii-ru/) | `dev` | `2026-12-15` |

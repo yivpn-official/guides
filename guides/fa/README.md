@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [عیب‌یابی خطای درگاه شاپرک، همراه‌بانک، اسنپ و سامانه‌های .ir + تست نشت DNS و WebRTC](./banking-shaparak-dns-leak-troubleshooting-fa.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/banking-shaparak-dns-leak-troubleshooting-fa/) | `crossborder` | `2026-12-23` |
 | [امنیت وای‌فای عمومی در دانشگاه‌ها، کافه‌ها، فرودگاه‌ها و سفرهای خارجی: راهنمای رمزنگاری TLS 1.3](./public-wifi-security-encryption-guide-fa.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/public-wifi-security-encryption-guide-fa/) | `crossborder` | `2026-12-19` |
 | [کاهش پینگ و رفع مشکل وصل نشدن صدای Discord (RTC Connecting) روی اینترنت موبایل و فیبر با Global TUN](./discord-voice-gaming-ping-global-tun-fix.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/discord-voice-gaming-ping-global-tun-fix/) | `crossborder` | `2026-12-17` |
 | [معرفی جامع MCP VPN در YiVPN: پل دسکتاپ، yivpn-agent-cli v2.2.1 و مسیریابی ایمن](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-15` |

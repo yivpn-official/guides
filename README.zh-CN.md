@@ -2,12 +2,13 @@
 
 <p align="center">[简体中文](./README.zh-CN.md) · [English](./README.md) · [官网中文教程中心](https://yivpn.net/guides/) · [免费下载客户端](https://yivpn.net/download/?ref=github-guides) · [官方 Release](https://github.com/yivpn-official/yivpn)</p>
 
-本仓库收录 **[易VPN（YiVPN）](https://yivpn.net/)** 官方发布的 **20 语种、共 305 篇**网络工程与 AI 工具配置速查手册（最新同步日期：`2026-12-19`）。每篇文档均保留核心结论（TL;DR）、可复制排查命令与 FAQ，并直链回官网完整图文原文。
+本仓库收录 **[易VPN（YiVPN）](https://yivpn.net/)** 官方发布的 **20 语种、共 325 篇**网络工程与 AI 工具配置速查手册（最新同步日期：`2026-12-23`）。每篇文档均保留核心结论（TL;DR）、可复制排查命令与 FAQ，并直链回官网完整图文原文。
 
 ## 简体中文精选实战指南（AI / 开发者 / 跨境分流）
 
 | 指南标题（GitHub 速查版） | 官网完整原文 | 分类 | 更新日期 |
 | --- | --- | :---: | :---: |
+| [2026元旦返乡 3 台设备并发 AI 编程实战：三网协议切换与 Smart Split 分流指南](./guides/zh/new-year-multi-device-ai-coding-stability-guide.md) | [查看完整原文](https://yivpn.net/guides/new-year-multi-device-ai-coding-stability-guide/) | `ai` | `2026-12-23` |
 | [双旦元旦出行公共 Wi-Fi 安全与官方客户端 SHA-256 / SmartScreen 核验指南](./guides/zh/holiday-travel-wifi-smartscreen-sha256-guide.md) | [查看完整原文](https://yivpn.net/guides/holiday-travel-wifi-smartscreen-sha256-guide/) | `crossborder` | `2026-12-19` |
 | [跨年 AI 编程与多账号协作网络指南：标准 YiPro vs 独享住宅 IP 怎么选](./guides/zh/new-year-ai-coding-shared-vs-residential-ip-guide.md) | [查看完整原文](https://yivpn.net/guides/new-year-ai-coding-shared-vs-residential-ip-guide/) | `ai` | `2026-12-17` |
 | [寒假与元旦留学生返乡/出境双场景指南：学术不断连、微信与 12306 直连](./guides/zh/winter-break-overseas-study-return-china-vpn-guide.md) | [查看完整原文](https://yivpn.net/guides/winter-break-overseas-study-return-china-vpn-guide/) | `crossborder` | `2026-12-15` |
@@ -29,6 +30,7 @@
 
 ## 繁體中文精選指南（香港 / 台灣）
 
+- [港台跨年出國 Wi-Fi 與網銀排障指南：Captive Portal、SHA-256 核驗與 PayMe/LINE Pay 分流](./guides/zh-tw/year-end-travel-wifi-banking-error-troubleshooting.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/year-end-travel-wifi-banking-error-troubleshooting/)
 - [Windows 安裝 .msi 彈出 SmartScreen 藍框點算？官方 GitHub 雙通道與 SHA-256 校驗教學](./guides/zh-tw/windows-smartscreen-sha256-verify-guide.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/windows-smartscreen-sha256-verify-guide/)
 - [什麼是 MCP VPN？讓 AI Agent 自動管理桌面與無頭伺服器網路路由](./guides/zh-tw/mcp-vpn-ai-agents.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/mcp-vpn-ai-agents/)
 - [港台跨境電商與遠端工作 IP 衛生指南：Shopify、Amazon 與廣告帳戶穩態管理](./guides/zh-tw/ecommerce-remote-work-ip-hygiene-guide.md) · [官網完整原文](https://yivpn.net/zh-tw/guides/ecommerce-remote-work-ip-hygiene-guide/)

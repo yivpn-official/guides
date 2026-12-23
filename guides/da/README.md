@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Selvhostet WireGuard / Tailscale Exit Node vs YiVPN (2026): VPS-drift, DSB-tog og MitID Smart Split](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/da/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-23` |
 | [Sådan tjekker du SHA-256-kontrolsummer på Windows og macOS via officielle GitHub Releases](./tjek-sha256-github-releases-vejledning.md) | [Read on yivpn.net](https://yivpn.net/da/guides/tjek-sha256-github-releases-vejledning/) | `dev` | `2026-12-19` |
 | [Beskyt dig mod DNS-lækager, WebRTC-eksponering og AI-datascraping i danske netværk](./beskyttelse-mod-dns-webrtc-laekager-danmark.md) | [Read on yivpn.net](https://yivpn.net/da/guides/beskyttelse-mod-dns-webrtc-laekager-danmark/) | `crossborder` | `2026-12-17` |
 | [Fjernarbejde på forretningsrejse og ferie i udlandet: sikker krypteret adgang til GitHub, cloud-SSH og AI-værktøjer](./fjernarbejde-udlandet-sikker-vpn-ai.md) | [Read on yivpn.net](https://yivpn.net/da/guides/fjernarbejde-udlandet-sikker-vpn-ai/) | `crossborder` | `2026-12-15` |

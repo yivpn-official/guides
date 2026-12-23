@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe (2026): 90 min/dag uten e-post, hytte-5G og Smart Split for Vipps og BankID](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/no/vs/windscribe-vpn/) | `comparison` | `2026-12-23` |
 | [Slik verifiserer du SHA-256-sjekksummer og laster ned trygt fra offisielle GitHub Releases](./verifiser-sha256-github-releases-nedlasting.md) | [Read on yivpn.net](https://yivpn.net/no/guides/verifiser-sha256-github-releases-nedlasting/) | `dev` | `2026-12-19` |
 | [Slik sjekker og stopper du DNS- og WebRTC-lekkasjer i Chrome, Edge, Brave og Firefox](./stopp-dns-og-webrtc-lekkasjer-nettleser.md) | [Read on yivpn.net](https://yivpn.net/no/guides/stopp-dns-og-webrtc-lekkasjer-nettleser/) | `crossborder` | `2026-12-17` |
 | [GDPR og personvern uten brukerkonto: slik beskytter en 16-tegns aktiveringskode opptil 3 enheter](./gdpr-uten-konto-aktiveringskode-5-enheter.md) | [Read on yivpn.net](https://yivpn.net/no/guides/gdpr-uten-konto-aktiveringskode-5-enheter/) | `crossborder` | `2026-12-15` |

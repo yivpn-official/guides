@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe (2026): 90 min/dag zonder e-mail vs 10 GB/mnd, $2.99 vs Build-a-Plan & Benelux Smart Split](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/nl/vs/windscribe-vpn/) | `comparison` | `2026-12-23` |
 | [Software veilig verifiëren op Windows en macOS: SHA-256 checksums en officiële GitHub Releases](./sha256-verificatie-github-releases-handleiding.md) | [Read on yivpn.net](https://yivpn.net/nl/guides/sha256-verificatie-github-releases-handleiding/) | `dev` | `2026-12-19` |
 | [Bescherming tegen AI-datascraping, CGNAT-tracking en DNS/WebRTC-lekken bij Nederlandse providers](./dns-lek-cgnat-privacy-bescherming-nederland.md) | [Read on yivpn.net](https://yivpn.net/nl/guides/dns-lek-cgnat-privacy-bescherming-nederland/) | `crossborder` | `2026-12-17` |
 | [Wat is een MCP VPN? Zo beheren AI-agents zelf hun netwerkverkeer](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/nl/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-15` |

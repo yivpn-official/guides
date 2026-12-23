@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [VPN aktiv ikən ABB Mobile, Birbank, m10 və myGov xəta kodlarının aradan qaldırılması](./abb-birbank-mygov-dns-leak-error-fix-az.md) | [Read on yivpn.net](https://yivpn.net/az/guides/abb-birbank-mygov-dns-leak-error-fix-az/) | `crossborder` | `2026-12-23` |
 | [YiVPN vs Mullvad VPN (2026): anonim kod sistemi, $2.99/ay abunəlik və Smart Split müqayisəsi](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/az/vs/mullvad-vpn/) | `comparison` | `2026-12-19` |
 | [Rəsmi GitHub Releases üzərindən təhlükəsiz yükləmə və SHA-256 bütövlük yoxlaması (Windows, Mac, Android)](./github-releases-yukleme-sha256-yoxlama.md) | [Read on yivpn.net](https://yivpn.net/az/guides/github-releases-yukleme-sha256-yoxlama/) | `dev` | `2026-12-17` |
 | [Linux server və Docker konteynerlərində SSH kəsilmədən tək əmrlə proksi qoşulması](./linux-docker-ssh-kesilmeden-proksi-agent-cli.md) | [Read on yivpn.net](https://yivpn.net/az/guides/linux-docker-ssh-kesilmeden-proksi-agent-cli/) | `dev` | `2026-12-15` |

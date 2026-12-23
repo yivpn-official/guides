@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [2026元旦返乡 3 台设备并发 AI 编程实战：三网协议切换与 Smart Split 分流指南](./new-year-multi-device-ai-coding-stability-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/new-year-multi-device-ai-coding-stability-guide/) | `ai` | `2026-12-23` |
 | [双旦元旦出行公共 Wi-Fi 安全与官方客户端 SHA-256 / SmartScreen 核验指南](./holiday-travel-wifi-smartscreen-sha256-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/holiday-travel-wifi-smartscreen-sha256-guide/) | `crossborder` | `2026-12-19` |
 | [跨年 AI 编程与多账号协作网络指南：标准 YiPro vs 独享住宅 IP 怎么选](./new-year-ai-coding-shared-vs-residential-ip-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/new-year-ai-coding-shared-vs-residential-ip-guide/) | `ai` | `2026-12-17` |
 | [寒假与元旦留学生返乡/出境双场景指南：学术不断连、微信与 12306 直连](./winter-break-overseas-study-return-china-vpn-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/winter-break-overseas-study-return-china-vpn-guide/) | `crossborder` | `2026-12-15` |
