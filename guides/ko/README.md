@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe (2026): 매일 90분 vs 월 10GB 무료, 월 $2.99, KT·SKB·LGU+ 대응, 네이버·토스 자동 직결 비교](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/ko/vs/windscribe-vpn/) | `comparison` | `2026-12-25` |
 | [연말 해외여행 호텔·공항 Wi-Fi 보안 및 네이버·카카오·토스·은행 해외 IP 오류 해결 가이드](./year-end-travel-hotel-wifi-banking-fix-ko.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/year-end-travel-hotel-wifi-banking-fix-ko/) | `crossborder` | `2026-12-23` |
 | [Windows MSI 설치 시 SmartScreen 파란 경고창 확인법 및 SHA-256 해시 무결성 검증 가이드](./windows-smartscreen-sha256-verify-ko.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/windows-smartscreen-sha256-verify-ko/) | `dev` | `2026-12-19` |
 | [Global TUN 사용 중 사내 인트라넷·가정용 NAS(Synology)·네트워크 프린터 연결이 안 될 때 우회 설정법](./lan-nas-printer-bypass-global-tun-ko.md) | [Read on yivpn.net](https://yivpn.net/ko/guides/lan-nas-printer-bypass-global-tun-ko/) | `dev` | `2026-12-17` |

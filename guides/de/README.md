@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [WireGuard & Tailscale Exit Node self-hosted vs. YiVPN (2026): VPS-Kosten, ICE-WLAN-Sperren & Smart Split für fritz.box, Sparkasse und TWINT](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/de/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-25` |
 | [YiVPN vs. Windscribe im Vergleich (2026): 90 Gratis-Minuten täglich vs. 10-GB-Limit, $2.99 vs. Build-a-Plan & DACH Smart Split](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/de/vs/windscribe-vpn/) | `comparison` | `2026-12-23` |
 | [Windows SmartScreen bei MSI-Installern prüfen: SHA-256-Hashes & offizielle GitHub-Releases kontrollieren](./windows-msi-sha256-github-release-pruefen.md) | [Read on yivpn.net](https://yivpn.net/de/guides/windows-msi-sha256-github-release-pruefen/) | `dev` | `2026-12-19` |
 | [Was ist ein MCP-VPN? Wie KI-Agenten unter Linux, Windows & macOS ihr eigenes Routing steuern](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/de/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-17` |

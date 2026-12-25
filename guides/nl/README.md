@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Zelf-gehoste WireGuard en Tailscale Exit Node vs. YiVPN (2026): VPS-kosten, Schiphol/NS UDP-blokkades en Smart Split voor iDEAL, DigiD en itsme](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/nl/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-25` |
 | [YiVPN vs Windscribe (2026): 90 min/dag zonder e-mail vs 10 GB/mnd, $2.99 vs Build-a-Plan & Benelux Smart Split](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/nl/vs/windscribe-vpn/) | `comparison` | `2026-12-23` |
 | [Software veilig verifiëren op Windows en macOS: SHA-256 checksums en officiële GitHub Releases](./sha256-verificatie-github-releases-handleiding.md) | [Read on yivpn.net](https://yivpn.net/nl/guides/sha256-verificatie-github-releases-handleiding/) | `dev` | `2026-12-19` |
 | [Bescherming tegen AI-datascraping, CGNAT-tracking en DNS/WebRTC-lekken bij Nederlandse providers](./dns-lek-cgnat-privacy-bescherming-nederland.md) | [Read on yivpn.net](https://yivpn.net/nl/guides/dns-lek-cgnat-privacy-bescherming-nederland/) | `crossborder` | `2026-12-17` |

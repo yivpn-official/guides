@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [DNS, WebRTC, and IPv6 Leak Audit Guide for Split-Tunnel VPNs on Windows, macOS & Linux](./dns-webrtc-ipv6-leak-audit-guide.md) | [Read on yivpn.net](https://yivpn.net/en/guides/dns-webrtc-ipv6-leak-audit-guide/) | `dev` | `2026-12-25` |
 | [Year-End & New Year Travel VPN Playbook (2026): Captive Portals, Strict Firewalls & Banking Smart Split](./year-end-hotel-airport-wifi-travel-vpn-playbook.md) | [Read on yivpn.net](https://yivpn.net/en/guides/year-end-hotel-airport-wifi-travel-vpn-playbook/) | `crossborder` | `2026-12-23` |
 | [Self-Hosted WireGuard / Tailscale Exit Node vs YiVPN (2026): Ops Overhead, Packet Loss & MCP](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/en/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-19` |
 | [YiVPN vs Windscribe (2026): 90 Daily Free Minutes vs 10 GB Monthly Cap, Build-a-Plan & AI CLI](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/en/vs/windscribe-vpn/) | `comparison` | `2026-12-17` |

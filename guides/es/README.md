@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe (2026): 90 min/día sin correo vs 10 GB/mes, Hysteria2 y Smart Split](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/es/vs/windscribe-vpn/) | `comparison` | `2026-12-25` |
 | [WireGuard y Tailscale Exit Node en VPS vs YiVPN (2026): costes, UDP y Smart Split](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/es/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-23` |
 | [Cómo verificar descargas con SHA-256 en Windows y Android desde el repositorio oficial en GitHub](./verificar-sha256-descarga-oficial-github.md) | [Read on yivpn.net](https://yivpn.net/es/guides/verificar-sha256-descarga-oficial-github/) | `dev` | `2026-12-19` |
 | [RGPD y cero registros: cómo usar VPN sin cuenta ni correo electrónico en hasta 3 dispositivos simultáneos](./rgpd-cero-registros-sin-cuenta-5-dispositivos.md) | [Read on yivpn.net](https://yivpn.net/es/guides/rgpd-cero-registros-sin-cuenta-5-dispositivos/) | `crossborder` | `2026-12-17` |

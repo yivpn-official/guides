@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [Self-hosted WireGuard / Tailscale Exit Node vs YiVPN (2026): Κόστος VPS, περιορισμοί UDP και Smart Split για Gov.gr](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/el/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-25` |
 | [YiVPN vs Windscribe (2026): 90 λεπτά/ημέρα χωρίς email, Hysteria2 και Smart Split για Gov.gr και Taxisnet](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/el/vs/windscribe-vpn/) | `comparison` | `2026-12-23` |
 | [Επαλήθευση αρχείων εγκατάστασης με SHA-256 και ασφαλής λήψη από το επίσημο GitHub Releases](./epalithefsi-sha256-github-releases-odigos.md) | [Read on yivpn.net](https://yivpn.net/el/guides/epalithefsi-sha256-github-releases-odigos/) | `dev` | `2026-12-19` |
 | [Διατήρηση πρόσβασης σε τοπικό NAS, Smart TV και εκτυπωτή LAN ενώ είναι ενεργό το Global TUN VPN](./topiko-diktyo-nas-ektypotis-me-global-tun.md) | [Read on yivpn.net](https://yivpn.net/el/guides/topiko-diktyo-nas-ektypotis-me-global-tun/) | `dev` | `2026-12-17` |

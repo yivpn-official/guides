@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe（2026）：每日 90 分鐘與 10GB 免費額度、$2.99 月費、HiNet/HKBN 與 Smart Split 深度對比](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/vs/windscribe-vpn/) | `comparison` | `2026-12-25` |
 | [港台跨年出國 Wi-Fi 與網銀排障指南：Captive Portal、SHA-256 核驗與 PayMe/LINE Pay 分流](./year-end-travel-wifi-banking-error-troubleshooting.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/year-end-travel-wifi-banking-error-troubleshooting/) | `crossborder` | `2026-12-23` |
 | [Windows 安裝 .msi 彈出 SmartScreen 藍框點算？官方 GitHub 雙通道與 SHA-256 校驗教學](./windows-smartscreen-sha256-verify-guide.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/windows-smartscreen-sha256-verify-guide/) | `dev` | `2026-12-19` |
 | [什麼是 MCP VPN？讓 AI Agent 自動管理桌面與無頭伺服器網路路由](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/zh-tw/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-17` |

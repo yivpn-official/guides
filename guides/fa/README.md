@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [آماده‌سازی پکیج آفلاین sing-box 1.14.3 برای سفر و شرایط اضطراری: تایید SHA-256 گیت‌هاب، پورتال هتل و Smart Split](./offline-singbox-travel-backup-github-verify-fa.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/offline-singbox-travel-backup-github-verify-fa/) | `dev` | `2026-12-25` |
 | [عیب‌یابی خطای درگاه شاپرک، همراه‌بانک، اسنپ و سامانه‌های .ir + تست نشت DNS و WebRTC](./banking-shaparak-dns-leak-troubleshooting-fa.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/banking-shaparak-dns-leak-troubleshooting-fa/) | `crossborder` | `2026-12-23` |
 | [امنیت وای‌فای عمومی در دانشگاه‌ها، کافه‌ها، فرودگاه‌ها و سفرهای خارجی: راهنمای رمزنگاری TLS 1.3](./public-wifi-security-encryption-guide-fa.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/public-wifi-security-encryption-guide-fa/) | `crossborder` | `2026-12-19` |
 | [کاهش پینگ و رفع مشکل وصل نشدن صدای Discord (RTC Connecting) روی اینترنت موبایل و فیبر با Global TUN](./discord-voice-gaming-ping-global-tun-fix.md) | [Read on yivpn.net](https://yivpn.net/fa/guides/discord-voice-gaming-ping-global-tun-fix/) | `crossborder` | `2026-12-17` |

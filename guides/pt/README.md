@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [WireGuard e Tailscale Exit Node em VPS vs YiVPN (2026): custos, bloqueios UDP e Smart Split](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/pt/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-25` |
 | [YiVPN vs Windscribe (2026): 90 min/dia vs 10 GB/mês, Hysteria2 na Claro/MEO/NOS e Smart Split](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/pt/vs/windscribe-vpn/) | `comparison` | `2026-12-23` |
 | [Como verificar instaladores no Windows e Android com SHA-256 e baixar direto do GitHub Releases oficial](./verificar-sha256-download-github-releases.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/verificar-sha256-download-github-releases/) | `dev` | `2026-12-19` |
 | [O que é uma MCP VPN? Como agentes de IA gerenciam sua própria rede sem configuração manual](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/pt/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-17` |

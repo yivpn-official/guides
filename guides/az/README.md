@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [İl sonu və qış səyahətlərində otel və hava limanı Wi-Fi təhlükəsizliyi: Captive Portal, Hysteria2 və banklar](./year-end-travel-wifi-banking-security-az.md) | [Read on yivpn.net](https://yivpn.net/az/guides/year-end-travel-wifi-banking-security-az/) | `crossborder` | `2026-12-25` |
 | [VPN aktiv ikən ABB Mobile, Birbank, m10 və myGov xəta kodlarının aradan qaldırılması](./abb-birbank-mygov-dns-leak-error-fix-az.md) | [Read on yivpn.net](https://yivpn.net/az/guides/abb-birbank-mygov-dns-leak-error-fix-az/) | `crossborder` | `2026-12-23` |
 | [YiVPN vs Mullvad VPN (2026): anonim kod sistemi, $2.99/ay abunəlik və Smart Split müqayisəsi](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/az/vs/mullvad-vpn/) | `comparison` | `2026-12-19` |
 | [Rəsmi GitHub Releases üzərindən təhlükəsiz yükləmə və SHA-256 bütövlük yoxlaması (Windows, Mac, Android)](./github-releases-yukleme-sha256-yoxlama.md) | [Read on yivpn.net](https://yivpn.net/az/guides/github-releases-yukleme-sha256-yoxlama/) | `dev` | `2026-12-17` |

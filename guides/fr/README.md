@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [WireGuard et Tailscale Exit Node auto-hébergé vs YiVPN (2026) : coûts VPS, blocages UDP en TGV/hôtel et Smart Split Impots.gouv, Desjardins et TWINT](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/fr/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-25` |
 | [YiVPN vs Windscribe en 2026 : 90 minutes gratuites par jour vs 10 Go/mois, $2.99 vs Build-a-Plan et Smart Split francophone](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/fr/vs/windscribe-vpn/) | `comparison` | `2026-12-23` |
 | [Qu'est-ce qu'un VPN MCP ? Permettre à vos agents IA de piloter leur propre routage réseau](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/fr/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-19` |
 | [YiVPN vs Mullvad VPN (2026) : code d’activation anonyme, tarif à 2,99 $/mois et routage intelligent](./mullvad-vpn.md) | [Read on yivpn.net](https://yivpn.net/fr/vs/mullvad-vpn/) | `comparison` | `2026-12-17` |

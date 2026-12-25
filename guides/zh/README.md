@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [年终开发者 yivpn-agent-cli v2.2.1 与桌面端本地 MCP (127.0.0.1:38419) 自动化实践指南](./year-end-agent-cli-mcp-automation-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/year-end-agent-cli-mcp-automation-guide/) | `dev` | `2026-12-25` |
 | [2026元旦返乡 3 台设备并发 AI 编程实战：三网协议切换与 Smart Split 分流指南](./new-year-multi-device-ai-coding-stability-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/new-year-multi-device-ai-coding-stability-guide/) | `ai` | `2026-12-23` |
 | [双旦元旦出行公共 Wi-Fi 安全与官方客户端 SHA-256 / SmartScreen 核验指南](./holiday-travel-wifi-smartscreen-sha256-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/holiday-travel-wifi-smartscreen-sha256-guide/) | `crossborder` | `2026-12-19` |
 | [跨年 AI 编程与多账号协作网络指南：标准 YiPro vs 独享住宅 IP 怎么选](./new-year-ai-coding-shared-vs-residential-ip-guide.md) | [Read on yivpn.net](https://yivpn.net/guides/new-year-ai-coding-shared-vs-residential-ip-guide/) | `ai` | `2026-12-17` |

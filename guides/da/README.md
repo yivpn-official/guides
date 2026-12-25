@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe (2026): 90 min/dag uden e-mail, DSB-tog og Smart Split til MitID og MobilePay](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/da/vs/windscribe-vpn/) | `comparison` | `2026-12-25` |
 | [Selvhostet WireGuard / Tailscale Exit Node vs YiVPN (2026): VPS-drift, DSB-tog og MitID Smart Split](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/da/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-23` |
 | [Sådan tjekker du SHA-256-kontrolsummer på Windows og macOS via officielle GitHub Releases](./tjek-sha256-github-releases-vejledning.md) | [Read on yivpn.net](https://yivpn.net/da/guides/tjek-sha256-github-releases-vejledning/) | `dev` | `2026-12-19` |
 | [Beskyt dig mod DNS-lækager, WebRTC-eksponering og AI-datascraping i danske netværk](./beskyttelse-mod-dns-webrtc-laekager-danmark.md) | [Read on yivpn.net](https://yivpn.net/da/guides/beskyttelse-mod-dns-webrtc-laekager-danmark/) | `crossborder` | `2026-12-17` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe (2026): Günlük 90 Aktif Dakika, e-Devlet Smart Split ve Türkiye Ağ Dayanıklılığı Karşılaştırması](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/tr/vs/windscribe-vpn/) | `comparison` | `2026-12-25` |
 | [VPN Açıkken e-Devlet, Ziraat, Garanti BBVA, İşCep ve Trendyol Oturum/IP Hataları ve DNS/WebRTC Sızıntı Giderme Rehberi](./edevlet-banking-error-dns-leak-fix-tr.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/edevlet-banking-error-dns-leak-fix-tr/) | `crossborder` | `2026-12-23` |
 | [MCP VPN nedir? Yapay zeka ajanlarının kendi ağ trafiğini otomatik ve güvenli yönetmesi](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-19` |
 | [ChatGPT, Claude ve Midjourney kullanırken IP kaynaklı erişim ve doğrulama hatalarını önleme rehberi](./chatgpt-claude-ip-hatasi-cozum-rehberi.md) | [Read on yivpn.net](https://yivpn.net/tr/guides/chatgpt-claude-ip-hatasi-cozum-rehberi/) | `ai` | `2026-12-17` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [دليل أمان واي فاي الفنادق والمطارات في الخليج (DXB وDOH وRUH): بوابات الدخول وSmart Split وبروتوكولات الطوارئ](./year-end-gulf-travel-hotel-wifi-vpn-guide.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/year-end-gulf-travel-hotel-wifi-vpn-guide/) | `crossborder` | `2026-12-25` |
 | [إصلاح أخطاء تطبيقات البنوك والخدمات الحكومية الخليجية عند تشغيل VPN: فحص تسرب DNS/WebRTC وضبط Smart Split](./banking-gov-portal-error-codes-smart-split-fix.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/banking-gov-portal-error-codes-smart-split-fix/) | `crossborder` | `2026-12-23` |
 | [ما هو MCP VPN؟ كيف تمنح وكلاء الذكاء الاصطناعي وصولاً شبكياً آمناً ومعزولاً](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-19` |
 | [كود التفعيل بدون بريد إلكتروني أو رقم هاتف: كيف تحمي خصوصيتك على 3 أجهزة متزامنة في الخليج؟](./no-email-account-code-multi-device-privacy.md) | [Read on yivpn.net](https://yivpn.net/ar/guides/no-email-account-code-multi-device-privacy/) | `crossborder` | `2026-12-17` |

@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe（2026）：毎日90分と10GB無料枠・月額$2.99・夜間パケ詰まり対策・PayPay直結を徹底比較](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/ja/vs/windscribe-vpn/) | `comparison` | `2026-12-25` |
 | [自作 WireGuard / Tailscale Exit Node vs YiVPN（2026）：コスト・UDP制限・Smart Split・MCP 徹底比較](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/ja/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-23` |
 | [Windows SmartScreenの青い警告画面が出たときの安全な確認手順：SHA-256ハッシュと公式GitHub検証](./windows-smartscreen-sha256-github-verify.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/windows-smartscreen-sha256-github-verify/) | `dev` | `2026-12-19` |
 | [ブラウザのDNSリーク・WebRTCリークを確認して防ぐ方法：テレワーク環境のプライバシー診断](./dns-webrtc-leak-check-telework-privacy.md) | [Read on yivpn.net](https://yivpn.net/ja/guides/dns-webrtc-leak-check-telework-privacy/) | `crossborder` | `2026-12-17` |

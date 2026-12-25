@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe (2026): 90 мин/день без почты vs 10 ГБ/мес, обход DPI и Smart Split для РФ](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/ru/vs/windscribe-vpn/) | `comparison` | `2026-12-25` |
 | [Свой WireGuard и Tailscale Exit Node на VPS против YiVPN (2026): DPI, цена и Smart Split](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/ru/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-23` |
 | [Безопасность публичного Wi-Fi в аэропортах, отелях и коворкингах: Стамбул, Дубай, Ереван, Алматы](./bezopasnost-publichnogo-wifi-aeroport-otel.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/bezopasnost-publichnogo-wifi-aeroport-otel/) | `crossborder` | `2026-12-19` |
 | [Что такое MCP VPN и безголовый API: автоматическая сеть для ИИ-агентов без ручной настройки](./mcp-vpn-ai-agents.md) | [Read on yivpn.net](https://yivpn.net/ru/guides/mcp-vpn-ai-agents/) | `ai` | `2026-12-17` |

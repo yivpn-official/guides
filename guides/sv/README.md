@@ -4,6 +4,7 @@
 
 | Guide (GitHub Playbook) | Canonical Full Article | Cluster | Updated |
 | --- | --- | :---: | :---: |
+| [YiVPN vs Windscribe (2026): 90 min/dag utan e-post, SJ-tåg och Smart Split för Mobilt BankID](./windscribe-vpn.md) | [Read on yivpn.net](https://yivpn.net/sv/vs/windscribe-vpn/) | `comparison` | `2026-12-25` |
 | [Självhostad WireGuard / Tailscale Exit Node vs YiVPN (2026): VPS-drift, UDP-spärrar och BankID Smart Split](./self-hosted-wireguard-vs-yivpn.md) | [Read on yivpn.net](https://yivpn.net/sv/vs/self-hosted-wireguard-vs-yivpn/) | `comparison` | `2026-12-23` |
 | [Verifiera installationsfiler med SHA-256 på Windows och macOS via officiella GitHub Releases](./verifiera-sha256-github-releases-guide.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/verifiera-sha256-github-releases-guide/) | `dev` | `2026-12-19` |
 | [Skydda dig mot AI-profilering, CGNAT-spårning och DNS/WebRTC-läckor i webbläsaren](./skydd-mot-dns-webrtc-laeckor-ai-spaarning.md) | [Read on yivpn.net](https://yivpn.net/sv/guides/skydd-mot-dns-webrtc-laeckor-ai-spaarning/) | `crossborder` | `2026-12-17` |
